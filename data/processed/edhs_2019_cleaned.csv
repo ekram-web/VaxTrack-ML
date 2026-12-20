@@ -1,0 +1,999 @@
+maternal_age,region_mother,residence,Maternal_education,mother_religion,HH_size,num_under5,WI_combined,birth_last_3yrs,contraceptive_use,mother_marital_status,birth_order,sex_child,place_delivery,PN_Service,hw1,has_radio,has_TV,media_exposure,community_HH_size,community_HH_size_prop,community_womeduc,community_womeduc_prop,community_medexpo,community_medexpo_prop,community_WI,community_WI_prop,community_ANC,community_ANC_prop,community_Inst_Delivery,community_Inst_Delivery_prop,community_PN_Service,community_PN_Service_prop,missed_dpt1,ANC_visits_num
+25,tigray,urban,higher,orthodox,6,2,richest,1,not using,divorced,1,female,government health center,no,13,no,yes,Yes,6.0,High,1.5,High,1.0,High,5.0,High,5.0,High,1.0,High,0.5,High,0,5.0
+20,tigray,rural,primary,orthodox,2,1,poorest,1,implants/norplant,married,1,male,government health center,no,14,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,6.0
+22,tigray,rural,no education,orthodox,2,1,poorer,1,not using,divorced,1,male,government health center,no,15,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,7.0
+20,tigray,rural,primary,orthodox,3,1,middle,1,implants/norplant,married,1,male,government health center,yes,16,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,afar,rural,primary,muslim,2,1,poorest,1,not using,married,1,male,government health center,no,23,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+25,afar,rural,no education,muslim,3,1,poorest,1,not using,married,1,female,respondent's home,no,19,no,no,No,5.5,High,0.0,Low,0.5,High,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,2.0
+20,afar,rural,no education,muslim,2,1,poorest,1,not using,married,3,male,respondent's home,no,20,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.5,High,0.0,Low,1,0.0
+20,afar,rural,no education,muslim,5,1,poorer,1,not using,married,1,male,respondent's home,no,19,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,6.0
+25,afar,rural,no education,muslim,2,1,poorest,1,not using,divorced,2,female,respondent's home,no,23,no,no,No,6.5,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,1,0.0
+26,amhara,rural,primary,orthodox,4,1,richest,1,iud,married,1,male,government health center,no,13,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,6.0
+24,amhara,rural,primary,orthodox,2,1,richest,1,not using,married,1,female,government hospital,no,14,no,yes,Yes,4.0,Low,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,5.0
+19,oromia,rural,no education,muslim,3,1,poorer,1,not using,married,1,male,government hospital,no,14,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+28,snnpr,rural,higher,protestant,2,1,middle,1,injections,divorced,2,female,government health center,no,23,no,no,No,9.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,addis adaba,urban,primary,muslim,5,1,richest,1,not using,divorced,1,male,government health center,no,15,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,addis adaba,urban,higher,orthodox,3,1,richest,1,not using,no longer living together/separated,1,male,government health center,yes,21,yes,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+27,dire dawa,rural,higher,muslim,3,1,richest,1,not using,married,1,male,government hospital,yes,12,yes,yes,Yes,7.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+25,tigray,urban,higher,orthodox,4,1,richest,1,injections,married,1,male,ngo: health facility,no,14,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+32,tigray,urban,higher,orthodox,3,1,richest,1,implants/norplant,married,1,male,government hospital,no,18,yes,yes,Yes,3.5,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,6.0
+30,tigray,urban,secondary,orthodox,3,1,richest,1,not using,married,2,female,government hospital,no,12,no,no,No,3.5,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+38,tigray,urban,primary,orthodox,4,2,richest,2,not using,living with partner,1,female,government hospital,no,18,no,yes,Yes,3.5,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,3.0
+27,tigray,urban,secondary,orthodox,4,1,richest,1,injections,married,1,female,government hospital,no,12,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,6.0
+24,tigray,rural,no education,orthodox,3,2,poorest,1,implants/norplant,married,3,female,respondent's home,no,16,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+17,tigray,rural,primary,orthodox,3,1,richer,1,injections,married,1,female,government health center,no,19,no,no,No,5.5,High,0.5,Low,0.0,Low,3.5,High,3.5,High,1.0,High,0.0,Low,0,2.0
+34,tigray,rural,no education,orthodox,4,1,poorest,1,not using,married,3,female,respondent's home,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,7.0
+21,tigray,rural,no education,orthodox,4,1,poorest,1,not using,married,1,female,other,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+20,tigray,rural,primary,orthodox,3,1,middle,1,injections,married,1,female,government health center,no,13,yes,no,Yes,4.5,Low,1.5,High,1.0,High,3.0,Low,5.0,High,1.0,High,0.0,Low,0,5.0
+19,tigray,rural,primary,orthodox,3,1,richer,1,implants/norplant,married,1,female,government health center,no,17,no,no,No,6.0,High,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+21,tigray,rural,primary,orthodox,3,1,richer,1,not using,married,1,female,respondent's home,no,20,yes,no,Yes,6.0,High,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,1.0
+39,tigray,rural,no education,orthodox,3,1,poorest,1,not using,married,2,female,respondent's home,no,19,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+23,tigray,rural,no education,orthodox,3,1,poorest,1,injections,no longer living together/separated,1,female,respondent's home,no,16,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,5.0
+21,tigray,rural,primary,orthodox,4,1,richer,1,not using,married,1,male,government health center,no,16,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+24,tigray,rural,no education,orthodox,4,2,poorest,1,not using,married,3,female,respondent's home,no,21,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+18,tigray,rural,no education,orthodox,3,1,poorer,1,injections,divorced,1,female,government health center,no,15,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.5,Low,5.0,High,1.0,High,0.0,Low,0,0.0
+25,tigray,rural,secondary,orthodox,3,1,middle,1,implants/norplant,married,1,male,government health center,yes,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.5,Low,5.0,High,1.0,High,0.0,Low,1,5.0
+20,afar,urban,primary,muslim,3,1,richest,1,injections,married,1,female,government hospital,no,21,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+21,afar,urban,primary,muslim,3,1,richest,1,pill,married,1,male,government health center,no,19,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+25,afar,urban,higher,muslim,4,2,richest,1,injections,married,2,female,government health center,no,15,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,7.0
+20,afar,urban,primary,muslim,3,1,richest,1,pill,married,1,female,government health center,no,14,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,afar,rural,primary,muslim,4,2,poorest,2,not using,married,1,male,respondent's home,no,20,no,no,No,5.5,High,0.0,Low,0.5,High,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+20,afar,rural,primary,muslim,3,1,poorest,1,not using,married,1,female,respondent's home,no,23,yes,no,Yes,5.5,High,0.0,Low,0.5,High,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+20,afar,rural,secondary,muslim,4,1,richer,1,not using,married,1,male,government health center,no,17,yes,no,Yes,7.0,High,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,7.0
+26,afar,rural,no education,muslim,3,1,poorer,1,not using,married,1,male,respondent's home,no,15,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+25,afar,rural,no education,muslim,3,1,poorest,1,not using,married,1,male,respondent's home,yes,19,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,5.0
+27,afar,rural,no education,muslim,3,2,poorest,1,not using,married,2,male,government health center,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+17,afar,rural,no education,muslim,3,1,poorest,1,not using,married,1,female,respondent's home,no,15,yes,no,Yes,4.5,Low,0.0,Low,0.0,Low,1.0,Low,0.5,Low,0.0,Low,0.0,Low,1,0.0
+25,afar,rural,no education,muslim,3,1,poorest,1,not using,married,1,male,respondent's home,no,15,no,no,No,4.0,Low,0.0,Low,1.0,High,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,afar,rural,no education,muslim,3,1,poorest,1,not using,married,1,male,respondent's home,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+20,afar,rural,primary,muslim,6,1,poorest,2,not using,married,2,female,respondent's home,no,12,yes,no,Yes,6.5,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+23,afar,rural,no education,muslim,3,1,poorest,1,not using,married,1,female,other home,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+18,afar,rural,no education,muslim,4,2,poorest,2,not using,married,1,male,respondent's home,no,14,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,1,3.0
+24,amhara,urban,primary,muslim,4,1,richest,1,implants/norplant,married,1,female,government hospital,no,12,yes,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,amhara,urban,primary,muslim,3,1,richest,1,injections,married,1,female,government health center,no,13,no,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,amhara,urban,secondary,orthodox,3,1,richest,1,pill,married,1,female,government hospital,no,18,no,no,No,4.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+22,amhara,urban,no education,orthodox,3,1,richest,1,injections,married,1,female,government hospital,no,12,no,no,No,4.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,0,6.0
+19,amhara,rural,primary,orthodox,3,1,poorest,1,injections,married,1,male,government health post,no,12,no,no,No,3.0,Low,1.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+18,amhara,rural,primary,orthodox,3,1,richer,1,injections,married,1,male,government health center,no,19,no,no,No,3.0,Low,1.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+32,amhara,rural,primary,orthodox,4,1,richest,1,implants/norplant,married,2,female,government health center,no,14,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,8.0
+25,amhara,rural,primary,muslim,3,1,middle,1,injections,married,1,female,government health center,no,19,no,no,No,4.0,Low,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+28,amhara,rural,higher,muslim,3,1,richer,1,implants/norplant,married,1,female,government hospital,no,18,no,no,No,3.5,Low,1.5,High,0.0,Low,3.0,Low,3.5,High,1.0,High,0.0,Low,0,3.0
+25,amhara,rural,higher,orthodox,3,1,richer,1,injections,married,1,female,government health center,no,21,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,1.0,Low,0.0,Low,0.0,Low,0,4.0
+25,amhara,rural,primary,orthodox,3,1,middle,1,injections,married,1,male,respondent's home,no,21,no,no,No,5.0,Low,0.0,Low,0.0,Low,4.0,High,1.0,Low,0.0,Low,0.0,Low,1,1.0
+28,amhara,rural,no education,orthodox,3,1,middle,1,implants/norplant,married,1,female,government health center,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,0.0,Low,0.0,Low,0,2.0
+17,amhara,rural,primary,orthodox,3,1,poorest,1,not using,married,1,female,government health center,yes,23,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,2.0
+18,amhara,rural,primary,orthodox,3,1,poorest,1,not using,married,1,male,government health center,yes,21,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,3.0
+19,amhara,rural,primary,orthodox,3,1,poorest,1,not using,married,1,male,other home,no,17,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,0.0
+32,amhara,rural,no education,orthodox,3,1,poorest,1,not using,divorced,3,male,other,yes,23,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,1.0,Low,5.0,High,0.0,Low,0.0,Low,0,8.0
+27,amhara,rural,no education,orthodox,4,1,poorer,1,injections,married,1,female,government health center,no,22,no,no,No,4.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+26,amhara,rural,no education,orthodox,3,1,poorest,1,injections,married,1,female,government hospital,no,21,no,no,No,4.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+20,oromia,urban,primary,muslim,3,1,poorer,1,injections,married,1,female,government hospital,yes,13,no,no,No,6.5,High,1.0,Low,0.5,High,3.5,High,4.0,High,1.0,High,0.5,High,0,4.0
+17,oromia,urban,primary,protestant,3,1,richer,1,not using,married,1,male,government health center,no,14,no,no,No,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,0,0.0
+24,oromia,urban,primary,orthodox,3,1,richest,1,injections,married,1,female,government health center,no,21,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.5,High,1.0,High,0.0,Low,0,4.0
+20,oromia,urban,higher,protestant,3,1,richest,1,implants/norplant,married,1,male,government health center,no,21,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.5,High,1.0,High,0.0,Low,0,3.0
+28,oromia,urban,primary,orthodox,5,2,richest,2,implants/norplant,married,2,female,government hospital,yes,22,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.5,High,1.0,High,0.0,Low,0,6.0
+18,oromia,rural,primary,protestant,3,1,middle,1,injections,married,1,male,government health post,no,21,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,0.0
+25,oromia,rural,no education,muslim,3,1,middle,1,injections,married,1,male,government health center,no,17,no,no,No,3.5,Low,0.5,Low,0.5,High,3.0,Low,1.5,Low,1.0,High,0.0,Low,0,0.0
+22,oromia,rural,secondary,muslim,3,1,richest,1,injections,married,1,male,government health center,no,21,yes,yes,Yes,4.5,Low,1.0,Low,0.5,High,4.5,High,4.0,High,0.5,High,0.0,Low,0,4.0
+22,oromia,rural,primary,protestant,4,1,poorest,1,implants/norplant,married,1,female,respondent's home,no,22,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+37,oromia,rural,secondary,orthodox,3,1,richest,1,not using,married,1,male,private hospital,no,12,no,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+20,oromia,rural,secondary,muslim,3,1,richer,1,implants/norplant,married,1,female,government health center,no,21,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,3.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+21,oromia,rural,primary,muslim,3,1,poorer,1,injections,married,1,female,government health center,no,16,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,2.5,Low,0.0,Low,0.0,Low,0,4.0
+22,oromia,rural,primary,muslim,3,1,poorer,1,not using,married,2,male,respondent's home,no,19,yes,no,Yes,4.0,Low,1.0,Low,0.0,Low,2.0,Low,2.5,Low,0.0,Low,0.0,Low,0,2.0
+25,oromia,rural,no education,muslim,5,2,richer,2,not using,married,1,female,respondent's home,no,22,yes,no,Yes,5.5,High,0.0,Low,0.0,Low,3.0,Low,1.5,Low,0.0,Low,0.0,Low,1,3.0
+20,oromia,rural,no education,muslim,3,1,middle,1,not using,married,1,male,respondent's home,no,16,no,no,No,5.5,High,0.0,Low,0.0,Low,3.0,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+17,oromia,rural,no education,muslim,3,1,middle,1,injections,married,1,male,government health center,no,12,no,no,No,5.0,Low,0.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,3.0
+25,oromia,rural,primary,orthodox,4,1,richer,1,injections,married,1,female,government health center,no,14,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+22,oromia,rural,secondary,protestant,3,1,middle,1,implants/norplant,married,1,male,government hospital,no,18,no,no,No,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+18,oromia,rural,primary,protestant,3,1,middle,1,not using,married,1,female,government health center,no,23,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,5.0
+19,oromia,rural,primary,protestant,4,1,poorer,1,injections,married,1,male,government health center,no,12,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,4.0
+18,oromia,rural,no education,muslim,4,1,poorer,1,lactational amenorrhea (lam),married,2,female,respondent's home,no,12,yes,no,Yes,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,4.0
+20,oromia,rural,primary,muslim,6,1,poorest,1,not using,married,1,female,respondent's home,no,19,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,4.0
+25,oromia,rural,secondary,protestant,3,1,richer,1,injections,married,1,female,government health center,no,17,no,no,No,4.0,Low,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,somali,urban,primary,orthodox,3,1,richest,1,injections,married,1,female,respondent's home,yes,12,yes,yes,Yes,4.0,Low,1.5,High,1.0,High,5.0,High,3.5,High,0.5,High,1.0,High,0,3.0
+24,somali,urban,no education,muslim,5,1,poorest,1,not using,married,1,female,respondent's home,no,18,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+20,somali,rural,no education,muslim,3,1,poorest,1,not using,married,1,female,respondent's home,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+25,somali,rural,no education,muslim,4,1,poorest,1,not using,married,2,male,government hospital,no,14,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,3.0
+22,somali,rural,primary,muslim,4,1,poorest,1,not using,married,1,male,respondent's home,no,14,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+22,somali,rural,no education,muslim,4,1,poorest,1,not using,married,1,female,respondent's home,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,somali,rural,primary,muslim,3,2,poorest,1,not using,widowed,3,female,respondent's home,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,2.0
+17,somali,rural,no education,muslim,3,1,poorest,1,not using,married,1,male,respondent's home,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+19,somali,rural,primary,muslim,3,1,poorest,1,not using,married,1,female,respondent's home,no,12,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.5,High,1,0.0
+19,somali,rural,primary,muslim,3,1,poorest,1,not using,married,1,male,government health center,yes,15,no,no,No,5.0,Low,0.5,Low,0.5,High,1.0,Low,0.5,Low,1.0,High,0.0,Low,0,4.0
+18,benishangul,urban,secondary,muslim,3,1,richer,1,implants/norplant,married,1,male,government health center,no,17,yes,no,Yes,6.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+23,benishangul,urban,higher,orthodox,7,1,richest,1,implants/norplant,married,1,male,government hospital,yes,14,no,yes,Yes,5.5,High,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,9.0
+27,benishangul,urban,primary,orthodox,4,1,richest,1,implants/norplant,married,2,male,government health center,yes,14,no,no,No,6.5,High,1.0,Low,0.5,High,5.0,High,6.5,High,1.0,High,1.0,High,0,9.0
+25,benishangul,rural,primary,orthodox,3,1,richest,1,injections,married,1,male,government health center,yes,22,no,no,No,3.0,Low,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,1.0,High,0,3.0
+27,benishangul,rural,primary,orthodox,3,1,poorer,1,implants/norplant,married,1,female,government hospital,no,12,no,no,No,3.0,Low,1.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+17,benishangul,rural,primary,muslim,3,1,middle,1,not using,married,1,female,government health center,no,14,no,no,No,4.0,Low,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,0.0,Low,0,6.0
+20,benishangul,rural,no education,orthodox,6,1,middle,1,injections,married,1,male,government health center,no,14,no,no,No,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,3.0
+20,benishangul,rural,secondary,orthodox,3,1,richer,1,implants/norplant,married,1,female,government health center,no,18,yes,yes,Yes,4.0,Low,0.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+20,benishangul,rural,primary,orthodox,3,1,richer,1,injections,married,1,female,government health center,no,18,yes,no,Yes,3.0,Low,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+21,benishangul,rural,secondary,orthodox,3,1,middle,1,injections,married,1,male,government hospital,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,4.0
+19,benishangul,rural,no education,traditional,3,1,poorest,1,periodic abstinence,married,1,female,other,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+33,benishangul,rural,no education,orthodox,3,1,middle,1,injections,married,5,male,respondent's home,no,13,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+22,benishangul,rural,primary,muslim,4,1,richest,1,not using,married,2,male,government health center,yes,23,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,5.0,High,1.0,High,0.0,Low,0,2.0
+26,benishangul,rural,primary,orthodox,6,2,richer,1,injections,married,2,female,government health center,yes,13,no,no,No,7.0,High,0.5,Low,0.0,Low,3.5,High,3.0,Low,0.5,High,0.5,High,0,3.0
+25,benishangul,rural,higher,protestant,4,1,middle,1,iud,married,2,female,government health center,no,18,no,no,No,8.0,High,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+18,benishangul,rural,primary,protestant,3,1,poorer,1,implants/norplant,married,1,male,government health post,no,14,no,no,No,4.5,Low,1.0,Low,0.5,High,1.5,Low,2.5,Low,0.5,High,0.0,Low,0,3.0
+24,snnpr,urban,secondary,muslim,4,1,richest,1,injections,married,1,male,government hospital,no,19,yes,yes,Yes,4.5,Low,1.0,Low,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,5.0
+24,snnpr,urban,primary,muslim,4,1,richest,1,injections,married,1,female,government hospital,no,21,no,yes,Yes,4.5,Low,1.0,Low,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,5.0
+18,snnpr,urban,no education,protestant,3,1,middle,1,injections,married,1,female,respondent's home,no,18,no,no,No,4.5,Low,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+20,snnpr,urban,secondary,orthodox,3,1,richer,1,injections,married,1,male,government health center,no,20,yes,no,Yes,3.0,Low,2.0,High,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+27,snnpr,urban,primary,protestant,3,2,poorest,1,not using,widowed,3,male,respondent's home,no,17,no,no,No,3.0,Low,2.0,High,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,0.0
+18,snnpr,urban,higher,protestant,3,1,richer,1,injections,married,1,female,government health center,no,16,yes,no,Yes,3.0,Low,2.0,High,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+28,snnpr,rural,higher,protestant,5,1,richest,1,not using,married,1,male,government hospital,no,14,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,7.0
+25,snnpr,rural,primary,protestant,3,1,poorest,1,not using,married,3,female,government health center,no,18,no,no,No,4.5,Low,0.5,Low,0.5,High,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,2.0
+16,snnpr,rural,primary,protestant,3,1,richer,1,injections,married,1,male,government health center,no,17,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+20,snnpr,rural,no education,protestant,3,1,middle,1,injections,married,1,male,respondent's home,no,12,yes,no,Yes,3.0,Low,0.5,Low,1.0,High,2.5,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+19,snnpr,rural,primary,protestant,3,1,poorer,1,injections,married,1,female,respondent's home,no,16,yes,no,Yes,3.0,Low,0.5,Low,1.0,High,2.5,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+18,snnpr,rural,primary,protestant,3,1,richer,1,implants/norplant,married,1,female,government hospital,no,14,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,0.0,Low,0.0,Low,0.0,Low,0,3.0
+23,snnpr,rural,higher,protestant,3,1,middle,1,injections,married,1,male,respondent's home,no,14,no,no,No,4.0,Low,2.0,High,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+24,snnpr,rural,secondary,protestant,3,1,richer,1,injections,married,1,female,government health center,no,18,yes,no,Yes,3.0,Low,2.0,High,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+20,snnpr,rural,primary,orthodox,3,1,poorer,1,injections,married,1,female,government health center,no,23,no,no,No,3.5,Low,0.5,Low,0.0,Low,2.0,Low,4.5,High,1.0,High,0.0,Low,0,4.0
+25,snnpr,rural,no education,orthodox,3,1,poorer,1,not using,married,1,male,respondent's home,no,23,no,no,No,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,0.0
+20,snnpr,rural,primary,protestant,3,1,middle,1,injections,married,1,male,government health center,no,17,no,no,No,3.0,Low,0.0,Low,1.0,High,4.0,High,5.0,High,1.0,High,1.0,High,0,5.0
+20,snnpr,rural,no education,orthodox,3,1,richer,1,injections,married,2,male,respondent's home,yes,12,yes,no,Yes,3.0,Low,0.0,Low,1.0,High,4.0,High,5.0,High,1.0,High,1.0,High,0,2.0
+27,snnpr,rural,primary,protestant,3,2,poorer,1,not using,living with partner,2,female,government health center,no,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,3.0
+23,snnpr,rural,primary,protestant,3,1,richer,1,pill,married,2,male,government health center,no,15,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,5.0
+18,gambela,urban,secondary,protestant,3,1,middle,1,injections,married,1,female,ngo: health facility,no,14,no,no,No,5.0,Low,2.0,High,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,gambela,urban,primary,protestant,3,1,richest,1,injections,married,1,male,private clinic,no,14,no,no,No,5.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,1,4.0
+20,gambela,urban,primary,protestant,3,1,richest,1,injections,married,2,male,government hospital,no,23,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+22,gambela,rural,secondary,protestant,3,1,richer,1,not using,married,1,female,government hospital,no,22,yes,no,Yes,3.0,Low,2.0,High,0.5,High,4.0,High,3.5,High,1.0,High,0.0,Low,0,3.0
+20,gambela,rural,secondary,protestant,3,1,richer,1,implants/norplant,married,1,female,government health center,no,23,no,no,No,3.0,Low,2.0,High,0.5,High,4.0,High,3.5,High,1.0,High,0.0,Low,0,4.0
+22,gambela,rural,primary,orthodox,5,2,middle,2,injections,married,1,male,respondent's home,no,20,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+25,gambela,rural,primary,orthodox,4,1,richer,1,injections,married,2,female,government health center,no,15,no,no,No,3.5,Low,0.5,Low,0.0,Low,4.0,High,2.0,Low,1.0,High,0.0,Low,0,4.0
+25,gambela,rural,no education,muslim,3,1,richer,1,injections,no longer living together/separated,2,male,government health center,no,12,no,no,No,3.5,Low,0.5,Low,0.0,Low,4.0,High,2.0,Low,1.0,High,0.0,Low,1,0.0
+22,gambela,rural,primary,muslim,3,1,richer,1,not using,married,1,male,government health center,no,17,yes,no,Yes,3.0,Low,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,2.0
+22,gambela,rural,secondary,orthodox,3,1,middle,1,injections,married,1,female,government hospital,yes,21,no,no,No,3.0,Low,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,1,10.0
+35,gambela,rural,primary,orthodox,4,1,richer,1,injections,married,2,male,government health center,no,19,no,no,No,4.0,Low,1.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,gambela,rural,secondary,orthodox,4,1,poorer,1,injections,married,1,female,respondent's home,no,17,yes,no,Yes,4.0,Low,2.0,High,1.0,High,2.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+23,gambela,rural,primary,muslim,3,1,middle,1,injections,married,1,male,private clinic,no,18,no,no,No,3.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+18,gambela,rural,higher,catholic,3,1,richer,1,injections,married,1,male,respondent's home,no,16,no,no,No,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,1,4.0
+28,harari,urban,secondary,orthodox,3,1,richest,1,not using,married,1,male,government hospital,yes,13,no,no,No,5.0,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,1.0,High,0,4.0
+25,harari,urban,no education,muslim,3,1,richest,1,not using,married,1,female,government health center,yes,23,yes,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,1,6.0
+22,harari,urban,primary,muslim,3,1,richest,2,implants/norplant,married,2,male,government health center,no,17,yes,no,Yes,3.0,Low,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,8.0
+25,harari,urban,no education,muslim,3,1,richest,1,implants/norplant,married,1,male,government hospital,no,12,no,yes,Yes,3.0,Low,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+22,harari,urban,primary,orthodox,3,1,richest,1,not using,married,1,female,government hospital,no,22,no,yes,Yes,3.0,Low,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,3.0
+32,harari,urban,primary,muslim,3,1,richest,1,injections,married,2,female,private hospital,yes,15,no,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.5,High,0,4.0
+19,harari,urban,primary,muslim,3,1,richest,1,not using,married,1,male,government hospital,no,21,yes,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,3.5,High,1.0,High,0.5,High,0,0.0
+27,harari,urban,secondary,orthodox,3,1,richest,1,injections,married,1,female,government hospital,no,17,no,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,8.0,High,1.0,High,0.0,Low,0,8.0
+22,harari,rural,higher,muslim,4,1,richest,1,implants/norplant,married,1,male,government hospital,yes,13,no,no,No,4.0,Low,1.5,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+21,harari,rural,secondary,muslim,3,1,richest,1,implants/norplant,married,1,female,government hospital,no,21,yes,yes,Yes,4.0,Low,1.5,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,harari,rural,primary,muslim,3,1,poorer,1,lactational amenorrhea (lam),married,1,female,respondent's home,no,22,yes,no,Yes,8.0,High,0.5,Low,0.0,Low,2.0,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+20,harari,rural,no education,muslim,3,1,poorer,1,lactational amenorrhea (lam),married,1,male,respondent's home,no,12,yes,no,Yes,4.0,Low,0.0,Low,1.0,High,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,2.0
+28,addis adaba,urban,higher,protestant,4,1,richest,1,not using,married,1,male,government hospital,no,19,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+31,addis adaba,urban,higher,orthodox,3,1,richest,1,not using,married,1,male,government health center,no,13,no,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+35,addis adaba,urban,secondary,orthodox,3,1,richest,1,not using,married,1,male,private hospital,no,13,yes,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,6.0
+25,addis adaba,urban,primary,muslim,3,1,richest,1,pill,married,1,male,government health center,no,13,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+26,addis adaba,urban,higher,orthodox,5,1,richest,1,not using,married,1,male,government health center,no,14,yes,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,6.5,High,1.0,High,0.0,Low,0,9.0
+23,addis adaba,urban,secondary,muslim,3,1,richest,1,not using,married,1,male,government health center,no,14,yes,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,6.5,High,1.0,High,0.0,Low,0,4.0
+23,addis adaba,urban,higher,protestant,4,1,richest,1,not using,married,1,male,government hospital,no,18,yes,yes,Yes,4.5,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+28,addis adaba,urban,higher,orthodox,4,1,richest,1,implants/norplant,married,1,male,government hospital,no,13,yes,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+21,addis adaba,urban,secondary,orthodox,4,1,richest,1,injections,married,1,female,government hospital,no,16,yes,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+23,addis adaba,urban,higher,orthodox,3,1,richest,1,iud,married,1,female,government health center,no,13,yes,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,4.0
+25,addis adaba,urban,higher,orthodox,4,2,richest,1,not using,no longer living together/separated,2,female,government health center,no,16,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+26,addis adaba,urban,primary,orthodox,3,1,richest,1,injections,married,1,male,government health center,no,23,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+24,addis adaba,urban,primary,orthodox,3,1,richest,1,implants/norplant,married,1,male,government hospital,no,23,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,
+20,addis adaba,urban,secondary,orthodox,4,1,richest,1,injections,married,1,female,government health center,no,14,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+22,addis adaba,urban,secondary,muslim,3,1,richest,1,not using,married,1,female,government health center,yes,19,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,8.0,High,1.0,High,0.0,Low,0,6.0
+27,addis adaba,urban,no education,orthodox,3,1,richest,1,injections,married,1,male,government health center,no,20,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+29,addis adaba,urban,higher,orthodox,4,1,richest,1,not using,married,1,female,private clinic,yes,16,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.5,High,0,4.0
+25,addis adaba,urban,primary,orthodox,3,1,richest,1,implants/norplant,married,1,male,government hospital,no,20,no,yes,Yes,3.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+27,addis adaba,urban,primary,orthodox,3,2,richest,1,pill,married,3,female,government health center,no,12,yes,yes,Yes,3.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+27,addis adaba,urban,secondary,orthodox,3,1,richest,1,injections,married,1,male,private hospital,no,17,yes,yes,Yes,6.5,High,1.5,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,6.0
+23,addis adaba,urban,primary,muslim,4,1,richest,1,not using,married,1,female,government hospital,yes,23,yes,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+21,addis adaba,urban,primary,orthodox,3,1,richest,1,injections,married,1,male,government health center,no,19,yes,no,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+27,addis adaba,urban,secondary,muslim,3,2,richest,1,injections,married,2,male,government health center,no,23,yes,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+23,addis adaba,urban,secondary,muslim,3,1,richest,1,injections,married,1,male,government health center,no,17,yes,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+28,dire dawa,urban,no education,muslim,3,1,richest,1,not using,married,2,male,government health center,no,22,yes,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,6.0
+25,dire dawa,urban,higher,muslim,5,1,richest,1,not using,married,1,male,government hospital,no,23,yes,yes,Yes,8.5,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.5,High,0,7.0
+24,dire dawa,urban,secondary,orthodox,3,1,richest,1,injections,married,1,female,government hospital,no,13,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,8.0
+35,dire dawa,urban,higher,orthodox,3,1,richest,1,lactational amenorrhea (lam),married,2,female,government hospital,no,22,yes,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,8.5,High,1.0,High,0.0,Low,0,10.0
+27,dire dawa,urban,secondary,orthodox,3,1,richest,1,implants/norplant,married,1,female,government health center,no,12,yes,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,8.5,High,1.0,High,0.0,Low,0,7.0
+26,dire dawa,urban,higher,orthodox,4,1,richest,1,injections,married,1,female,government hospital,no,16,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,3.0
+23,dire dawa,urban,primary,orthodox,3,1,richest,1,implants/norplant,married,1,female,government hospital,no,21,no,yes,Yes,4.5,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.5,High,0,6.0
+25,dire dawa,urban,secondary,muslim,3,1,richest,1,implants/norplant,married,1,male,government hospital,no,16,no,yes,Yes,5.0,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+28,dire dawa,urban,secondary,orthodox,3,1,richest,1,injections,married,2,female,government health center,no,13,no,yes,Yes,5.5,High,1.5,High,1.0,High,5.0,High,11.5,High,1.0,High,0.5,High,0,20.0
+20,dire dawa,rural,secondary,muslim,3,1,richest,1,not using,married,1,female,respondent's home,yes,19,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+18,dire dawa,rural,primary,muslim,3,1,richest,1,injections,married,1,male,other home,no,12,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,dire dawa,rural,primary,muslim,3,1,richest,1,not using,married,1,male,government hospital,yes,23,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,dire dawa,rural,secondary,muslim,3,1,richest,1,implants/norplant,married,1,male,government hospital,no,12,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,6.0
+18,dire dawa,rural,no education,muslim,3,1,poorer,1,not using,married,1,female,respondent's home,yes,12,no,no,No,5.5,High,0.0,Low,0.0,Low,2.0,Low,3.5,High,0.5,High,0.0,Low,0,4.0
+26,dire dawa,rural,no education,muslim,5,3,poorest,2,not using,married,2,male,other,no,21,no,no,No,5.5,High,0.0,Low,0.0,Low,2.0,Low,3.5,High,0.5,High,0.0,Low,1,3.0
+26,tigray,urban,higher,orthodox,4,2,richest,1,implants/norplant,married,2,male,government hospital,no,23,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,7.0
+25,tigray,urban,secondary,orthodox,4,1,richest,1,not using,married,2,female,government hospital,no,21,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+38,tigray,urban,no education,orthodox,5,2,richest,1,not using,married,6,female,government hospital,no,21,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,6.0
+28,tigray,rural,no education,orthodox,4,2,poorest,1,not using,married,2,male,respondent's home,no,22,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,3.0
+24,tigray,rural,primary,orthodox,4,2,poorer,1,not using,married,2,female,respondent's home,no,23,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+30,tigray,rural,no education,orthodox,5,2,poorer,2,injections,married,2,male,respondent's home,no,20,no,no,No,5.5,High,0.0,Low,0.0,Low,1.5,Low,1.5,Low,0.0,Low,0.0,Low,0,3.0
+27,tigray,rural,secondary,orthodox,4,2,richer,1,not using,married,2,female,respondent's home,no,23,yes,no,Yes,5.0,Low,1.5,High,0.0,Low,4.0,High,3.5,High,0.0,Low,0.0,Low,0,3.0
+25,tigray,rural,secondary,orthodox,4,1,middle,1,not using,married,2,female,government health post,no,19,no,no,No,4.5,Low,1.5,High,1.0,High,3.0,Low,5.0,High,1.0,High,0.0,Low,0,5.0
+18,tigray,rural,no education,orthodox,4,2,poorer,1,not using,divorced,1,female,government hospital,yes,14,no,no,No,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+23,tigray,rural,no education,orthodox,4,1,poorest,1,not using,married,2,female,respondent's home,no,20,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,0.0
+18,tigray,rural,primary,orthodox,4,1,poorer,1,implants/norplant,divorced,1,female,government health center,no,17,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+22,tigray,rural,primary,orthodox,5,2,richest,1,not using,married,2,male,government health center,no,17,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+25,tigray,rural,primary,orthodox,4,1,richest,1,not using,widowed,3,male,government health center,no,18,no,no,No,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+23,afar,urban,higher,muslim,4,1,richest,1,implants/norplant,married,2,female,government hospital,no,15,no,yes,Yes,4.0,Low,0.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+27,afar,urban,no education,muslim,4,2,richer,1,injections,married,2,male,government hospital,yes,12,yes,no,Yes,4.0,Low,0.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+25,afar,urban,secondary,muslim,9,2,richest,1,not using,married,3,female,ngo: health facility,no,13,yes,yes,Yes,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+35,afar,urban,primary,orthodox,4,1,richest,1,injections,married,3,female,government health center,no,19,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,afar,urban,no education,muslim,4,2,richest,1,not using,married,2,male,other home,no,17,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.5,High,0.0,Low,1,0.0
+27,afar,urban,no education,muslim,4,1,richest,1,not using,married,2,male,government health center,yes,19,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,5.0
+17,afar,rural,secondary,muslim,4,2,richer,1,injections,married,2,male,government hospital,no,13,yes,no,Yes,4.0,Low,2.0,High,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,afar,rural,no education,muslim,4,2,poorest,1,not using,married,3,male,respondent's home,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,1,1.0
+27,afar,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,15,yes,no,Yes,5.5,High,0.0,Low,0.5,High,1.0,Low,0.5,Low,0.0,Low,0.0,Low,1,1.0
+19,afar,rural,no education,muslim,4,1,poorest,1,not using,married,2,male,respondent's home,no,15,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+25,afar,rural,no education,muslim,4,2,poorer,1,not using,married,2,male,respondent's home,no,16,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+20,afar,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,15,no,no,No,4.5,Low,0.0,Low,0.0,Low,1.0,Low,0.5,Low,0.0,Low,0.0,Low,0,0.0
+27,afar,rural,no education,muslim,8,2,poorest,1,not using,married,2,female,respondent's home,no,17,yes,no,Yes,4.0,Low,0.0,Low,1.0,High,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+20,afar,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,15,no,no,No,4.0,Low,0.0,Low,1.0,High,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,afar,rural,no education,muslim,4,2,richest,1,not using,married,2,female,respondent's home,no,19,yes,yes,Yes,4.0,Low,0.0,Low,1.0,High,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,afar,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,17,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+19,afar,rural,no education,muslim,4,2,poorest,1,not using,married,2,female,other home,no,12,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+27,afar,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,23,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+18,afar,rural,no education,muslim,4,1,poorest,1,not using,married,1,male,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+26,afar,rural,no education,muslim,5,2,poorest,2,not using,married,4,male,respondent's home,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,3.0
+28,afar,rural,no education,muslim,4,1,poorest,1,not using,married,3,male,respondent's home,no,19,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,8.0
+20,afar,rural,primary,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+26,amhara,urban,primary,orthodox,4,2,richest,1,implants/norplant,married,2,female,ngo: health facility,no,16,yes,yes,Yes,4.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,1,6.0
+27,amhara,urban,primary,orthodox,4,2,richer,1,injections,married,2,female,respondent's home,no,15,no,no,No,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,0.5,High,0.0,Low,0,2.0
+25,amhara,urban,primary,orthodox,5,1,richest,1,not using,married,2,male,respondent's home,no,14,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,0.5,High,0.0,Low,0,5.0
+23,amhara,rural,no education,orthodox,4,1,poorer,1,not using,married,2,male,respondent's home,no,20,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+28,amhara,rural,no education,orthodox,4,2,middle,1,injections,married,2,male,respondent's home,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,1.0
+30,amhara,rural,no education,orthodox,4,2,poorest,1,injections,married,2,female,other home,no,22,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,0.0
+20,amhara,rural,no education,orthodox,4,1,poorest,1,injections,married,2,male,government health center,no,15,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,4.0
+28,amhara,rural,primary,orthodox,4,2,middle,1,injections,married,2,female,government health center,no,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,4.0,High,0.0,Low,0.0,Low,0,3.0
+37,amhara,rural,primary,muslim,4,1,middle,1,implants/norplant,married,2,female,government health center,no,21,no,no,No,4.0,Low,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,8.0
+28,amhara,rural,primary,muslim,4,2,poorer,1,injections,married,2,female,government health center,no,14,no,no,No,3.5,Low,1.5,High,0.0,Low,3.0,Low,3.5,High,1.0,High,0.0,Low,0,4.0
+32,amhara,rural,no education,orthodox,4,2,richer,1,not using,married,4,male,government health center,no,15,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+48,amhara,rural,no education,orthodox,4,2,middle,1,not using,married,2,female,respondent's home,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+23,amhara,rural,primary,orthodox,4,2,poorest,1,injections,married,2,male,other home,no,13,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,0.0
+22,amhara,rural,no education,orthodox,4,2,poorest,1,not using,married,3,male,respondent's home,no,18,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,3.0
+23,amhara,rural,secondary,orthodox,4,1,richer,1,injections,married,1,female,government health center,no,14,no,no,No,4.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,6.0
+22,oromia,urban,secondary,protestant,6,1,richest,1,pill,living with partner,2,female,government hospital,yes,22,yes,yes,Yes,6.5,High,1.0,Low,0.5,High,3.5,High,4.0,High,1.0,High,0.5,High,0,4.0
+28,oromia,urban,no education,protestant,4,2,richest,1,injections,married,7,male,respondent's home,no,23,no,yes,Yes,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,0,4.0
+20,oromia,urban,primary,protestant,4,3,richer,1,not using,widowed,3,male,respondent's home,no,15,no,no,No,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,1,0.0
+28,oromia,urban,primary,orthodox,5,2,richest,2,implants/norplant,married,1,female,government hospital,no,22,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.5,High,1.0,High,0.0,Low,0,3.0
+27,oromia,urban,higher,muslim,4,2,richest,1,not using,married,2,female,government hospital,yes,19,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+25,oromia,rural,no education,traditional,4,2,middle,1,not using,married,2,female,government health center,no,13,yes,no,Yes,5.0,Low,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+25,oromia,rural,primary,protestant,4,2,poorest,1,not using,married,2,male,private clinic,no,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,3.0
+41,oromia,rural,primary,muslim,4,1,middle,1,injections,married,5,male,government hospital,no,19,yes,no,Yes,3.5,Low,0.5,Low,0.5,High,3.0,Low,1.5,Low,1.0,High,0.0,Low,0,3.0
+25,oromia,rural,primary,muslim,4,2,richer,1,not using,married,2,male,other,no,17,no,no,No,4.5,Low,1.0,Low,0.5,High,4.5,High,4.0,High,0.5,High,0.0,Low,0,4.0
+23,oromia,rural,primary,protestant,4,2,middle,1,injections,married,2,male,ngo: health facility,yes,21,yes,no,Yes,6.0,High,0.0,Low,1.0,High,3.0,Low,0.0,Low,1.0,High,0.0,Low,0,4.0
+20,oromia,rural,primary,protestant,4,2,poorer,1,injections,married,2,male,respondent's home,no,15,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+26,oromia,rural,primary,protestant,4,2,poorer,1,not using,married,2,female,respondent's home,no,18,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,1,3.0
+25,oromia,rural,primary,orthodox,4,2,middle,2,injections,married,2,male,respondent's home,no,15,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,3.0,Low,0.0,Low,0.0,Low,0.0,Low,1,3.0
+22,oromia,rural,primary,muslim,4,1,poorest,1,not using,married,2,male,respondent's home,no,14,no,no,No,5.0,Low,0.5,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,oromia,rural,primary,muslim,4,2,poorer,1,injections,married,2,male,respondent's home,no,23,no,no,No,5.0,Low,0.5,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+24,oromia,rural,no education,muslim,4,1,middle,1,lactational amenorrhea (lam),married,2,female,government health center,no,15,yes,no,Yes,4.5,Low,0.5,Low,1.0,High,3.0,Low,4.5,High,1.0,High,0.0,Low,0,4.0
+25,oromia,rural,primary,muslim,5,1,middle,1,injections,married,2,female,respondent's home,no,23,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,2.5,Low,0.0,Low,0.0,Low,0,3.0
+27,oromia,rural,primary,muslim,5,2,poorer,1,not using,married,3,male,respondent's home,no,12,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,6.0
+22,oromia,rural,no education,muslim,4,1,richest,1,not using,married,2,male,private hospital,yes,22,yes,yes,Yes,7.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+26,oromia,rural,no education,muslim,7,1,richest,1,not using,married,3,male,respondent's home,no,13,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,1,3.0
+23,oromia,rural,primary,muslim,5,2,poorer,1,injections,married,2,female,respondent's home,no,12,no,no,No,7.5,High,1.0,Low,0.0,Low,3.0,Low,2.5,Low,0.0,Low,0.0,Low,1,4.0
+22,oromia,rural,no education,muslim,4,2,middle,1,not using,married,2,female,government health post,no,12,no,no,No,7.5,High,1.0,Low,0.0,Low,3.0,Low,2.5,Low,0.0,Low,0.0,Low,1,2.0
+20,oromia,rural,primary,protestant,4,1,middle,1,implants/norplant,married,1,female,government hospital,no,16,no,no,No,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+22,oromia,rural,primary,protestant,4,2,poorer,1,injections,married,2,female,respondent's home,no,14,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,3.0
+22,oromia,rural,no education,protestant,4,2,poorer,1,injections,married,2,female,government health center,no,20,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,3.0
+25,oromia,rural,primary,traditional,4,2,poorest,1,withdrawal,married,2,female,respondent's home,no,12,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,0.0
+37,oromia,rural,no education,traditional,4,2,poorest,1,not using,married,5,female,respondent's home,no,18,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,1,1.0
+22,oromia,rural,primary,traditional,4,2,poorer,1,not using,married,2,male,government health center,no,17,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,1,0.0
+25,oromia,rural,primary,protestant,4,1,poorest,1,not using,married,3,female,respondent's home,no,17,yes,no,Yes,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,4.0
+26,oromia,rural,no education,protestant,4,2,poorest,1,not using,married,4,female,respondent's home,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+22,oromia,rural,primary,protestant,4,2,richer,1,injections,married,2,male,government health center,no,20,no,no,No,6.5,High,0.5,Low,0.0,Low,2.5,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+24,oromia,rural,primary,protestant,4,2,poorer,1,injections,married,2,male,respondent's home,no,19,no,no,No,6.5,High,0.5,Low,0.0,Low,2.5,Low,4.0,High,0.0,Low,0.0,Low,1,4.0
+20,oromia,rural,primary,muslim,5,2,richer,1,not using,married,2,female,government health center,no,23,yes,no,Yes,8.0,High,1.0,Low,1.0,High,4.0,High,3.5,High,1.0,High,0.0,Low,1,3.0
+19,oromia,rural,primary,protestant,4,2,middle,1,injections,married,2,male,respondent's home,no,19,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+23,oromia,rural,primary,protestant,4,2,middle,2,injections,married,2,male,respondent's home,no,19,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,0.0
+20,somali,urban,primary,muslim,6,2,poorest,1,not using,married,2,female,respondent's home,no,18,no,no,No,11.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+38,somali,urban,no education,muslim,4,2,poorest,1,not using,married,3,male,ngo: health facility,no,12,no,no,No,7.5,High,0.0,Low,0.0,Low,2.5,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+22,somali,rural,primary,muslim,5,2,poorest,1,not using,married,2,female,respondent's home,no,19,no,no,No,5.0,Low,1.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,1.0
+28,somali,rural,no education,muslim,4,2,poorest,1,not using,married,2,female,respondent's home,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,somali,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,13,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+20,somali,rural,no education,muslim,4,2,poorest,2,not using,living with partner,2,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+20,somali,rural,no education,muslim,4,2,poorest,2,not using,married,2,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+30,somali,rural,no education,muslim,4,2,poorest,1,not using,married,2,female,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+25,somali,rural,no education,muslim,4,2,poorest,1,not using,divorced,2,female,government health center,no,12,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,3.0
+22,somali,rural,no education,muslim,4,2,poorest,1,not using,married,3,female,respondent's home,no,13,no,no,No,4.5,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+18,somali,rural,primary,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,yes,12,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.5,High,0,4.0
+21,somali,rural,secondary,muslim,6,2,richest,1,not using,married,2,female,government hospital,no,18,yes,yes,Yes,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,5.0
+20,somali,rural,primary,muslim,4,2,richer,1,not using,married,2,female,government health center,no,18,yes,no,Yes,5.0,Low,0.5,Low,0.5,High,1.0,Low,0.5,Low,1.0,High,0.0,Low,0,1.0
+30,benishangul,urban,higher,protestant,5,1,richest,1,pill,married,2,female,government hospital,no,14,no,yes,Yes,5.5,High,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+34,benishangul,urban,higher,orthodox,4,1,richest,1,not using,married,2,male,government hospital,no,13,no,yes,Yes,5.5,High,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,5.0
+24,benishangul,rural,no education,muslim,4,1,poorer,1,not using,married,1,male,government health post,no,14,no,no,No,6.5,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+27,benishangul,rural,no education,muslim,4,2,poorer,1,not using,married,2,male,government health post,no,12,no,no,No,5.0,Low,0.5,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,3.0
+20,benishangul,rural,primary,muslim,4,2,richer,1,injections,married,2,male,government health center,no,19,yes,no,Yes,4.0,Low,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,0.0,Low,0,5.0
+21,benishangul,rural,no education,muslim,4,2,middle,1,not using,married,2,female,government health post,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,0.0,Low,0,5.0
+22,benishangul,rural,primary,muslim,4,1,poorer,1,not using,married,2,male,government health center,no,14,no,no,No,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,4.0
+22,benishangul,rural,primary,muslim,4,1,poorest,1,implants/norplant,married,2,male,respondent's home,no,18,no,no,No,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,2.0
+28,benishangul,rural,no education,orthodox,4,1,richer,1,injections,married,4,female,respondent's home,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+30,benishangul,rural,secondary,orthodox,4,2,middle,1,injections,married,2,male,government hospital,no,15,no,no,No,7.5,High,0.0,Low,0.0,Low,1.5,Low,3.5,High,1.0,High,0.0,Low,1,5.0
+24,benishangul,rural,no education,muslim,4,2,poorer,1,not using,married,2,female,government health center,no,14,yes,no,Yes,7.5,High,0.0,Low,0.0,Low,1.5,Low,3.5,High,1.0,High,0.0,Low,0,4.0
+40,benishangul,rural,no education,traditional,4,2,poorest,1,not using,no longer living together/separated,5,male,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+22,benishangul,rural,no education,muslim,4,1,richer,1,implants/norplant,married,2,male,government health center,no,13,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,5.0,High,1.0,High,0.0,Low,0,3.0
+21,benishangul,rural,primary,orthodox,5,1,poorest,1,implants/norplant,no longer living together/separated,1,female,respondent's home,no,16,no,no,No,7.0,High,0.5,Low,0.0,Low,1.0,Low,2.5,Low,0.5,High,0.0,Low,0,0.0
+26,benishangul,rural,primary,orthodox,4,2,poorest,2,implants/norplant,married,4,male,government health center,no,23,no,no,No,8.0,High,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,benishangul,rural,primary,protestant,8,3,middle,1,injections,married,2,female,government health post,no,23,yes,no,Yes,8.0,High,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,5.0
+35,snnpr,urban,no education,muslim,4,2,richest,1,pill,married,2,male,government health center,yes,16,no,yes,Yes,4.5,Low,1.0,Low,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,5.0
+25,snnpr,urban,primary,protestant,4,2,poorer,1,implants/norplant,married,2,male,government health center,yes,15,no,no,No,4.5,Low,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+23,snnpr,rural,no education,protestant,4,1,richer,2,not using,married,3,female,government health center,no,23,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+25,snnpr,rural,primary,protestant,4,2,middle,1,not using,married,2,female,government health center,no,21,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,2.0,Low,4.0,High,0.0,Low,0.0,Low,0,3.0
+22,snnpr,rural,primary,protestant,4,1,poorer,2,injections,married,3,male,respondent's home,no,19,yes,no,Yes,4.5,Low,0.5,Low,0.5,High,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+20,snnpr,rural,primary,other,4,2,poorest,1,injections,married,2,female,respondent's home,no,20,no,no,No,6.0,High,0.5,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+28,snnpr,rural,no education,catholic,4,2,poorer,1,implants/norplant,married,2,female,respondent's home,no,22,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,0.0,Low,0.0,Low,0.0,Low,1,0.0
+26,snnpr,rural,secondary,protestant,4,2,richer,1,not using,married,2,female,respondent's home,no,16,yes,no,Yes,4.0,Low,2.0,High,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+20,snnpr,rural,no education,orthodox,4,2,poorest,1,not using,married,2,female,respondent's home,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,
+28,snnpr,rural,no education,orthodox,5,2,poorest,1,not using,married,2,female,respondent's home,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+26,snnpr,rural,no education,protestant,4,2,poorer,1,injections,married,2,female,government health center,no,12,no,no,No,3.5,Low,0.5,Low,0.0,Low,2.0,Low,4.5,High,1.0,High,0.0,Low,0,5.0
+22,snnpr,rural,secondary,protestant,4,2,richer,1,not using,married,2,male,government hospital,no,12,no,no,No,9.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+28,snnpr,rural,higher,orthodox,4,2,richest,1,iud,married,3,female,government health center,yes,23,yes,no,Yes,5.5,High,1.5,High,0.5,High,4.5,High,2.0,Low,0.5,High,0.5,High,0,4.0
+22,snnpr,rural,higher,protestant,4,2,richer,2,iud,married,2,female,government health center,no,18,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,snnpr,rural,no education,orthodox,5,1,richer,1,injections,married,1,female,government health center,yes,13,yes,no,Yes,3.0,Low,0.0,Low,1.0,High,4.0,High,5.0,High,1.0,High,1.0,High,0,6.0
+25,snnpr,rural,primary,protestant,4,2,middle,1,injections,married,2,female,government health center,no,15,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+36,snnpr,rural,no education,protestant,4,2,middle,1,injections,married,2,female,government health center,yes,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,snnpr,rural,primary,protestant,4,2,richer,1,injections,married,2,male,government health center,yes,13,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,snnpr,rural,no education,muslim,5,2,poorer,2,not using,married,2,male,government health center,no,23,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.5,High,1,3.0
+23,gambela,urban,primary,other,5,2,richest,1,not using,married,3,female,government hospital,no,18,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,gambela,rural,secondary,catholic,5,2,middle,1,not using,married,2,female,government health center,no,17,yes,no,Yes,5.5,High,2.0,High,0.0,Low,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+20,gambela,rural,secondary,catholic,4,1,middle,1,not using,married,3,male,respondent's home,yes,23,no,no,No,5.5,High,2.0,High,0.0,Low,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+20,gambela,rural,primary,protestant,4,2,poorer,1,not using,married,2,female,government health center,no,13,no,no,No,6.0,High,2.0,High,0.0,Low,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+24,gambela,rural,secondary,protestant,6,1,poorest,1,not using,married,3,male,ngo: health facility,no,13,no,no,No,6.0,High,2.0,High,0.0,Low,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+30,gambela,rural,primary,muslim,4,1,poorer,1,injections,married,2,male,respondent's home,no,18,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,0.0
+23,gambela,rural,primary,orthodox,4,1,poorer,1,injections,married,2,female,respondent's home,no,19,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+25,gambela,rural,primary,protestant,7,2,poorest,1,not using,married,2,female,respondent's home,no,19,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+25,gambela,rural,higher,protestant,6,2,poorest,1,injections,married,2,female,government health center,yes,17,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+25,gambela,rural,secondary,protestant,5,2,poorest,1,not using,married,2,male,government health center,no,22,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,gambela,rural,primary,protestant,6,2,poorest,1,injections,married,2,male,respondent's home,no,17,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+21,gambela,rural,primary,orthodox,4,1,middle,1,injections,married,1,male,government health center,no,23,no,no,No,5.0,Low,1.0,Low,1.0,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,7.0
+20,gambela,rural,primary,protestant,4,2,poorer,1,not using,married,2,female,government health center,no,15,no,no,No,5.5,High,1.0,Low,0.0,Low,1.5,Low,1.5,Low,0.5,High,0.0,Low,0,3.0
+21,gambela,rural,higher,protestant,4,2,richer,1,not using,married,3,male,government hospital,no,17,no,no,No,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+25,gambela,rural,secondary,protestant,5,1,middle,1,not using,married,3,male,respondent's home,no,22,no,no,No,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+18,gambela,rural,secondary,protestant,4,1,poorer,1,not using,married,1,male,respondent's home,no,16,yes,no,Yes,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+28,harari,urban,higher,muslim,5,2,richest,1,pill,married,2,female,government hospital,yes,12,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,1.0,High,0,4.0
+28,harari,urban,higher,orthodox,6,3,richest,2,lactational amenorrhea (lam),married,2,male,private hospital,no,23,yes,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+27,harari,urban,higher,orthodox,4,1,richest,1,implants/norplant,married,1,female,government hospital,no,20,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+45,harari,urban,primary,muslim,4,1,richest,1,injections,married,2,female,government hospital,yes,23,yes,yes,Yes,6.0,High,0.0,Low,1.0,High,5.0,High,2.0,Low,1.0,High,0.0,Low,0,2.0
+28,harari,urban,primary,orthodox,4,1,richest,1,pill,married,2,female,government hospital,no,18,no,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.5,High,0,4.0
+39,harari,urban,primary,muslim,4,1,richest,1,not using,married,3,male,government hospital,no,22,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,7.0
+27,harari,urban,higher,orthodox,4,2,richest,1,periodic abstinence,married,2,female,private hospital,no,13,yes,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,1.0,Low,1.0,High,0.0,Low,0,1.0
+26,harari,urban,primary,muslim,5,1,richest,1,implants/norplant,married,2,female,government hospital,no,15,yes,yes,Yes,6.0,High,0.5,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,5.0
+29,harari,urban,primary,orthodox,7,2,richest,1,injections,married,2,female,government hospital,yes,18,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,3.5,High,1.0,High,0.5,High,0,7.0
+36,harari,urban,primary,orthodox,4,1,richest,1,not using,married,2,female,government hospital,no,17,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,4.0
+30,harari,urban,higher,orthodox,4,1,richest,1,implants/norplant,married,2,female,government hospital,no,16,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,7.0
+24,harari,urban,primary,orthodox,6,2,richest,1,implants/norplant,married,2,male,government hospital,no,15,no,yes,Yes,5.5,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+30,harari,rural,primary,muslim,4,2,richest,1,implants/norplant,married,2,male,government hospital,no,15,yes,yes,Yes,4.0,Low,1.5,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,2.0
+20,harari,rural,no education,muslim,6,2,richer,2,not using,married,1,male,government health center,no,20,yes,no,Yes,6.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+26,harari,rural,primary,muslim,4,2,richer,1,injections,married,2,female,government health center,no,18,no,no,No,6.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,harari,rural,primary,muslim,5,2,richest,1,not using,married,3,male,government health center,no,16,yes,yes,Yes,5.5,High,1.5,High,1.0,High,4.5,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+25,harari,rural,primary,muslim,4,2,richest,1,not using,married,2,female,government hospital,no,13,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+27,harari,rural,primary,muslim,4,2,richest,1,implants/norplant,married,2,female,government health center,no,19,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,harari,rural,secondary,muslim,4,2,richer,1,not using,married,2,male,government hospital,no,22,yes,no,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,5.0
+25,harari,rural,no education,muslim,4,2,richer,1,injections,married,2,male,private hospital,no,15,no,yes,Yes,6.0,High,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,harari,rural,no education,muslim,4,1,middle,1,not using,married,2,male,respondent's home,no,23,no,no,No,4.0,Low,0.0,Low,1.0,High,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+26,addis adaba,urban,secondary,muslim,5,1,richest,1,injections,married,2,male,government hospital,no,22,no,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+37,addis adaba,urban,higher,orthodox,4,2,richest,1,not using,married,2,male,government hospital,no,22,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,5.0
+27,addis adaba,urban,secondary,orthodox,5,2,richest,1,pill,married,2,male,government hospital,no,14,no,yes,Yes,5.5,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.5,High,0,4.0
+30,addis adaba,urban,secondary,orthodox,5,2,richest,1,not using,married,2,female,private hospital,no,15,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+22,addis adaba,urban,no education,muslim,4,2,richest,1,implants/norplant,married,2,male,ngo: health facility,no,13,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+26,addis adaba,urban,primary,orthodox,4,2,richest,1,pill,married,2,female,government health center,no,22,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+25,addis adaba,urban,primary,muslim,4,2,richest,1,implants/norplant,married,2,male,government hospital,yes,20,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+29,addis adaba,urban,higher,orthodox,6,2,richest,1,periodic abstinence,married,2,male,private hospital,no,21,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,8.0,High,1.0,High,0.0,Low,0,10.0
+21,addis adaba,urban,primary,orthodox,4,1,richest,1,implants/norplant,married,1,male,government hospital,yes,19,no,yes,Yes,5.0,Low,1.5,High,1.0,High,5.0,High,4.5,High,1.0,High,0.5,High,0,3.0
+37,addis adaba,urban,higher,orthodox,6,2,richest,1,pill,married,3,male,private hospital,no,19,yes,yes,Yes,5.0,Low,1.5,High,1.0,High,5.0,High,4.5,High,1.0,High,0.5,High,0,6.0
+23,addis adaba,urban,primary,muslim,4,2,richest,1,injections,married,2,female,government health center,no,22,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,6.0
+24,addis adaba,urban,primary,muslim,4,1,richest,1,injections,married,1,male,government health center,no,18,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+31,addis adaba,urban,higher,orthodox,7,2,richest,1,not using,married,2,male,private clinic,yes,21,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.5,High,1,10.0
+25,addis adaba,urban,secondary,orthodox,5,2,richest,2,injections,married,2,male,private clinic,no,16,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.5,High,0,5.0
+29,addis adaba,urban,higher,orthodox,5,1,richest,1,lactational amenorrhea (lam),married,2,female,private hospital,yes,15,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,1.0,High,0,4.0
+26,addis adaba,urban,no education,orthodox,7,2,richest,1,iud,married,2,male,private hospital,no,18,no,yes,Yes,3.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,6.0
+30,dire dawa,urban,no education,muslim,4,2,richest,1,not using,no longer living together/separated,4,male,government health center,no,19,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,3.5,High,1.0,High,0.0,Low,0,3.0
+28,dire dawa,urban,higher,muslim,7,2,richest,1,not using,married,1,female,government hospital,no,14,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,7.0
+25,dire dawa,urban,higher,muslim,5,2,richest,1,implants/norplant,married,2,female,government health center,no,19,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,7.0
+27,dire dawa,urban,secondary,orthodox,5,1,richest,1,implants/norplant,married,2,female,government hospital,no,12,no,yes,Yes,4.5,Low,1.5,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+22,dire dawa,urban,primary,muslim,4,1,richest,1,pill,married,1,female,government health center,no,12,yes,yes,Yes,4.5,Low,1.5,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,5.0
+24,dire dawa,urban,secondary,muslim,6,2,richest,2,not using,married,2,male,private hospital,no,13,no,yes,Yes,6.0,High,0.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,1,4.0
+23,dire dawa,urban,primary,muslim,4,1,richest,1,not using,divorced,4,male,private hospital,no,21,no,yes,Yes,6.0,High,0.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+30,dire dawa,urban,no education,muslim,4,2,richest,1,not using,married,4,female,government health center,yes,14,no,no,No,4.5,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.5,High,0,3.0
+22,dire dawa,urban,primary,muslim,4,2,richest,1,not using,married,2,male,government hospital,no,13,no,yes,Yes,5.0,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+28,dire dawa,urban,secondary,orthodox,5,1,richest,1,not using,no longer living together/separated,1,female,government health center,yes,14,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,1.0,High,0,7.0
+27,dire dawa,urban,primary,orthodox,4,1,richest,1,injections,married,2,male,government health center,yes,19,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,1.0,High,0,6.0
+30,dire dawa,rural,no education,muslim,4,1,richest,1,not using,married,2,male,government health center,no,17,no,yes,Yes,7.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,2.0
+30,dire dawa,rural,primary,muslim,4,2,richer,1,not using,married,2,male,government health center,no,20,yes,no,Yes,6.5,High,0.5,Low,1.0,High,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,0.0
+30,dire dawa,rural,no education,muslim,4,2,poorest,1,not using,married,2,female,respondent's home,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,1.0,High,0.0,Low,1,4.0
+22,dire dawa,rural,no education,muslim,4,2,poorest,1,not using,married,2,female,respondent's home,no,20,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+30,dire dawa,rural,primary,muslim,4,2,richer,1,not using,married,2,male,government health center,no,19,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+20,dire dawa,rural,secondary,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,no,14,no,no,No,5.0,Low,1.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,2.0
+20,dire dawa,rural,no education,muslim,4,2,poorest,1,not using,married,2,male,respondent's home,yes,21,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,4.0
+32,tigray,urban,higher,orthodox,6,2,richest,1,implants/norplant,married,3,female,government hospital,no,21,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,5.0
+33,tigray,urban,higher,orthodox,6,2,richest,1,injections,married,3,male,government hospital,no,14,no,yes,Yes,3.5,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+34,tigray,urban,higher,orthodox,7,2,richest,1,injections,married,3,male,government hospital,no,13,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,3.0
+32,tigray,urban,primary,orthodox,6,1,richest,1,injections,married,3,male,government hospital,yes,19,no,yes,Yes,6.0,High,1.5,High,1.0,High,5.0,High,5.0,High,1.0,High,0.5,High,0,5.0
+28,tigray,rural,no education,orthodox,5,2,poorer,1,not using,married,3,male,government health center,no,23,no,no,No,5.5,High,0.5,Low,0.0,Low,3.5,High,3.5,High,1.0,High,0.0,Low,0,4.0
+35,tigray,rural,no education,orthodox,5,1,middle,1,not using,married,5,female,respondent's home,no,23,no,no,No,5.0,Low,1.5,High,0.0,Low,4.0,High,3.5,High,0.0,Low,0.0,Low,0,4.0
+26,tigray,rural,primary,orthodox,5,2,richer,1,not using,married,3,female,respondent's home,no,17,no,no,No,5.0,Low,1.5,High,0.0,Low,4.0,High,3.5,High,0.0,Low,0.0,Low,0,1.0
+44,tigray,rural,no education,orthodox,5,2,middle,2,implants/norplant,married,4,female,respondent's home,no,19,yes,no,Yes,4.5,Low,1.5,High,1.0,High,3.0,Low,5.0,High,1.0,High,0.0,Low,0,2.0
+29,tigray,rural,no education,muslim,6,1,poorer,1,injections,married,3,female,government health center,no,15,yes,no,Yes,7.0,High,0.0,Low,0.5,High,2.0,Low,5.5,High,1.0,High,0.0,Low,0,5.0
+28,tigray,rural,primary,orthodox,5,1,poorer,1,not using,married,3,male,government health center,no,16,yes,no,Yes,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,1.0
+21,tigray,rural,no education,orthodox,5,2,poorer,1,implants/norplant,married,3,female,government health center,no,19,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+21,tigray,rural,no education,orthodox,5,2,poorer,1,not using,married,3,male,government health center,no,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,0.0
+30,tigray,rural,no education,orthodox,5,1,middle,1,injections,married,4,male,respondent's home,no,14,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,2.0
+36,tigray,rural,no education,orthodox,5,1,richer,1,implants/norplant,living with partner,5,female,government health center,yes,14,no,no,No,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+38,afar,urban,no education,muslim,5,2,richest,1,not using,married,3,male,government health center,no,21,yes,yes,Yes,4.0,Low,0.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+20,afar,urban,primary,muslim,5,1,richer,1,not using,married,1,female,respondent's home,no,16,no,no,No,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,1,0.0
+35,afar,urban,no education,muslim,7,1,richest,1,not using,married,4,female,government health center,no,12,yes,no,Yes,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,0,5.0
+23,afar,urban,primary,muslim,8,2,richest,1,not using,married,3,male,ngo: health facility,no,17,yes,no,Yes,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+22,afar,urban,no education,muslim,5,3,richest,1,not using,married,3,male,respondent's home,no,14,no,yes,Yes,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,1,2.0
+30,afar,urban,no education,muslim,5,2,richest,1,not using,married,3,female,respondent's home,no,19,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.5,High,0.0,Low,0,3.0
+22,afar,rural,no education,muslim,5,1,poorest,1,not using,divorced,1,female,respondent's home,no,17,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+27,afar,rural,no education,muslim,5,2,poorest,1,not using,married,3,female,respondent's home,no,14,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,1,0.0
+30,afar,rural,no education,muslim,5,1,poorest,1,not using,married,3,female,respondent's home,no,22,yes,no,Yes,5.5,High,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.5,High,0.0,Low,1,3.0
+25,afar,rural,primary,muslim,5,2,poorest,2,not using,married,4,male,respondent's home,no,12,no,no,No,7.0,High,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+28,afar,rural,no education,muslim,5,1,poorest,1,not using,married,3,male,respondent's home,no,13,no,no,No,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+21,afar,rural,primary,muslim,8,2,poorest,1,not using,married,3,female,respondent's home,no,16,no,no,No,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+30,afar,rural,no education,muslim,5,3,poorest,2,not using,married,3,female,respondent's home,no,18,no,no,No,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,3.0
+22,afar,rural,no education,muslim,5,3,poorest,1,not using,married,4,female,respondent's home,no,14,no,no,No,4.5,Low,0.0,Low,0.0,Low,1.0,Low,0.5,Low,0.0,Low,0.0,Low,1,2.0
+35,afar,rural,no education,muslim,5,3,poorest,1,not using,married,4,male,respondent's home,no,23,no,no,No,4.5,Low,0.0,Low,0.0,Low,1.0,Low,0.5,Low,0.0,Low,0.0,Low,1,1.0
+27,afar,rural,no education,muslim,5,3,poorest,1,not using,married,3,male,respondent's home,no,17,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.0,Low,0.0,Low,0,0.0
+30,afar,rural,no education,muslim,5,2,poorest,1,not using,married,3,male,respondent's home,no,19,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.0,Low,0.0,Low,0,4.0
+25,afar,rural,no education,muslim,5,3,poorest,1,not using,married,3,male,respondent's home,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,1.0
+25,afar,rural,no education,muslim,5,1,poorest,1,not using,married,3,male,respondent's home,yes,16,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,1,2.0
+25,afar,rural,no education,muslim,5,2,poorest,1,not using,married,3,female,government health post,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+26,afar,rural,no education,muslim,5,2,poorest,1,not using,married,4,male,government health post,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,4.0
+23,afar,rural,no education,muslim,5,2,poorest,1,not using,married,3,female,respondent's home,no,18,yes,no,Yes,5.0,Low,0.0,Low,1.0,High,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,amhara,urban,primary,orthodox,5,2,richest,1,injections,married,2,male,government hospital,no,16,no,no,No,4.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+32,amhara,urban,primary,orthodox,6,2,richest,1,not using,married,2,female,government hospital,no,13,no,yes,Yes,4.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+29,amhara,urban,primary,orthodox,5,2,poorer,1,injections,married,4,male,other home,yes,17,no,no,No,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,0.5,High,0.0,Low,0,3.0
+37,amhara,urban,secondary,orthodox,5,1,richest,1,injections,married,4,male,government health center,no,20,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,0.5,High,0.0,Low,0,4.0
+30,amhara,urban,higher,orthodox,5,2,richest,1,pill,married,2,female,government health center,no,23,yes,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,0.5,High,0.0,Low,0,5.0
+25,amhara,rural,no education,orthodox,5,2,poorer,1,injections,married,3,male,respondent's home,no,18,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+38,amhara,rural,no education,orthodox,5,1,poorer,1,injections,married,4,female,respondent's home,yes,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,8.0
+30,amhara,rural,no education,orthodox,5,1,richer,1,injections,married,3,male,government health center,no,23,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,
+25,amhara,rural,no education,orthodox,5,1,poorer,1,not using,married,3,male,respondent's home,no,22,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,2.0
+28,amhara,rural,no education,orthodox,5,2,poorer,1,not using,married,3,female,respondent's home,no,19,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,1.0
+29,amhara,rural,primary,orthodox,5,1,middle,1,injections,married,3,female,other home,no,23,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+36,amhara,rural,no education,orthodox,5,2,poorest,1,not using,married,4,female,respondent's home,no,22,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+35,amhara,rural,no education,muslim,9,1,poorer,1,implants/norplant,married,5,male,government health center,no,21,no,no,No,9.0,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+49,amhara,rural,no education,orthodox,5,1,richer,1,not using,married,3,male,government health center,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,4.0,High,1.0,Low,0.0,Low,0.0,Low,0,4.0
+28,amhara,rural,primary,orthodox,5,2,poorer,1,injections,married,6,male,government health center,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,4.0,High,1.0,Low,0.0,Low,0.0,Low,0,5.0
+38,amhara,rural,no education,orthodox,5,2,poorer,1,not using,married,3,female,respondent's home,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+40,amhara,rural,no education,orthodox,6,2,poorer,1,not using,divorced,5,female,respondent's home,no,18,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,0.0,Low,0.0,Low,0,0.0
+35,amhara,rural,no education,orthodox,5,1,middle,1,not using,married,5,female,government hospital,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,3.0,Low,2.0,Low,1.0,High,0.0,Low,0,0.0
+32,amhara,rural,no education,orthodox,5,1,middle,1,not using,married,5,female,government health center,no,21,no,no,No,5.0,Low,0.0,Low,0.0,Low,3.0,Low,2.0,Low,1.0,High,0.0,Low,0,4.0
+30,amhara,rural,no education,orthodox,5,1,poorer,1,injections,married,3,female,respondent's home,no,15,no,no,No,5.5,High,0.0,Low,0.5,High,2.5,Low,3.0,Low,0.5,High,0.0,Low,0,3.0
+28,amhara,rural,primary,orthodox,5,1,poorer,1,injections,married,2,male,other home,yes,12,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,3.0,Low,0.0,Low,1.0,High,0,5.0
+30,amhara,rural,no education,orthodox,5,2,poorest,1,injections,married,4,male,respondent's home,no,20,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,3.0,Low,0.0,Low,1.0,High,0,0.0
+25,amhara,rural,no education,orthodox,5,1,poorer,1,not using,married,3,female,respondent's home,yes,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,3.0,Low,0.0,Low,1.0,High,1,3.0
+30,oromia,urban,primary,protestant,8,2,richest,1,injections,married,4,female,respondent's home,no,15,no,yes,Yes,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,0,3.0
+32,oromia,urban,no education,muslim,5,1,richest,1,not using,married,3,female,government hospital,no,17,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+40,oromia,urban,secondary,muslim,7,2,richest,2,not using,married,3,female,government hospital,no,20,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+21,oromia,rural,no education,traditional,5,2,richer,1,injections,married,3,female,government health post,no,16,yes,no,Yes,5.0,Low,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,7.0
+40,oromia,rural,secondary,protestant,5,1,richer,1,pill,married,4,male,government health center,no,23,yes,no,Yes,5.0,Low,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+25,oromia,rural,primary,protestant,5,2,poorer,1,not using,married,5,male,respondent's home,no,21,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,4.0
+28,oromia,rural,no education,protestant,5,2,poorer,1,not using,living with partner,4,female,other home,yes,18,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,5.0
+29,oromia,rural,primary,muslim,5,1,middle,1,not using,no longer living together/separated,2,male,respondent's home,no,19,no,no,No,4.5,Low,1.0,Low,0.5,High,4.5,High,4.0,High,0.5,High,0.0,Low,0,0.0
+30,oromia,rural,no education,orthodox,5,2,middle,1,injections,married,3,female,respondent's home,no,19,no,no,No,4.0,Low,1.0,Low,1.0,High,3.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,oromia,rural,primary,muslim,5,2,middle,1,injections,married,3,male,government health center,no,22,yes,no,Yes,4.5,Low,0.5,Low,1.0,High,3.0,Low,4.5,High,1.0,High,0.0,Low,0,5.0
+24,oromia,rural,primary,muslim,5,2,poorest,1,injections,married,3,male,respondent's home,no,20,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,2.5,Low,0.0,Low,0.0,Low,0,2.0
+25,oromia,rural,no education,muslim,6,3,middle,2,not using,married,3,male,respondent's home,no,12,no,no,No,5.5,High,0.0,Low,0.0,Low,3.0,Low,1.5,Low,0.0,Low,0.0,Low,0,3.0
+25,oromia,rural,primary,muslim,5,2,richer,1,not using,married,3,female,government health center,no,15,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,5.0
+27,oromia,rural,no education,orthodox,5,1,poorer,2,implants/norplant,married,4,female,respondent's home,no,18,no,no,No,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,0.0
+25,oromia,rural,primary,protestant,6,2,middle,2,implants/norplant,married,4,female,respondent's home,no,23,no,no,No,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+22,oromia,rural,secondary,muslim,6,2,richer,1,not using,married,2,female,government health center,yes,13,no,no,No,8.0,High,1.0,Low,1.0,High,4.0,High,3.5,High,1.0,High,0.0,Low,0,5.0
+23,oromia,rural,primary,muslim,5,2,poorest,2,injections,married,3,male,respondent's home,no,19,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,2.0
+21,oromia,rural,primary,protestant,5,3,poorest,1,not using,married,3,male,respondent's home,no,19,yes,no,Yes,6.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+33,somali,urban,higher,orthodox,5,1,richest,1,injections,married,3,female,government hospital,yes,19,yes,yes,Yes,4.0,Low,1.5,High,1.0,High,5.0,High,3.5,High,0.5,High,1.0,High,0,4.0
+27,somali,urban,no education,muslim,5,3,richest,1,not using,widowed,4,female,government health center,no,12,no,yes,Yes,7.5,High,0.0,Low,0.0,Low,2.5,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+22,somali,urban,no education,muslim,5,2,middle,1,not using,married,2,female,other home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,somali,rural,no education,muslim,8,3,poorest,2,not using,married,3,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+23,somali,rural,no education,muslim,5,2,poorest,1,not using,married,3,female,respondent's home,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+27,somali,rural,no education,muslim,5,2,poorest,1,not using,married,5,male,respondent's home,no,15,no,no,No,4.5,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,somali,rural,no education,muslim,8,3,poorest,1,not using,married,3,male,respondent's home,no,13,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+27,somali,rural,primary,muslim,5,3,middle,1,not using,married,3,female,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+23,somali,rural,no education,muslim,5,2,poorest,1,not using,married,3,male,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+23,somali,rural,no education,muslim,5,1,poorest,1,not using,married,1,male,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,somali,rural,secondary,muslim,5,2,poorest,1,not using,married,3,male,respondent's home,no,15,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,1.0
+28,somali,rural,higher,muslim,7,2,richer,1,not using,married,3,male,government health center,no,21,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+29,somali,rural,no education,muslim,6,3,middle,1,injections,married,4,male,government health center,no,12,yes,no,Yes,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,somali,rural,no education,muslim,6,2,middle,1,not using,married,3,female,respondent's home,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+30,benishangul,urban,no education,muslim,5,1,poorest,1,not using,married,3,female,government health post,no,16,yes,no,Yes,6.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,1.0,High,0.0,Low,1,4.0
+20,benishangul,rural,primary,muslim,6,2,middle,1,injections,married,3,male,government health post,no,16,no,no,No,5.0,Low,0.5,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,5.0
+23,benishangul,rural,primary,muslim,5,2,poorer,1,injections,married,3,female,respondent's home,no,23,yes,no,Yes,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,0.0
+28,benishangul,rural,primary,orthodox,6,1,richer,1,not using,married,3,female,respondent's home,no,12,yes,no,Yes,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,4.0
+25,benishangul,rural,primary,muslim,5,2,richer,1,not using,married,3,male,government health center,no,23,no,no,No,6.5,High,1.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+19,benishangul,rural,primary,muslim,5,1,poorer,1,not using,never in union,1,female,government health center,no,15,no,no,No,6.5,High,1.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,3.0
+35,benishangul,rural,no education,orthodox,5,1,middle,1,injections,married,3,female,government health center,no,23,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,1,0.0
+22,benishangul,rural,no education,muslim,6,2,poorest,1,not using,married,3,male,other,no,14,no,no,No,11.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+19,benishangul,rural,no education,protestant,5,2,poorest,1,not using,married,3,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+28,benishangul,rural,no education,muslim,6,2,middle,1,injections,married,3,female,government health center,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+24,benishangul,rural,primary,orthodox,6,2,poorest,1,not using,married,3,male,government health center,no,20,no,no,No,7.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,0.0
+24,benishangul,rural,no education,orthodox,5,2,middle,1,not using,married,3,male,government health center,no,16,no,no,No,8.0,High,0.0,Low,0.5,High,3.0,Low,4.5,High,0.5,High,0.5,High,0,4.0
+28,snnpr,urban,no education,muslim,5,2,richest,1,injections,married,3,male,government health center,no,22,yes,no,Yes,4.5,Low,1.0,Low,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,3.0
+30,snnpr,urban,primary,muslim,6,2,richest,1,not using,married,3,female,government health center,don't know,17,no,yes,Yes,4.5,Low,1.0,Low,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+25,snnpr,urban,no education,protestant,5,2,richer,1,not using,married,2,male,respondent's home,no,12,no,no,No,4.5,Low,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,1.0
+20,snnpr,rural,primary,muslim,5,2,poorer,1,not using,married,2,male,government health center,yes,14,no,no,No,7.0,High,1.0,Low,0.0,Low,2.0,Low,5.0,High,1.0,High,1.0,High,0,5.0
+27,snnpr,rural,primary,protestant,5,2,poorer,1,not using,married,4,male,respondent's home,no,22,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+20,snnpr,rural,secondary,protestant,5,0,richest,1,not using,married,1,female,government hospital,yes,18,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,11.0
+28,snnpr,rural,no education,protestant,5,1,poorest,1,injections,married,3,male,respondent's home,no,16,no,no,No,4.5,Low,0.5,Low,0.5,High,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,0.0
+25,snnpr,rural,primary,protestant,5,1,poorer,1,injections,married,3,female,government health center,no,19,no,no,No,5.0,Low,1.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,snnpr,rural,no education,protestant,6,1,richer,1,not using,married,5,male,respondent's home,no,21,no,no,No,5.0,Low,1.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+26,snnpr,rural,primary,protestant,5,2,middle,1,injections,married,4,male,respondent's home,no,19,no,no,No,6.0,High,0.5,Low,1.0,High,3.0,Low,0.5,Low,0.0,Low,0.0,Low,1,0.0
+28,snnpr,rural,no education,orthodox,5,3,middle,1,injections,married,3,male,respondent's home,no,14,no,no,No,5.5,High,0.0,Low,0.0,Low,2.5,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,snnpr,rural,primary,protestant,5,1,richest,1,not using,married,1,female,government health center,no,21,yes,no,Yes,7.0,High,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+30,snnpr,rural,no education,orthodox,5,2,poorest,1,not using,married,3,male,government health center,no,22,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+25,snnpr,rural,primary,orthodox,5,3,poorer,1,not using,married,3,male,government health center,no,13,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,1.0,High,0.0,Low,0,2.0
+25,snnpr,rural,primary,protestant,6,1,poorer,1,injections,married,3,female,government health center,no,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,4.0
+25,snnpr,rural,primary,protestant,5,2,middle,1,injections,married,3,female,government health center,yes,14,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,1,4.0
+26,snnpr,rural,no education,protestant,5,2,poorer,1,not using,married,3,male,government health center,no,23,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,3.0
+32,snnpr,rural,no education,protestant,6,2,richer,1,not using,married,3,female,respondent's home,no,17,yes,no,Yes,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+25,snnpr,rural,secondary,protestant,5,1,middle,1,injections,married,1,male,government health center,yes,14,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,snnpr,rural,primary,protestant,5,1,richer,1,injections,married,3,female,government hospital,no,14,yes,no,Yes,5.0,Low,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+26,gambela,urban,secondary,protestant,5,1,richer,1,not using,married,2,male,ngo: health facility,no,13,no,no,No,5.0,Low,2.0,High,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+25,gambela,urban,higher,protestant,5,2,richest,1,not using,married,3,female,ngo: health facility,yes,14,yes,no,Yes,5.0,Low,2.0,High,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+22,gambela,urban,higher,protestant,5,1,richest,1,injections,married,3,male,ngo: health facility,no,22,no,no,No,5.0,Low,2.0,High,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+26,gambela,urban,primary,protestant,5,2,richest,1,pill,married,3,female,government hospital,no,18,no,no,No,5.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+29,gambela,urban,primary,protestant,6,1,richer,1,not using,married,3,male,government hospital,no,22,no,no,No,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,gambela,urban,higher,protestant,11,1,richest,1,not using,married,3,male,government hospital,no,18,yes,no,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,0.0
+27,gambela,urban,primary,protestant,5,1,richer,1,not using,married,3,male,government hospital,no,23,yes,no,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+20,gambela,rural,secondary,protestant,5,1,poorest,1,not using,married,2,male,respondent's home,yes,18,no,no,No,5.5,High,2.0,High,0.0,Low,2.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+28,gambela,rural,higher,protestant,8,2,middle,1,injections,married,3,female,government hospital,no,21,no,no,No,6.0,High,2.0,High,0.0,Low,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,5.0
+43,gambela,rural,no education,muslim,6,2,middle,2,not using,married,5,female,respondent's home,no,13,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,0.0
+28,gambela,rural,primary,orthodox,5,1,middle,1,not using,married,3,female,respondent's home,no,19,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+36,gambela,rural,no education,muslim,5,2,poorest,1,not using,married,7,female,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+23,gambela,rural,primary,protestant,5,1,poorer,1,injections,living with partner,1,male,government health center,yes,22,yes,no,Yes,5.0,Low,1.0,Low,1.0,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+29,gambela,rural,no education,orthodox,5,1,poorer,1,not using,married,4,male,respondent's home,no,15,yes,no,Yes,5.0,Low,1.0,Low,1.0,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,0.0
+18,gambela,rural,primary,protestant,5,1,poorest,1,not using,never in union,1,female,respondent's home,no,13,no,no,No,5.5,High,1.0,Low,0.0,Low,1.5,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+25,gambela,rural,secondary,catholic,5,2,poorest,1,not using,married,4,female,respondent's home,no,23,no,no,No,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+35,harari,urban,primary,muslim,5,1,richest,1,implants/norplant,married,4,male,government hospital,don't know,15,yes,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,4.0
+31,harari,urban,secondary,muslim,10,1,richest,1,periodic abstinence,married,3,female,government hospital,no,17,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,15.0
+45,harari,urban,no education,muslim,6,1,richest,1,not using,married,10,female,other,no,23,no,yes,Yes,6.0,High,0.0,Low,1.0,High,5.0,High,2.0,Low,1.0,High,0.0,Low,1,3.0
+28,harari,urban,primary,muslim,5,2,richest,1,iud,married,4,female,government hospital,no,18,yes,no,Yes,6.0,High,0.5,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,6.0
+35,harari,urban,no education,protestant,6,2,richest,1,not using,married,5,male,other,no,23,no,yes,Yes,6.0,High,0.5,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,0.0
+34,harari,urban,no education,orthodox,5,1,richest,1,implants/norplant,married,3,female,government health center,no,20,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+30,harari,urban,primary,muslim,5,3,richest,1,implants/norplant,married,3,female,government hospital,no,19,no,yes,Yes,5.5,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+27,harari,rural,primary,muslim,5,2,richest,1,iud,married,3,female,government hospital,no,18,yes,yes,Yes,4.0,Low,1.5,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+27,harari,rural,no education,muslim,5,1,richer,1,not using,married,3,male,government hospital,no,18,no,no,No,6.0,High,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+23,harari,rural,primary,muslim,6,2,richer,1,not using,married,2,male,government hospital,no,20,yes,no,Yes,6.0,High,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,harari,rural,no education,muslim,5,3,poorer,2,not using,married,3,male,respondent's home,no,15,no,no,No,8.0,High,0.5,Low,0.0,Low,2.0,Low,1.5,Low,0.0,Low,0.0,Low,0,3.0
+25,harari,rural,no education,muslim,5,1,middle,1,not using,married,3,male,respondent's home,yes,23,yes,no,Yes,4.0,Low,0.0,Low,1.0,High,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+30,addis adaba,urban,primary,orthodox,5,1,richest,1,implants/norplant,married,3,male,government health center,no,15,yes,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,addis adaba,urban,higher,protestant,6,3,richest,1,iud,married,3,female,private hospital,yes,22,no,yes,Yes,5.5,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.5,High,0,8.0
+28,addis adaba,urban,higher,muslim,7,2,richest,1,not using,married,3,male,private hospital,no,18,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,4.0
+40,addis adaba,urban,higher,orthodox,6,1,richest,1,not using,married,3,male,government hospital,no,18,yes,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+30,addis adaba,urban,secondary,orthodox,5,1,richest,1,not using,married,3,female,ngo: health facility,no,23,yes,yes,Yes,4.5,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+31,addis adaba,urban,secondary,orthodox,5,2,richest,1,injections,married,3,female,government hospital,no,18,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+38,addis adaba,urban,higher,orthodox,6,1,richest,1,pill,married,3,female,private clinic,no,14,yes,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,8.0,High,1.0,High,0.0,Low,0,12.0
+38,addis adaba,urban,secondary,orthodox,5,2,richest,1,pill,married,3,female,government hospital,no,13,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.5,High,0,5.0
+29,addis adaba,urban,no education,orthodox,6,1,richest,1,injections,married,3,male,government health center,no,14,yes,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+28,dire dawa,urban,higher,protestant,6,2,richest,1,implants/norplant,married,3,male,private hospital,no,14,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,11.0
+27,dire dawa,urban,no education,muslim,5,2,richest,1,not using,married,3,male,private hospital,no,22,no,yes,Yes,6.0,High,0.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,1.0
+27,dire dawa,urban,primary,muslim,5,2,richest,1,not using,married,3,male,government health center,no,17,yes,yes,Yes,4.5,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.5,High,0,4.0
+30,dire dawa,urban,primary,muslim,8,1,richest,1,not using,married,3,male,government hospital,yes,14,no,yes,Yes,5.5,High,1.5,High,1.0,High,5.0,High,11.5,High,1.0,High,0.5,High,0,3.0
+24,dire dawa,rural,secondary,muslim,7,2,richest,1,not using,married,3,female,government health center,no,17,yes,yes,Yes,7.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+25,dire dawa,rural,primary,muslim,5,2,poorer,1,injections,married,3,female,government health post,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,1.0,High,0.0,Low,0,7.0
+26,dire dawa,rural,primary,muslim,5,2,poorest,1,not using,married,3,female,government health post,no,19,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,1.0,High,0.0,Low,0,5.0
+28,dire dawa,rural,no education,muslim,7,2,poorest,1,not using,married,3,male,respondent's home,no,20,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,1.0,High,0.0,Low,1,0.0
+15,dire dawa,rural,primary,muslim,5,1,poorest,1,not using,divorced,1,female,respondent's home,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,1.0
+30,dire dawa,rural,no education,muslim,6,2,poorest,1,not using,married,3,male,respondent's home,no,22,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,3.0
+25,dire dawa,rural,secondary,muslim,7,3,richest,2,not using,married,3,male,government hospital,no,22,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+23,dire dawa,rural,primary,muslim,5,2,richest,2,implants/norplant,married,3,female,government health center,no,13,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,9.0
+25,dire dawa,rural,no education,muslim,6,2,poorest,1,not using,married,4,female,respondent's home,no,21,no,no,No,5.0,Low,1.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+32,tigray,urban,higher,orthodox,7,1,richest,1,pill,married,3,female,government hospital,yes,14,yes,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,9.0
+28,tigray,rural,no education,orthodox,6,2,poorest,1,not using,married,4,female,respondent's home,no,20,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,2.0
+31,tigray,rural,no education,orthodox,6,2,poorest,1,not using,married,4,female,respondent's home,no,21,no,no,No,5.5,High,0.0,Low,0.0,Low,1.5,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+33,tigray,rural,no education,orthodox,6,1,richer,1,implants/norplant,married,4,female,respondent's home,no,22,no,yes,Yes,5.5,High,0.5,Low,0.0,Low,3.5,High,3.5,High,1.0,High,0.0,Low,0,4.0
+30,tigray,rural,secondary,orthodox,6,1,poorer,1,injections,married,1,male,government hospital,no,12,yes,no,Yes,4.5,Low,1.5,High,1.0,High,3.0,Low,5.0,High,1.0,High,0.0,Low,0,8.0
+34,tigray,rural,no education,orthodox,6,2,poorest,1,not using,married,4,female,respondent's home,yes,17,no,no,No,6.5,High,0.5,Low,0.5,High,2.0,Low,3.5,High,0.5,High,1.0,High,0,3.0
+28,tigray,rural,no education,orthodox,6,2,richer,1,not using,married,4,male,government hospital,yes,18,yes,no,Yes,6.0,High,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+39,tigray,rural,no education,orthodox,6,1,poorer,1,lactational amenorrhea (lam),married,6,male,government health center,no,17,no,no,No,7.0,High,0.0,Low,0.5,High,2.0,Low,5.5,High,1.0,High,0.0,Low,0,5.0
+34,tigray,rural,secondary,orthodox,6,2,middle,1,not using,married,3,female,government hospital,no,19,yes,no,Yes,6.0,High,2.0,High,1.0,High,3.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+25,tigray,rural,primary,orthodox,6,2,middle,1,not using,married,4,male,government health center,no,21,yes,no,Yes,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+26,tigray,rural,primary,orthodox,6,2,middle,1,not using,married,4,female,respondent's home,no,15,yes,no,Yes,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,0.0
+40,tigray,rural,no education,orthodox,6,2,poorest,1,not using,married,8,male,respondent's home,no,13,no,no,No,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+27,tigray,rural,primary,orthodox,6,1,poorer,1,not using,married,5,male,government health center,yes,16,no,no,No,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,3.0
+34,tigray,rural,no education,orthodox,6,2,poorer,1,not using,married,4,female,government health center,no,20,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,tigray,rural,primary,orthodox,6,2,richer,1,lactational amenorrhea (lam),married,4,female,government health center,yes,22,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,6.0
+30,tigray,rural,secondary,orthodox,6,2,richer,1,injections,married,5,male,government health center,no,15,no,yes,Yes,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,4.0
+34,tigray,rural,no education,orthodox,6,2,poorest,1,not using,married,4,female,respondent's home,no,19,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+34,tigray,rural,primary,orthodox,7,2,richest,1,implants/norplant,married,5,male,government health center,no,22,no,yes,Yes,5.0,Low,1.0,Low,0.0,Low,2.5,Low,5.0,High,1.0,High,0.0,Low,0,5.0
+31,afar,urban,primary,muslim,9,3,poorest,2,not using,married,8,female,government health post,no,15,no,no,No,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,afar,urban,no education,muslim,8,3,richest,1,not using,married,4,male,respondent's home,no,14,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+25,afar,rural,no education,muslim,6,3,poorest,1,not using,married,4,male,respondent's home,no,17,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,afar,rural,primary,muslim,6,2,richer,1,not using,married,4,female,government health center,no,20,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+25,afar,rural,no education,muslim,7,3,poorest,1,not using,married,2,male,respondent's home,no,21,no,no,No,5.5,High,0.0,Low,0.5,High,1.0,Low,0.5,Low,0.0,Low,0.0,Low,1,0.0
+20,afar,rural,no education,muslim,6,4,poorest,2,not using,married,4,male,government health center,no,19,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.5,High,0.0,Low,1,0.0
+27,afar,rural,no education,muslim,8,2,poorest,1,not using,married,4,male,respondent's home,no,13,no,no,No,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+23,afar,rural,no education,muslim,7,3,poorest,2,not using,married,4,female,respondent's home,no,13,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.5,High,0.0,Low,1,3.0
+29,afar,rural,no education,muslim,6,3,poorest,1,not using,married,4,female,government hospital,no,13,yes,no,Yes,4.0,Low,0.0,Low,1.0,High,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,2.0
+31,afar,rural,no education,muslim,6,3,poorest,1,not using,married,5,male,respondent's home,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+23,afar,rural,no education,muslim,6,3,poorest,1,not using,married,4,female,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+31,afar,rural,no education,muslim,6,2,poorest,1,not using,married,4,male,respondent's home,no,21,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+28,afar,rural,no education,muslim,6,2,poorest,1,not using,married,5,male,respondent's home,no,22,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+37,afar,rural,no education,muslim,6,2,poorest,1,not using,married,4,male,respondent's home,no,23,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,1,0.0
+26,afar,rural,no education,muslim,6,2,poorest,1,not using,married,4,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+30,afar,rural,no education,muslim,6,2,poorest,1,not using,married,5,female,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+28,afar,rural,primary,muslim,7,2,poorest,1,not using,no longer living together/separated,2,male,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,1.0
+30,amhara,urban,no education,orthodox,6,2,richest,1,not using,married,4,female,other,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.0,Low,0.0,Low,0,4.0
+30,amhara,rural,no education,orthodox,6,1,poorest,1,injections,married,4,female,government hospital,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,amhara,rural,no education,orthodox,6,2,poorest,1,injections,married,3,male,government health center,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,amhara,rural,no education,orthodox,6,2,poorest,1,not using,married,4,female,respondent's home,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+28,amhara,rural,no education,orthodox,6,2,poorest,1,not using,married,4,female,respondent's home,no,15,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,0.0
+27,amhara,rural,primary,orthodox,8,3,richest,1,implants/norplant,married,4,male,respondent's home,no,20,no,yes,Yes,5.0,Low,1.0,Low,0.0,Low,3.0,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+34,amhara,rural,no education,muslim,7,1,middle,1,injections,married,4,male,government health center,no,16,no,no,No,4.0,Low,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+40,amhara,rural,no education,orthodox,6,1,poorer,1,not using,married,5,female,respondent's home,no,22,no,no,No,6.0,High,0.0,Low,0.0,Low,2.0,Low,1.0,Low,0.0,Low,0.0,Low,0,2.0
+17,amhara,rural,no education,orthodox,6,1,poorer,1,not using,divorced,1,female,government health center,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,2.0,Low,1.0,Low,0.0,Low,0.0,Low,1,1.0
+45,amhara,rural,no education,orthodox,7,1,richer,1,not using,married,8,male,respondent's home,no,20,no,no,No,5.0,Low,0.0,Low,0.0,Low,4.0,High,1.0,Low,0.0,Low,0.0,Low,1,0.0
+30,amhara,rural,no education,orthodox,6,2,richer,1,not using,married,6,female,respondent's home,no,23,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+30,amhara,rural,no education,orthodox,6,1,middle,1,not using,married,5,male,respondent's home,no,20,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,4.0
+25,amhara,rural,no education,orthodox,6,1,poorer,1,implants/norplant,married,5,male,respondent's home,no,15,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,2.0,Low,0.5,High,0.5,High,0,0.0
+33,amhara,rural,no education,orthodox,6,1,middle,1,not using,married,5,female,respondent's home,yes,18,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,0.0,Low,0.0,Low,0,3.0
+35,amhara,rural,no education,orthodox,6,1,middle,1,not using,married,4,female,respondent's home,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,1.0,Low,0.0,Low,0.0,Low,1,1.0
+30,amhara,rural,no education,orthodox,6,3,middle,1,not using,married,5,female,government health center,no,17,yes,no,Yes,5.5,High,0.0,Low,0.5,High,2.5,Low,3.0,Low,0.5,High,0.0,Low,1,3.0
+28,amhara,rural,no education,orthodox,6,1,middle,1,injections,married,4,female,government health center,no,22,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,1.0,High,0,5.0
+28,oromia,urban,primary,muslim,8,2,richest,1,injections,married,4,male,government hospital,no,22,yes,yes,Yes,9.0,High,0.5,Low,0.5,High,4.5,High,4.5,High,0.5,High,0.0,Low,0,9.0
+35,oromia,rural,no education,orthodox,6,2,middle,1,not using,married,4,male,respondent's home,no,16,no,no,No,6.0,High,0.0,Low,1.0,High,3.0,Low,0.0,Low,1.0,High,0.0,Low,1,0.0
+23,oromia,rural,no education,muslim,6,3,poorest,1,not using,married,4,male,respondent's home,no,17,no,no,No,5.0,Low,0.5,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+25,oromia,rural,no education,muslim,6,3,poorest,2,not using,married,4,male,respondent's home,no,14,no,no,No,5.5,High,0.0,Low,0.0,Low,3.0,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+40,oromia,rural,no education,muslim,6,1,poorer,1,not using,married,6,female,government health center,no,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+26,oromia,rural,primary,muslim,7,2,middle,1,standard days method (sdm),married,4,female,respondent's home,no,12,yes,no,Yes,7.5,High,1.0,Low,0.0,Low,3.0,Low,2.5,Low,0.0,Low,0.0,Low,1,0.0
+25,oromia,rural,primary,protestant,6,2,middle,2,implants/norplant,married,5,female,respondent's home,no,14,no,no,No,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,4.0
+25,oromia,rural,primary,protestant,6,2,poorer,1,not using,married,5,male,government health center,no,17,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,4.0
+28,oromia,rural,no education,protestant,6,3,poorest,1,lactational amenorrhea (lam),married,4,male,respondent's home,no,21,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+22,oromia,rural,primary,protestant,6,2,richer,1,not using,married,4,female,government health center,no,15,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+42,oromia,rural,no education,orthodox,6,1,poorer,1,lactational amenorrhea (lam),married,4,male,respondent's home,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+27,somali,rural,no education,muslim,6,3,poorest,1,lactational amenorrhea (lam),married,4,female,respondent's home,no,15,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+42,somali,rural,no education,muslim,6,4,poorest,1,not using,married,7,male,respondent's home,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+30,somali,rural,no education,muslim,7,3,poorest,1,not using,married,4,female,respondent's home,no,15,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+28,somali,rural,no education,muslim,7,2,poorest,1,not using,married,6,male,respondent's home,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+25,somali,rural,no education,muslim,6,2,poorest,1,not using,married,4,female,respondent's home,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+27,somali,rural,primary,muslim,6,2,poorest,1,not using,married,4,female,respondent's home,no,18,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,somali,rural,no education,muslim,6,2,poorest,1,not using,married,4,male,respondent's home,no,12,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+26,somali,rural,no education,muslim,6,3,poorest,1,not using,married,4,female,government hospital,no,23,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,somali,rural,no education,muslim,6,2,poorest,1,not using,married,4,male,government health center,no,12,no,no,No,5.0,Low,0.5,Low,0.5,High,1.0,Low,0.5,Low,1.0,High,0.0,Low,1,0.0
+30,benishangul,urban,no education,muslim,6,2,poorer,1,not using,married,4,female,government health center,no,22,yes,no,Yes,6.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,2.0
+25,benishangul,urban,higher,muslim,6,1,richest,1,iud,married,1,male,government hospital,no,18,yes,yes,Yes,5.5,High,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+28,benishangul,rural,no education,muslim,6,1,poorer,1,injections,married,6,female,government health post,yes,20,no,no,No,6.5,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+27,benishangul,rural,no education,muslim,6,1,poorer,1,injections,married,4,male,government health post,no,22,yes,no,Yes,6.5,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,3.0
+43,benishangul,rural,no education,muslim,6,1,poorer,1,implants/norplant,married,8,female,government health center,no,17,no,no,No,4.0,Low,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,0.0,Low,0,4.0
+25,benishangul,rural,primary,muslim,7,2,poorer,2,not using,married,6,male,respondent's home,no,12,no,no,No,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,3.0
+25,benishangul,rural,no education,muslim,6,2,poorest,2,implants/norplant,married,5,male,other,no,21,no,no,No,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,5.0
+30,benishangul,rural,no education,traditional,13,3,poorest,1,not using,married,4,female,respondent's home,yes,22,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+47,benishangul,rural,no education,protestant,7,2,poorest,2,not using,married,6,male,respondent's home,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+30,benishangul,rural,no education,orthodox,7,1,richer,1,not using,married,6,male,respondent's home,no,16,yes,no,Yes,7.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+25,benishangul,rural,primary,protestant,6,1,poorest,1,not using,no longer living together/separated,2,male,respondent's home,no,15,yes,no,Yes,4.5,Low,1.0,Low,0.5,High,1.5,Low,2.5,Low,0.5,High,0.0,Low,1,2.0
+24,benishangul,rural,primary,muslim,6,2,poorest,1,not using,married,4,male,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,5.0,High,0.0,Low,0.0,Low,0,5.0
+26,benishangul,rural,no education,muslim,6,3,poorest,2,not using,married,4,male,respondent's home,no,19,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,5.0,High,0.0,Low,0.0,Low,0,5.0
+38,snnpr,urban,no education,protestant,6,1,middle,1,implants/norplant,married,9,female,respondent's home,no,12,no,no,No,4.5,Low,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+30,snnpr,rural,primary,protestant,6,1,poorest,1,not using,married,6,female,respondent's home,no,20,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,4.0,High,0.0,Low,0.0,Low,1,5.0
+26,snnpr,rural,primary,catholic,6,2,poorer,1,not using,married,5,female,respondent's home,yes,13,no,no,No,9.0,High,1.0,Low,0.0,Low,1.5,Low,3.0,Low,0.0,Low,0.5,High,1,2.0
+34,snnpr,rural,secondary,protestant,6,2,richest,2,injections,married,6,male,government health center,no,12,yes,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+25,snnpr,rural,primary,protestant,6,1,richer,1,pill,married,2,female,respondent's home,yes,14,yes,no,Yes,6.0,High,0.5,Low,1.0,High,3.0,Low,0.5,Low,0.0,Low,0.0,Low,1,4.0
+35,snnpr,rural,no education,protestant,6,1,middle,1,injections,married,7,female,respondent's home,no,13,yes,no,Yes,6.0,High,0.5,Low,1.0,High,3.0,Low,0.5,Low,0.0,Low,0.0,Low,0,1.0
+28,snnpr,rural,no education,orthodox,6,2,poorer,1,injections,married,4,male,respondent's home,no,20,no,no,No,5.5,High,0.0,Low,0.0,Low,2.5,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+23,snnpr,rural,secondary,protestant,6,2,middle,1,emergency contraception,married,2,female,respondent's home,no,15,no,no,No,7.0,High,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+40,snnpr,rural,no education,protestant,6,2,poorer,1,not using,married,4,male,respondent's home,no,16,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,1.0,Low,0.0,Low,0.0,Low,1,2.0
+16,snnpr,rural,no education,orthodox,6,4,poorest,2,injections,married,4,female,government health center,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,3.0
+28,snnpr,rural,no education,protestant,6,3,poorest,1,injections,married,4,male,respondent's home,no,15,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,1.0,High,0.0,Low,0,0.0
+30,snnpr,rural,no education,protestant,6,1,poorer,1,injections,married,4,female,respondent's home,no,12,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+30,snnpr,rural,no education,protestant,6,1,poorer,1,injections,married,3,male,government health center,yes,14,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,snnpr,rural,no education,muslim,6,1,poorer,1,implants/norplant,married,4,female,government health center,yes,16,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.5,High,0,4.0
+25,snnpr,rural,no education,muslim,6,2,richer,1,injections,married,5,female,government health center,yes,23,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.5,High,0,3.0
+28,snnpr,rural,no education,muslim,6,1,richer,1,injections,married,4,male,government health center,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.5,High,0,3.0
+32,snnpr,rural,primary,muslim,6,2,poorer,1,injections,married,5,female,government health center,no,18,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,gambela,urban,primary,protestant,7,2,poorer,1,not using,married,5,male,government hospital,no,20,no,no,No,5.0,Low,2.0,High,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+29,gambela,urban,primary,protestant,6,1,richest,1,injections,married,4,male,government hospital,no,21,no,yes,Yes,5.0,Low,1.0,Low,0.0,Low,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+30,gambela,rural,primary,protestant,6,3,poorest,1,not using,married,8,female,other,no,12,no,no,No,5.5,High,2.0,High,0.0,Low,2.0,Low,3.0,Low,0.0,Low,0.0,Low,1,0.0
+18,gambela,rural,secondary,protestant,6,0,poorest,1,not using,married,2,female,respondent's home,no,23,no,no,No,5.5,High,2.0,High,0.0,Low,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,0.0
+28,gambela,rural,primary,protestant,6,2,middle,1,implants/norplant,married,5,female,government health center,no,23,no,no,No,5.5,High,2.0,High,0.0,Low,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+38,gambela,rural,no education,orthodox,6,2,poorer,1,injections,married,7,female,respondent's home,no,18,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,0.0
+35,gambela,rural,no education,other,6,2,poorest,1,not using,widowed,5,male,respondent's home,no,18,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+32,gambela,rural,primary,protestant,6,2,poorer,2,not using,married,5,male,respondent's home,no,22,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,3.0
+26,gambela,rural,secondary,protestant,8,3,poorest,1,not using,married,4,male,other home,no,19,no,no,No,8.0,High,1.0,Low,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+32,gambela,rural,no education,muslim,6,2,richer,1,injections,married,5,male,respondent's home,yes,12,yes,no,Yes,7.5,High,0.5,Low,0.5,High,3.0,Low,5.0,High,0.5,High,0.5,High,0,4.0
+34,gambela,rural,primary,protestant,6,1,poorer,1,not using,divorced,6,male,respondent's home,no,16,no,no,No,5.5,High,1.0,Low,0.0,Low,1.5,Low,1.5,Low,0.0,Low,0.0,Low,0,3.0
+25,gambela,rural,higher,catholic,7,2,poorer,1,pill,married,4,female,government health center,no,13,no,no,No,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+25,harari,urban,no education,muslim,6,2,richest,1,not using,married,4,female,respondent's home,no,19,no,no,No,6.0,High,0.5,Low,0.5,High,5.0,High,2.5,Low,0.5,High,0.0,Low,1,3.0
+25,harari,urban,primary,muslim,6,3,richest,1,not using,married,4,male,government hospital,no,12,yes,no,Yes,6.0,High,0.5,Low,0.5,High,5.0,High,2.5,Low,0.5,High,0.0,Low,0,2.0
+32,harari,urban,primary,muslim,6,1,richest,1,injections,married,4,male,government hospital,no,15,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.0,High,1.0,High,1.0,High,0,6.0
+31,harari,urban,primary,muslim,6,2,richest,1,not using,married,4,female,government hospital,no,15,yes,yes,Yes,6.0,High,0.5,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,0.0
+26,harari,urban,no education,muslim,6,1,richer,1,not using,divorced,2,male,government hospital,no,13,no,no,No,6.0,High,0.5,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,2.0
+21,harari,rural,primary,muslim,7,2,middle,1,not using,married,4,female,respondent's home,yes,23,no,no,No,8.0,High,0.5,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+27,harari,rural,no education,muslim,6,2,richer,1,not using,married,5,female,respondent's home,no,19,no,no,No,6.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+25,harari,rural,secondary,muslim,6,3,richer,2,not using,married,4,male,government health center,no,12,no,yes,Yes,5.5,High,1.5,High,1.0,High,4.5,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+23,harari,rural,primary,muslim,6,3,richest,1,lactational amenorrhea (lam),married,4,female,government hospital,no,13,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,0.0
+25,addis adaba,urban,no education,protestant,6,1,richest,1,implants/norplant,married,2,female,government hospital,no,13,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+35,addis adaba,urban,primary,muslim,7,1,richest,1,not using,married,4,female,private hospital,no,14,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+18,addis adaba,urban,primary,orthodox,6,1,richest,1,not using,never in union,1,female,respondent's home,yes,16,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,1.0,High,0,3.0
+28,dire dawa,urban,primary,muslim,6,2,richest,1,lactational amenorrhea (lam),married,4,male,government health center,no,14,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,3.5,High,1.0,High,0.0,Low,0,3.0
+27,dire dawa,urban,primary,protestant,9,1,richest,1,implants/norplant,married,4,male,government health center,no,23,yes,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,6.0
+35,dire dawa,urban,primary,orthodox,6,2,richest,1,implants/norplant,married,4,female,government hospital,no,23,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,9.0
+38,dire dawa,urban,no education,muslim,6,2,richest,1,lactational amenorrhea (lam),married,8,female,government hospital,no,15,no,no,No,6.0,High,0.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,6.0
+35,dire dawa,urban,no education,muslim,6,1,richer,1,injections,married,4,female,government health center,no,14,no,no,No,5.0,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,6.0
+25,dire dawa,rural,primary,muslim,6,2,poorer,1,lactational amenorrhea (lam),married,4,male,government health post,yes,12,yes,no,Yes,6.5,High,0.5,Low,1.0,High,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,5.0
+32,dire dawa,rural,higher,muslim,7,1,richest,1,lactational amenorrhea (lam),married,3,male,government health center,no,23,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+23,dire dawa,rural,no education,muslim,6,3,poorest,1,not using,married,4,female,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,9.0
+22,dire dawa,rural,no education,muslim,6,2,poorer,2,not using,married,4,male,government health center,no,17,no,no,No,5.5,High,0.0,Low,0.0,Low,2.0,Low,3.5,High,0.5,High,0.0,Low,0,5.0
+36,tigray,urban,secondary,orthodox,7,2,richest,1,injections,married,6,male,government hospital,no,13,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,6.0
+32,tigray,rural,no education,orthodox,7,2,poorest,1,not using,married,6,female,respondent's home,no,19,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,1.0,Low,0.0,Low,0.0,Low,0,1.0
+20,tigray,rural,primary,orthodox,7,0,poorest,1,not using,no longer living together/separated,1,male,government health center,no,19,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,6.0,High,1.0,High,0.0,Low,0,6.0
+32,tigray,rural,primary,orthodox,7,2,middle,1,injections,married,5,female,government health center,yes,16,yes,no,Yes,6.5,High,0.5,Low,0.5,High,2.0,Low,3.5,High,0.5,High,1.0,High,0,4.0
+34,tigray,rural,no education,orthodox,7,2,richer,1,not using,married,5,female,respondent's home,yes,18,yes,no,Yes,6.0,High,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+34,tigray,rural,no education,orthodox,7,2,middle,1,not using,married,7,female,government health center,no,20,no,no,No,6.0,High,0.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,1.0
+27,tigray,rural,no education,orthodox,7,1,poorest,1,not using,married,2,female,respondent's home,no,13,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,4.0
+35,tigray,rural,no education,orthodox,7,2,poorest,1,injections,married,5,female,respondent's home,yes,18,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,1.0
+38,tigray,rural,primary,orthodox,7,1,middle,1,not using,divorced,7,male,respondent's home,no,20,no,no,No,8.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,5.0
+30,tigray,rural,primary,orthodox,7,3,poorer,1,not using,married,5,female,government health center,no,20,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.5,Low,5.0,High,1.0,High,0.0,Low,0,5.0
+21,tigray,rural,secondary,orthodox,7,1,richer,1,not using,divorced,1,female,government health center,no,12,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,8.0
+30,afar,urban,no education,muslim,8,4,poorest,3,not using,married,5,male,government health center,no,14,no,no,No,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+32,afar,urban,no education,muslim,8,2,poorest,1,not using,married,7,male,government hospital,no,13,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.5,High,0.0,Low,1,6.0
+24,afar,urban,primary,muslim,7,2,richest,1,injections,married,3,female,government hospital,no,22,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.5,High,0.0,Low,1,4.0
+26,afar,urban,no education,muslim,7,2,richest,1,not using,married,4,male,government hospital,no,13,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.5,High,0.0,Low,0,4.0
+28,afar,rural,no education,muslim,7,2,poorest,1,not using,married,5,male,respondent's home,no,23,yes,no,Yes,5.5,High,0.0,Low,0.5,High,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+37,afar,rural,no education,muslim,7,2,richer,1,not using,married,10,male,government health center,no,12,no,no,No,7.0,High,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+25,afar,rural,primary,muslim,8,3,poorest,2,not using,divorced,2,male,respondent's home,no,23,no,no,No,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+21,afar,rural,no education,muslim,7,2,poorest,1,not using,married,1,male,government health center,no,17,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.5,High,0.0,Low,1,2.0
+30,afar,rural,no education,muslim,7,1,poorest,2,not using,married,7,female,respondent's home,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.0,Low,0.0,Low,1,3.0
+35,afar,rural,no education,muslim,7,3,poorest,1,pill,married,5,male,respondent's home,yes,17,no,no,No,6.5,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+29,afar,rural,no education,muslim,7,3,poorest,1,not using,married,5,male,respondent's home,no,17,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,1,0.0
+48,amhara,rural,no education,orthodox,7,1,middle,1,injections,married,10,male,government health center,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+22,amhara,rural,primary,orthodox,8,2,poorest,1,not using,married,5,male,respondent's home,yes,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,0,0.0
+38,amhara,rural,primary,orthodox,8,1,richer,1,injections,married,6,female,government health center,no,13,yes,no,Yes,3.0,Low,1.0,Low,0.0,Low,4.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+43,amhara,rural,no education,orthodox,7,1,poorer,1,injections,married,6,female,government health center,no,15,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,3.0
+47,amhara,rural,no education,orthodox,7,1,richest,1,not using,married,8,male,government health center,no,19,no,no,No,4.0,Low,1.0,Low,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,4.0
+36,amhara,rural,no education,orthodox,7,2,poorer,1,not using,married,7,female,respondent's home,no,16,no,no,No,5.0,Low,0.0,Low,0.0,Low,2.0,Low,1.0,Low,0.0,Low,0.0,Low,1,1.0
+22,amhara,rural,no education,orthodox,7,0,middle,1,not using,married,1,female,respondent's home,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,2.0,Low,1.0,Low,0.0,Low,0.0,Low,1,1.0
+45,amhara,rural,no education,orthodox,7,2,poorest,1,not using,married,7,male,respondent's home,no,21,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+42,amhara,rural,no education,orthodox,7,2,poorest,1,not using,married,7,female,respondent's home,no,22,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+36,amhara,rural,no education,orthodox,7,1,poorer,1,not using,married,5,male,respondent's home,no,22,no,no,No,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+35,amhara,rural,no education,orthodox,7,1,middle,1,injections,married,5,male,government health center,yes,17,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,2.0,Low,0.5,High,0.5,High,0,4.0
+36,amhara,rural,no education,orthodox,7,2,poorest,1,not using,married,5,male,government health center,no,14,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,4.0
+30,amhara,rural,no education,orthodox,7,2,poorest,1,not using,married,6,female,respondent's home,no,19,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,0,4.0
+34,amhara,rural,no education,orthodox,7,1,poorer,1,injections,married,5,male,government health post,yes,16,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,1.0,High,0,4.0
+31,amhara,rural,no education,orthodox,7,2,poorest,1,not using,divorced,6,male,respondent's home,no,22,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,5.0,High,0.0,Low,0.0,Low,0,5.0
+35,oromia,urban,no education,muslim,7,2,poorer,1,not using,married,7,male,government hospital,no,15,no,no,No,6.5,High,1.0,Low,0.5,High,3.5,High,4.0,High,1.0,High,0.5,High,0,4.0
+39,oromia,urban,primary,muslim,9,1,richest,1,injections,married,5,male,government hospital,no,13,yes,yes,Yes,6.5,High,1.0,Low,0.5,High,3.5,High,4.0,High,1.0,High,0.5,High,0,4.0
+40,oromia,urban,no education,muslim,10,2,richer,2,pill,married,7,female,respondent's home,no,15,no,no,No,9.0,High,0.5,Low,0.5,High,4.5,High,4.5,High,0.5,High,0.0,Low,0,0.0
+30,oromia,urban,no education,protestant,7,4,richest,2,injections,married,5,male,respondent's home,no,13,no,yes,Yes,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,0,4.0
+25,oromia,urban,primary,protestant,8,3,richer,1,injections,married,2,male,respondent's home,no,17,yes,yes,Yes,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,1,1.0
+28,oromia,rural,no education,muslim,7,2,middle,1,not using,married,6,male,respondent's home,no,21,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+26,oromia,rural,primary,muslim,7,1,richest,1,not using,married,1,male,government hospital,no,21,yes,yes,Yes,4.5,Low,1.0,Low,0.5,High,4.5,High,4.0,High,0.5,High,0.0,Low,0,4.0
+35,oromia,rural,no education,orthodox,7,1,poorer,1,not using,married,5,female,respondent's home,no,20,no,no,No,7.0,High,0.0,Low,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+30,oromia,rural,primary,muslim,9,3,middle,1,not using,married,5,male,respondent's home,yes,15,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+30,oromia,rural,no education,muslim,7,2,poorest,1,not using,married,5,female,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+32,oromia,rural,no education,muslim,7,2,poorest,1,not using,married,7,female,respondent's home,no,14,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+28,oromia,rural,primary,protestant,7,2,middle,1,injections,married,5,female,government health center,no,20,no,no,No,4.0,Low,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+33,somali,urban,no education,muslim,8,4,poorest,2,not using,married,9,male,respondent's home,no,23,no,no,No,7.5,High,0.0,Low,0.0,Low,2.5,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+31,somali,urban,no education,muslim,8,3,poorest,1,not using,married,9,female,ngo: health facility,no,17,no,no,No,7.5,High,0.0,Low,0.0,Low,2.5,Low,3.0,Low,1.0,High,0.0,Low,0,4.0
+30,somali,urban,no education,muslim,7,3,richer,1,not using,married,5,male,ngo: health facility,no,21,no,no,No,7.5,High,0.0,Low,0.0,Low,2.5,Low,3.0,Low,1.0,High,0.0,Low,0,0.0
+26,somali,rural,no education,muslim,7,2,poorest,1,not using,married,6,male,respondent's home,no,15,no,no,No,12.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+32,somali,rural,no education,muslim,7,3,poorest,1,not using,married,6,male,respondent's home,no,16,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+27,somali,rural,no education,muslim,7,2,poorest,1,not using,married,5,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,somali,rural,no education,muslim,7,2,poorest,1,not using,married,6,male,respondent's home,yes,20,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+24,somali,rural,primary,muslim,7,3,poorest,1,not using,married,5,male,respondent's home,no,19,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+35,somali,rural,primary,muslim,8,2,poorest,3,not using,married,8,female,respondent's home,yes,13,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.5,High,0,2.0
+35,somali,rural,no education,muslim,7,2,poorest,1,not using,married,6,male,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+28,somali,rural,primary,muslim,7,2,middle,1,not using,married,7,female,respondent's home,no,12,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+30,benishangul,rural,no education,muslim,7,2,poorer,1,not using,married,7,male,government health post,no,14,no,no,No,6.5,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,1,4.0
+40,benishangul,rural,no education,muslim,7,1,poorer,1,not using,living with partner,8,male,government health post,yes,21,no,no,No,6.5,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,5.0
+32,benishangul,rural,no education,muslim,7,1,poorest,1,not using,married,6,female,government health center,no,21,yes,no,Yes,7.5,High,0.0,Low,0.0,Low,1.5,Low,3.5,High,1.0,High,0.0,Low,0,0.0
+28,benishangul,rural,no education,protestant,7,2,poorest,1,not using,married,6,female,other,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+47,benishangul,rural,no education,protestant,7,2,poorest,2,not using,married,7,female,respondent's home,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,4.0
+32,benishangul,rural,no education,muslim,7,2,richer,1,injections,married,5,female,government health center,no,16,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+38,benishangul,rural,no education,orthodox,8,2,middle,1,not using,married,5,female,respondent's home,no,18,no,no,No,7.0,High,0.5,Low,0.0,Low,3.5,High,3.0,Low,0.5,High,0.5,High,0,3.0
+35,benishangul,rural,no education,muslim,7,1,poorest,1,not using,married,8,male,government health center,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,5.0,High,0.0,Low,0.0,Low,0,5.0
+35,snnpr,urban,primary,muslim,7,2,richest,1,not using,married,5,female,government health center,no,14,yes,yes,Yes,4.5,Low,1.0,Low,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,3.0
+28,snnpr,rural,no education,muslim,7,2,poorer,1,not using,married,5,female,government health center,yes,17,no,no,No,7.0,High,1.0,Low,0.0,Low,2.0,Low,5.0,High,1.0,High,1.0,High,0,3.0
+35,snnpr,rural,primary,muslim,7,3,middle,2,not using,married,7,male,government health center,no,20,no,no,No,7.0,High,1.0,Low,0.0,Low,2.0,Low,5.0,High,1.0,High,1.0,High,0,6.0
+33,snnpr,rural,no education,orthodox,8,2,poorer,2,not using,married,5,female,respondent's home,no,19,yes,no,Yes,8.0,High,0.0,Low,1.0,High,2.0,Low,4.5,High,0.0,Low,0.0,Low,0,3.0
+30,snnpr,rural,primary,protestant,7,4,middle,1,not using,married,5,female,government hospital,no,21,yes,no,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,7.0,High,1.0,High,0.0,Low,0,4.0
+35,snnpr,rural,no education,protestant,7,2,middle,1,injections,married,7,male,respondent's home,no,20,yes,no,Yes,6.0,High,0.5,Low,1.0,High,3.0,Low,0.5,Low,0.0,Low,0.0,Low,1,0.0
+26,snnpr,rural,higher,protestant,7,1,richer,1,implants/norplant,married,1,male,government health center,no,15,yes,no,Yes,7.0,High,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+25,snnpr,rural,primary,protestant,7,2,richer,1,not using,married,5,male,government health center,no,18,yes,no,Yes,7.0,High,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,0,4.0
+35,snnpr,rural,primary,protestant,7,1,richer,1,injections,married,6,male,government health center,no,18,yes,no,Yes,7.0,High,1.0,Low,1.0,High,4.0,High,4.0,High,1.0,High,0.0,Low,1,0.0
+35,snnpr,rural,no education,protestant,7,2,middle,1,injections,married,5,male,respondent's home,no,21,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,1.0,Low,0.0,Low,0.0,Low,0,0.0
+25,snnpr,rural,no education,protestant,8,1,middle,1,injections,married,5,male,respondent's home,no,17,no,no,No,4.0,Low,2.0,High,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,2.0
+28,snnpr,rural,no education,orthodox,7,2,poorest,1,not using,married,5,female,respondent's home,no,12,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+25,snnpr,rural,no education,orthodox,7,2,middle,1,not using,married,3,male,government health post,no,18,yes,no,Yes,6.5,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,1.0,High,0.0,Low,0,5.0
+27,snnpr,rural,primary,protestant,7,3,richer,2,not using,married,5,male,respondent's home,no,12,no,no,No,5.5,High,1.5,High,0.5,High,4.5,High,2.0,Low,0.5,High,0.5,High,0,0.0
+33,snnpr,rural,no education,protestant,7,1,middle,1,not using,married,8,male,government health post,no,18,no,no,No,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+35,snnpr,rural,no education,orthodox,7,1,richer,1,not using,married,4,female,government health post,no,17,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,1,2.0
+45,snnpr,rural,no education,orthodox,7,2,poorest,1,injections,married,5,female,government health center,yes,13,no,no,No,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+28,snnpr,rural,no education,orthodox,7,2,richer,2,injections,married,2,male,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,2.0
+27,snnpr,rural,no education,muslim,8,3,poorer,2,not using,married,5,female,respondent's home,no,15,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+40,gambela,rural,no education,orthodox,7,1,middle,1,injections,married,6,male,government health center,no,14,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+37,gambela,rural,no education,orthodox,7,2,poorest,1,not using,married,6,male,ngo: health facility,no,17,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,3.0
+32,gambela,rural,no education,protestant,7,2,poorest,1,injections,married,6,male,respondent's home,yes,20,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,4.0
+29,gambela,rural,no education,protestant,8,1,poorest,1,not using,married,5,female,government health center,no,14,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+30,gambela,rural,no education,traditional,7,2,poorest,1,not using,married,6,female,ngo: health facility,no,17,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+25,gambela,rural,primary,protestant,8,5,poorest,2,not using,married,6,male,government health post,yes,18,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+28,gambela,rural,no education,protestant,10,2,poorest,1,not using,married,6,male,government health center,no,16,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,1,4.0
+30,gambela,rural,primary,protestant,7,2,poorer,1,not using,married,5,male,respondent's home,yes,15,no,no,No,8.0,High,1.0,Low,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+18,gambela,rural,primary,muslim,7,3,richer,1,not using,no longer living together/separated,1,male,government health center,no,21,yes,no,Yes,3.0,Low,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,gambela,rural,primary,protestant,7,2,poorest,1,not using,married,6,female,respondent's home,no,21,no,no,No,5.5,High,1.0,Low,0.0,Low,1.5,Low,1.5,Low,0.5,High,0.0,Low,0,0.0
+33,harari,urban,higher,protestant,7,1,richest,1,male condom,married,1,male,private hospital,no,16,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,6.0,High,1.0,High,0.0,Low,0,8.0
+39,harari,urban,no education,protestant,7,1,richer,1,injections,married,6,male,government hospital,no,16,no,no,No,6.0,High,0.0,Low,1.0,High,5.0,High,2.0,Low,1.0,High,0.0,Low,0,0.0
+29,harari,rural,no education,muslim,7,2,poorer,1,not using,married,5,male,government health center,no,13,no,no,No,7.5,High,0.0,Low,0.0,Low,2.0,Low,2.0,Low,1.0,High,0.0,Low,1,2.0
+30,harari,rural,no education,muslim,7,2,poorer,1,injections,married,8,male,respondent's home,yes,15,no,no,No,7.5,High,0.0,Low,0.0,Low,1.5,Low,2.5,Low,0.0,Low,0.5,High,0,0.0
+30,harari,rural,no education,muslim,7,1,richer,1,not using,married,6,male,respondent's home,no,14,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,0.0
+25,harari,rural,no education,muslim,7,3,poorer,1,not using,married,5,female,respondent's home,no,12,no,no,No,8.0,High,0.5,Low,0.0,Low,2.0,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+41,addis adaba,urban,primary,orthodox,7,1,richest,1,not using,no longer living together/separated,1,male,government hospital,no,13,yes,yes,Yes,7.5,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,4.0
+38,addis adaba,urban,primary,muslim,9,2,richest,1,injections,married,5,female,private hospital,no,20,no,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+30,addis adaba,urban,no education,muslim,8,2,richest,2,injections,married,5,male,government health center,no,18,no,yes,Yes,3.5,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,5.0
+26,dire dawa,urban,secondary,muslim,7,1,richest,1,not using,divorced,1,male,government health center,no,17,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,1.0,High,0,4.0
+18,dire dawa,rural,secondary,muslim,7,2,richest,1,not using,married,1,female,government health center,no,20,no,yes,Yes,7.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+29,dire dawa,rural,primary,muslim,9,2,richest,1,implants/norplant,married,5,female,government health center,yes,15,yes,yes,Yes,7.0,High,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,7.0
+25,dire dawa,rural,no education,muslim,7,2,poorest,1,not using,married,5,male,respondent's home,no,17,no,no,No,6.5,High,0.5,Low,1.0,High,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,2.0
+45,dire dawa,rural,no education,muslim,7,1,poorest,1,not using,married,6,male,government health center,yes,22,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,1.0,High,0.0,Low,0,1.0
+40,dire dawa,rural,no education,muslim,7,2,poorest,2,not using,married,7,male,respondent's home,no,22,no,no,No,7.0,High,0.0,Low,0.5,High,1.0,Low,1.5,Low,0.0,Low,0.0,Low,0,0.0
+27,dire dawa,rural,no education,muslim,7,2,poorest,1,not using,married,5,female,respondent's home,no,12,yes,no,Yes,7.0,High,0.0,Low,0.5,High,1.0,Low,1.5,Low,0.0,Low,0.0,Low,0,3.0
+26,dire dawa,rural,no education,muslim,7,1,richest,1,injections,married,5,male,government hospital,yes,12,yes,no,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+28,dire dawa,rural,no education,muslim,7,3,poorest,2,periodic abstinence,married,5,female,respondent's home,yes,12,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,0.0
+48,dire dawa,rural,no education,muslim,7,1,poorest,1,not using,married,8,male,respondent's home,no,15,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,0.0
+28,dire dawa,rural,primary,muslim,7,2,poorer,1,not using,married,5,female,respondent's home,yes,23,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,3.0
+37,tigray,rural,primary,orthodox,8,2,middle,1,not using,married,6,female,government health center,yes,14,no,no,No,5.5,High,0.5,Low,0.0,Low,3.5,High,3.5,High,1.0,High,0.0,Low,0,3.0
+42,tigray,rural,no education,orthodox,8,1,poorest,1,not using,married,7,female,respondent's home,yes,21,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,3.0
+18,tigray,rural,secondary,orthodox,8,2,richest,1,not using,married,1,male,government health center,no,21,no,no,No,5.0,Low,1.5,High,0.0,Low,4.0,High,3.5,High,0.0,Low,0.0,Low,0,5.0
+34,tigray,rural,primary,muslim,8,2,middle,1,not using,married,7,male,government health center,no,17,yes,no,Yes,7.0,High,0.0,Low,0.5,High,2.0,Low,5.5,High,1.0,High,0.0,Low,0,6.0
+29,tigray,rural,no education,orthodox,8,2,poorer,1,injections,married,6,male,government health post,no,12,no,no,No,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,2.0
+36,tigray,rural,no education,orthodox,8,2,poorest,1,not using,married,6,male,respondent's home,no,19,yes,no,Yes,4.0,Low,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,0.0,Low,0,3.0
+42,tigray,rural,no education,orthodox,9,3,poorer,1,not using,married,10,male,respondent's home,no,12,no,no,No,8.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+40,tigray,rural,no education,orthodox,8,2,richer,1,implants/norplant,married,10,female,respondent's home,no,23,yes,no,Yes,8.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,2.0
+20,afar,urban,primary,muslim,8,1,middle,1,iud,married,1,female,government health center,no,13,no,no,No,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+40,afar,urban,no education,muslim,8,2,richer,2,not using,married,10,male,respondent's home,no,19,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,4.0,High,0.5,High,0.0,Low,1,6.0
+40,afar,rural,no education,muslim,9,4,poorest,2,not using,married,6,female,respondent's home,no,15,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+30,afar,rural,no education,muslim,8,2,poorer,1,not using,married,7,male,respondent's home,no,18,yes,no,Yes,5.5,High,0.0,Low,0.5,High,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+30,afar,rural,no education,muslim,8,3,poorest,1,not using,married,6,female,government health center,no,20,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,1.5,Low,0.5,High,0.0,Low,0,3.0
+17,afar,rural,primary,muslim,8,2,middle,1,not using,divorced,1,male,government health center,no,14,no,no,No,7.0,High,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,1,4.0
+36,afar,rural,no education,muslim,8,2,poorest,1,not using,widowed,7,female,respondent's home,no,16,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+28,afar,rural,no education,muslim,8,2,poorest,1,not using,married,6,male,respondent's home,no,15,yes,no,Yes,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+35,afar,rural,no education,muslim,8,3,richer,1,not using,married,6,male,respondent's home,no,23,yes,no,Yes,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+47,afar,rural,no education,muslim,8,2,poorest,1,not using,married,11,female,government hospital,no,14,no,no,No,6.5,High,0.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.0,Low,1,6.0
+32,afar,rural,no education,muslim,9,3,poorest,2,not using,married,7,female,respondent's home,no,19,no,no,No,5.5,High,0.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,1,3.0
+40,afar,rural,no education,muslim,8,1,poorest,1,not using,married,8,male,government hospital,no,17,yes,no,Yes,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,0,3.0
+29,afar,rural,no education,muslim,9,2,poorest,1,not using,married,6,male,respondent's home,no,17,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+35,amhara,rural,no education,orthodox,8,2,middle,1,not using,married,7,male,government health center,yes,18,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,1.0,High,0,7.0
+35,amhara,rural,no education,orthodox,9,2,poorer,1,not using,married,7,male,respondent's home,no,16,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,5.0,High,0.0,Low,0.0,Low,0,4.0
+35,oromia,urban,no education,orthodox,8,2,poorer,1,not using,married,6,male,government health center,yes,12,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,1.0,High,0,4.0
+25,oromia,rural,no education,protestant,8,2,poorer,1,injections,married,5,male,government health post,no,18,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,5.0
+35,oromia,rural,primary,protestant,8,2,richer,1,not using,married,7,female,government health post,yes,20,no,no,No,5.0,Low,1.0,Low,0.0,Low,2.0,Low,3.5,High,1.0,High,0.0,Low,0,3.0
+28,oromia,rural,no education,muslim,8,2,poorest,1,not using,married,6,female,respondent's home,no,18,no,no,No,5.0,Low,0.5,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+33,oromia,rural,no education,muslim,8,2,poorer,1,not using,married,6,male,respondent's home,no,18,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+42,oromia,rural,no education,muslim,8,2,middle,1,withdrawal,married,11,female,government hospital,no,14,no,no,No,7.5,High,1.0,Low,0.0,Low,3.0,Low,2.5,Low,0.0,Low,0.0,Low,1,4.0
+35,oromia,rural,no education,orthodox,8,2,poorer,1,implants/norplant,married,6,female,government health center,no,12,yes,no,Yes,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,5.0
+29,oromia,rural,no education,protestant,8,3,poorest,2,not using,married,7,female,respondent's home,no,12,no,no,No,6.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,0.0
+26,oromia,rural,no education,traditional,8,1,poorest,1,not using,married,5,male,respondent's home,no,21,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,3.0
+40,oromia,rural,no education,protestant,9,1,poorest,1,not using,married,10,female,respondent's home,no,13,no,no,No,4.0,Low,1.0,Low,0.0,Low,2.0,Low,3.0,Low,0.5,High,0.0,Low,1,0.0
+40,oromia,rural,no education,muslim,8,2,poorest,1,not using,widowed,10,female,government health post,no,20,yes,no,Yes,8.0,High,1.0,Low,1.0,High,4.0,High,3.5,High,1.0,High,0.0,Low,0,2.0
+30,oromia,rural,no education,muslim,8,2,poorer,1,not using,married,6,male,other,no,20,no,no,No,8.0,High,1.0,Low,1.0,High,4.0,High,3.5,High,1.0,High,0.0,Low,1,4.0
+31,somali,rural,no education,muslim,8,4,poorest,1,not using,married,7,male,respondent's home,no,13,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+30,somali,rural,no education,muslim,10,2,poorest,1,not using,married,7,male,respondent's home,no,20,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+27,somali,rural,no education,muslim,10,3,poorest,1,not using,married,6,male,respondent's home,no,14,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+35,somali,rural,primary,muslim,9,2,poorer,2,not using,married,8,female,government hospital,no,21,no,no,No,9.0,High,1.0,Low,0.0,Low,1.5,Low,2.5,Low,1.0,High,0.0,Low,0,3.0
+36,somali,rural,no education,muslim,8,2,middle,1,not using,married,6,male,respondent's home,no,12,yes,no,Yes,8.0,High,0.0,Low,1.0,High,3.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+32,somali,rural,primary,muslim,8,3,poorest,1,not using,married,6,male,respondent's home,no,22,no,no,No,6.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,0.0,Low,0.5,High,1,4.0
+28,somali,rural,no education,muslim,8,2,poorest,2,not using,married,6,male,respondent's home,no,12,no,no,No,8.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+32,somali,rural,no education,muslim,8,1,poorest,1,not using,married,6,male,respondent's home,no,13,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+35,somali,rural,no education,muslim,8,3,poorest,2,not using,married,6,female,government health center,no,12,yes,no,Yes,5.0,Low,0.5,Low,0.5,High,1.0,Low,0.5,Low,1.0,High,0.0,Low,1,0.0
+30,benishangul,urban,primary,muslim,8,2,poorer,1,not using,married,6,female,government health post,no,18,yes,no,Yes,6.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,6.0
+25,benishangul,rural,no education,muslim,8,2,poorer,1,not using,married,7,female,government health post,no,22,yes,no,Yes,6.5,High,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,5.0
+42,benishangul,rural,no education,muslim,8,2,richer,1,not using,married,8,female,government health post,no,22,yes,no,Yes,4.0,Low,0.0,Low,0.0,Low,3.0,Low,5.0,High,1.0,High,0.0,Low,0,3.0
+35,benishangul,rural,no education,muslim,10,2,poorest,1,not using,married,7,male,government health center,no,22,no,no,No,6.0,High,1.0,Low,0.0,Low,2.0,Low,3.5,High,0.0,Low,0.0,Low,0,4.0
+29,benishangul,rural,secondary,muslim,8,2,middle,1,implants/norplant,married,7,female,government health center,no,14,yes,no,Yes,6.5,High,1.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+45,benishangul,rural,no education,muslim,8,1,poorest,1,not using,married,7,female,other,no,22,no,no,No,7.5,High,0.0,Low,0.0,Low,1.5,Low,3.5,High,1.0,High,0.0,Low,0,0.0
+24,benishangul,rural,primary,orthodox,8,2,poorer,1,injections,married,1,female,respondent's home,no,21,yes,no,Yes,7.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+33,snnpr,rural,no education,orthodox,8,2,poorer,2,not using,married,6,female,respondent's home,no,19,yes,no,Yes,8.0,High,0.0,Low,1.0,High,2.0,Low,4.5,High,0.0,Low,0.0,Low,0,6.0
+26,snnpr,rural,primary,protestant,12,5,poorest,1,not using,married,6,female,respondent's home,no,22,no,no,No,9.0,High,1.0,Low,0.0,Low,1.5,Low,3.0,Low,0.0,Low,0.5,High,1,4.0
+25,snnpr,rural,no education,other,8,2,poorest,1,not using,married,6,female,respondent's home,no,21,no,no,No,6.0,High,0.5,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+34,snnpr,rural,no education,catholic,8,1,richer,1,not using,married,6,female,respondent's home,no,23,no,no,No,4.0,Low,0.0,Low,0.0,Low,4.0,High,0.0,Low,0.0,Low,0.0,Low,0,0.0
+30,snnpr,rural,no education,orthodox,8,4,poorest,1,not using,married,6,female,respondent's home,yes,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+27,snnpr,rural,secondary,orthodox,8,3,richer,1,not using,married,5,male,government health center,yes,13,yes,no,Yes,7.0,High,0.0,Low,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,6.0
+20,snnpr,rural,primary,orthodox,8,1,middle,1,not using,married,1,male,respondent's home,no,15,no,no,No,5.0,Low,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+27,snnpr,rural,no education,muslim,8,3,poorer,2,not using,married,6,female,respondent's home,no,15,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+35,snnpr,rural,no education,muslim,8,2,poorer,1,not using,married,7,male,government health center,no,16,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,snnpr,rural,no education,muslim,8,2,poorer,1,not using,married,6,male,government health center,no,19,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+18,gambela,urban,primary,protestant,8,1,richer,1,not using,married,1,female,ngo: health facility,no,17,no,no,No,5.0,Low,2.0,High,0.0,Low,4.0,High,3.0,Low,1.0,High,0.0,Low,0,2.0
+30,gambela,rural,no education,traditional,8,2,poorest,1,not using,married,6,female,ngo: health facility,no,17,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,2.0,Low,0.0,Low,0.0,Low,1,0.0
+25,gambela,rural,primary,protestant,8,5,poorest,2,not using,married,5,male,government health post,no,18,no,no,No,7.0,High,1.0,Low,0.0,Low,1.0,Low,3.0,Low,1.0,High,0.0,Low,1,3.0
+28,gambela,rural,secondary,other,8,2,poorer,1,pill,divorced,4,male,government health center,no,17,no,no,No,5.0,Low,2.0,High,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,0,4.0
+40,harari,urban,no education,muslim,8,1,richest,1,implants/norplant,married,6,female,government hospital,yes,21,yes,yes,Yes,6.0,High,0.5,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,4.0
+35,harari,rural,primary,muslim,8,2,richer,1,implants/norplant,married,8,female,respondent's home,no,19,no,no,No,8.0,High,0.5,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+30,harari,rural,no education,muslim,8,2,poorer,2,implants/norplant,married,8,male,respondent's home,no,16,yes,no,Yes,8.0,High,0.5,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,0.0
+35,harari,rural,no education,muslim,8,2,middle,1,not using,married,7,male,government hospital,no,19,no,no,No,8.0,High,0.5,Low,0.0,Low,3.0,Low,3.0,Low,0.0,Low,0.0,Low,0,3.0
+30,harari,rural,no education,muslim,8,3,poorer,1,not using,married,6,female,government health center,no,13,no,no,No,7.5,High,0.0,Low,0.0,Low,2.0,Low,2.0,Low,1.0,High,0.0,Low,1,2.0
+28,harari,rural,no education,muslim,8,2,poorest,1,not using,married,6,female,respondent's home,no,20,no,no,No,7.5,High,0.0,Low,0.0,Low,1.5,Low,2.5,Low,0.0,Low,0.5,High,0,5.0
+30,harari,rural,no education,muslim,8,2,richest,1,not using,married,7,male,respondent's home,no,18,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,1,0.0
+35,harari,rural,no education,muslim,8,2,richest,1,not using,married,8,female,respondent's home,no,18,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+34,harari,rural,primary,muslim,9,2,richer,2,not using,married,6,female,government hospital,no,19,yes,no,Yes,6.0,High,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+34,harari,rural,no education,muslim,9,2,poorest,1,not using,married,7,female,respondent's home,no,18,no,no,No,8.0,High,0.5,Low,0.0,Low,2.0,Low,1.5,Low,0.0,Low,0.0,Low,1,3.0
+30,harari,rural,primary,muslim,9,4,poorer,2,not using,married,6,male,respondent's home,no,23,no,no,No,8.0,High,0.5,Low,0.0,Low,2.0,Low,1.5,Low,0.0,Low,0.0,Low,1,3.0
+41,addis adaba,urban,primary,orthodox,8,2,richest,1,iud,married,6,female,government health center,no,15,no,yes,Yes,7.5,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,6.0
+25,addis adaba,urban,higher,orthodox,9,1,richest,1,implants/norplant,married,1,female,private hospital,no,18,yes,yes,Yes,3.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+30,addis adaba,urban,primary,muslim,8,1,richest,2,injections,married,3,female,government health center,no,22,no,yes,Yes,6.0,High,2.0,High,1.0,High,5.0,High,8.0,High,1.0,High,0.0,Low,0,4.0
+30,dire dawa,urban,no education,muslim,8,2,richer,2,not using,divorced,3,female,government health center,no,22,no,no,No,7.0,High,0.0,Low,0.0,Low,5.0,High,3.5,High,1.0,High,0.0,Low,0,9.0
+35,dire dawa,rural,no education,muslim,8,2,poorer,1,not using,married,6,male,respondent's home,no,18,yes,no,Yes,6.5,High,0.5,Low,1.0,High,2.0,Low,3.0,Low,0.5,High,0.0,Low,0,4.0
+29,dire dawa,rural,no education,muslim,9,3,middle,1,not using,married,6,female,government health center,no,19,yes,no,Yes,5.5,High,0.0,Low,0.0,Low,2.0,Low,3.5,High,0.5,High,0.0,Low,0,3.0
+20,tigray,urban,primary,muslim,10,2,richest,2,implants/norplant,married,2,female,government hospital,no,12,no,yes,Yes,5.0,Low,2.0,High,1.0,High,5.0,High,4.5,High,1.0,High,0.0,Low,0,4.0
+37,tigray,rural,no education,orthodox,9,2,poorest,2,injections,married,7,female,government health center,no,14,no,no,No,7.0,High,0.0,Low,0.5,High,2.0,Low,5.5,High,1.0,High,0.0,Low,0,7.0
+35,tigray,rural,no education,orthodox,9,1,poorest,1,not using,married,8,male,government health center,yes,13,yes,no,Yes,6.0,High,0.5,Low,0.5,High,2.0,Low,2.0,Low,1.0,High,0.0,Low,0,3.0
+35,tigray,rural,no education,orthodox,9,2,richer,1,not using,married,9,female,respondent's home,no,13,yes,no,Yes,5.0,Low,0.0,Low,0.0,Low,2.0,Low,4.0,High,1.0,High,0.0,Low,0,1.0
+39,tigray,rural,no education,orthodox,9,2,richest,1,not using,married,8,female,government health center,yes,19,no,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,6.0
+27,afar,urban,no education,muslim,10,5,richest,2,not using,married,7,female,government health center,no,13,no,no,No,8.0,High,1.0,Low,0.0,Low,5.0,High,3.0,Low,1.0,High,0.0,Low,1,3.0
+35,afar,rural,no education,muslim,9,2,poorest,1,not using,married,8,male,respondent's home,no,16,no,no,No,5.5,High,0.0,Low,0.5,High,1.0,Low,3.0,Low,0.0,Low,0.0,Low,0,4.0
+35,amhara,rural,no education,orthodox,9,2,poorer,1,not using,married,9,female,government health center,no,14,no,no,No,6.0,High,0.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,5.0
+36,amhara,rural,no education,orthodox,9,2,richer,1,not using,married,8,female,respondent's home,no,17,no,no,No,5.0,Low,0.0,Low,0.0,Low,4.0,High,1.0,Low,0.0,Low,0.0,Low,1,0.0
+35,amhara,rural,no education,orthodox,10,2,poorer,1,not using,married,8,male,respondent's home,no,16,yes,no,Yes,6.0,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,0.0,Low,0.0,Low,0,5.0
+18,amhara,rural,primary,orthodox,9,3,poorest,1,not using,divorced,1,female,respondent's home,no,22,no,no,No,4.0,Low,1.0,Low,0.0,Low,1.0,Low,2.5,Low,0.0,Low,0.0,Low,1,1.0
+23,amhara,rural,primary,orthodox,9,2,middle,1,not using,divorced,1,female,respondent's home,no,17,yes,no,Yes,9.0,High,1.0,Low,1.0,High,3.0,Low,3.0,Low,0.0,Low,0.0,Low,1,3.0
+33,oromia,rural,no education,protestant,9,2,richer,1,not using,married,7,female,government health center,no,13,yes,no,Yes,6.0,High,0.0,Low,1.0,High,3.0,Low,0.0,Low,1.0,High,0.0,Low,1,0.0
+40,oromia,rural,no education,muslim,9,3,poorest,1,not using,married,8,male,respondent's home,no,18,no,no,No,7.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,0.0
+25,oromia,rural,primary,muslim,9,3,poorest,1,injections,married,2,male,respondent's home,no,16,no,no,No,7.5,High,1.0,Low,0.0,Low,3.0,Low,2.5,Low,0.0,Low,0.0,Low,1,0.0
+30,oromia,rural,no education,protestant,9,3,poorer,2,injections,married,9,female,respondent's home,no,12,no,no,No,6.5,High,0.5,Low,0.0,Low,2.5,Low,4.0,High,0.0,Low,0.0,Low,1,6.0
+34,oromia,rural,primary,muslim,9,3,richest,1,withdrawal,married,9,male,government health center,no,20,yes,no,Yes,8.0,High,1.0,Low,1.0,High,4.0,High,3.5,High,1.0,High,0.0,Low,0,3.0
+32,somali,urban,no education,muslim,10,3,richest,1,not using,married,7,female,ngo: health facility,no,13,no,no,No,7.5,High,0.0,Low,0.0,Low,2.5,Low,3.0,Low,1.0,High,0.0,Low,1,0.0
+37,somali,urban,no education,muslim,9,2,poorest,1,not using,married,7,male,respondent's home,no,12,no,no,No,7.0,High,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+39,somali,urban,no education,muslim,9,2,poorest,1,not using,married,7,male,respondent's home,no,23,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+31,somali,rural,primary,muslim,9,1,poorest,1,not using,married,9,male,government health center,no,12,no,no,No,9.0,High,1.0,Low,0.0,Low,1.5,Low,2.5,Low,1.0,High,0.0,Low,0,2.0
+35,somali,rural,primary,muslim,9,2,poorer,2,not using,married,9,female,government hospital,no,21,no,no,No,9.0,High,1.0,Low,0.0,Low,1.5,Low,2.5,Low,1.0,High,0.0,Low,0,3.0
+33,somali,rural,no education,muslim,9,2,poorest,1,not using,married,7,male,respondent's home,no,21,no,no,No,8.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+18,benishangul,urban,primary,muslim,9,1,middle,1,not using,never in union,1,female,government hospital,no,17,yes,no,Yes,6.0,High,1.0,Low,1.0,High,2.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+18,benishangul,urban,primary,orthodox,9,3,richest,1,implants/norplant,married,1,male,government hospital,yes,19,no,yes,Yes,6.5,High,1.0,Low,0.5,High,5.0,High,6.5,High,1.0,High,1.0,High,0,4.0
+35,benishangul,rural,no education,protestant,9,1,poorest,1,not using,married,7,male,government health post,no,16,no,no,No,7.0,High,0.5,Low,0.0,Low,1.0,Low,2.5,Low,0.5,High,0.0,Low,0,5.0
+38,benishangul,rural,no education,protestant,10,2,middle,1,iud,married,9,female,respondent's home,no,13,yes,no,Yes,8.0,High,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,0.0
+28,snnpr,rural,no education,protestant,9,2,middle,1,not using,married,7,female,government health center,no,12,yes,no,Yes,9.0,High,0.0,Low,1.0,High,4.0,High,2.0,Low,0.0,Low,0.0,Low,1,5.0
+35,snnpr,rural,no education,protestant,9,3,richer,2,not using,married,7,female,respondent's home,no,12,no,no,No,9.0,High,0.0,Low,1.0,High,4.0,High,2.0,Low,0.0,Low,0.0,Low,0,2.0
+43,snnpr,rural,no education,protestant,9,1,poorest,1,not using,married,6,male,respondent's home,no,18,yes,no,Yes,4.5,Low,0.5,Low,0.5,High,1.0,Low,1.0,Low,0.0,Low,0.0,Low,1,3.0
+18,snnpr,rural,primary,protestant,9,3,richest,1,injections,married,1,female,respondent's home,no,12,no,no,No,9.0,High,1.0,Low,0.0,Low,5.0,High,4.0,High,0.0,Low,0.0,Low,0,4.0
+25,snnpr,rural,no education,traditional,11,5,poorest,1,not using,married,4,female,respondent's home,no,13,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+41,snnpr,rural,no education,protestant,9,1,richer,1,not using,married,7,male,government health post,no,21,yes,no,Yes,9.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,3.0
+30,snnpr,rural,no education,orthodox,9,2,middle,1,not using,married,3,female,government health post,yes,12,no,no,No,6.5,High,0.0,Low,0.0,Low,2.5,Low,2.5,Low,1.0,High,0.0,Low,0,3.0
+40,gambela,rural,no education,protestant,9,1,poorest,1,not using,married,8,female,respondent's home,no,23,no,no,No,9.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+40,gambela,rural,no education,protestant,9,2,poorer,1,not using,widowed,8,male,government health center,no,15,no,no,No,8.0,High,1.0,Low,0.0,Low,2.0,Low,2.0,Low,0.0,Low,0.0,Low,1,2.0
+31,gambela,rural,primary,orthodox,9,2,poorer,1,injections,divorced,2,male,government health center,no,22,no,no,No,7.5,High,0.5,Low,0.5,High,3.0,Low,5.0,High,0.5,High,0.5,High,0,6.0
+34,harari,rural,primary,muslim,9,2,richer,2,not using,married,7,female,government hospital,no,19,yes,no,Yes,6.0,High,1.0,Low,1.0,High,4.0,High,3.0,Low,1.0,High,0.0,Low,1,8.0
+20,harari,rural,primary,muslim,9,2,poorer,1,not using,married,1,female,government health center,no,23,yes,no,Yes,8.0,High,0.5,Low,0.0,Low,2.0,Low,1.5,Low,0.0,Low,0.0,Low,1,0.0
+29,addis adaba,urban,higher,orthodox,9,2,richest,1,iud,married,3,female,private clinic,yes,14,no,yes,Yes,4.0,Low,2.0,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,2.0
+20,addis adaba,urban,primary,orthodox,10,3,richest,1,implants/norplant,married,1,female,government health center,no,18,yes,yes,Yes,6.5,High,1.5,High,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,4.0
+30,dire dawa,urban,no education,muslim,9,2,richest,1,not using,married,7,male,government hospital,no,15,no,yes,Yes,6.0,High,0.0,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,1.0
+32,dire dawa,rural,no education,muslim,9,3,poorest,1,not using,married,7,male,government hospital,no,13,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,4.0
+30,dire dawa,rural,primary,muslim,9,2,poorest,1,not using,married,7,male,respondent's home,yes,15,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,4.0,High,0.0,Low,1.0,High,0,5.0
+18,tigray,rural,primary,orthodox,10,1,richest,1,injections,married,2,female,respondent's home,yes,15,no,yes,Yes,10.0,High,1.0,Low,1.0,High,5.0,High,6.0,High,0.0,Low,1.0,High,0,6.0
+40,afar,urban,no education,muslim,12,3,richest,1,not using,married,9,male,government health center,no,23,yes,yes,Yes,4.0,Low,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,0.0
+28,afar,rural,no education,muslim,10,2,poorest,1,not using,married,8,male,government health center,no,16,no,no,No,7.0,High,1.0,Low,0.0,Low,3.0,Low,4.0,High,1.0,High,0.0,Low,0,7.0
+35,afar,rural,no education,muslim,10,3,poorest,1,not using,married,9,male,respondent's home,no,15,no,no,No,8.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,2.0
+26,amhara,urban,primary,orthodox,10,2,richest,1,injections,married,2,male,government health center,no,13,yes,yes,Yes,5.0,Low,1.0,Low,1.0,High,5.0,High,4.0,High,0.5,High,0.0,Low,0,4.0
+40,oromia,urban,primary,traditional,10,2,richest,1,not using,married,8,female,respondent's home,no,21,no,yes,Yes,7.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,0.0,Low,0.0,Low,0,6.0
+38,oromia,rural,no education,muslim,10,2,poorer,1,not using,married,9,female,respondent's home,no,23,no,no,No,8.0,High,0.0,Low,0.0,Low,2.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+20,oromia,rural,primary,muslim,11,1,richer,1,injections,married,1,female,respondent's home,no,17,yes,no,Yes,7.5,High,1.0,Low,0.0,Low,3.0,Low,2.5,Low,0.0,Low,0.0,Low,1,3.0
+39,oromia,rural,no education,muslim,10,2,poorer,1,not using,married,10,female,respondent's home,no,14,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+23,oromia,rural,secondary,muslim,10,2,richer,1,not using,divorced,1,male,government hospital,yes,13,yes,no,Yes,8.0,High,1.0,Low,1.0,High,4.0,High,3.5,High,1.0,High,0.0,Low,0,4.0
+38,oromia,rural,no education,muslim,11,2,poorest,1,not using,married,11,female,respondent's home,no,14,yes,no,Yes,6.0,High,1.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+30,somali,rural,no education,muslim,10,3,poorest,2,not using,married,7,male,respondent's home,no,12,no,no,No,10.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+31,somali,rural,no education,muslim,10,3,poorest,1,not using,married,8,male,respondent's home,no,16,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+35,benishangul,rural,no education,muslim,11,2,poorer,1,not using,married,8,male,government health center,no,19,no,no,No,6.5,High,1.0,Low,0.0,Low,2.5,Low,4.0,High,1.0,High,0.0,Low,0,4.0
+36,benishangul,rural,no education,muslim,11,1,poorest,1,not using,married,8,male,government health center,no,16,no,no,No,7.5,High,0.0,Low,0.0,Low,1.5,Low,3.5,High,1.0,High,0.0,Low,0,4.0
+34,benishangul,rural,no education,orthodox,11,2,middle,1,implants/norplant,married,8,female,respondent's home,yes,13,yes,no,Yes,8.0,High,0.0,Low,0.5,High,3.0,Low,4.5,High,0.5,High,0.5,High,0,5.0
+38,snnpr,rural,no education,protestant,10,1,middle,1,injections,married,8,male,respondent's home,no,17,yes,no,Yes,9.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,0,2.0
+42,dire dawa,urban,no education,muslim,11,3,richest,1,not using,married,10,female,government health center,yes,14,no,yes,Yes,4.5,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.5,High,0,4.0
+30,dire dawa,urban,no education,muslim,10,2,richest,1,not using,married,2,female,government hospital,no,16,yes,yes,Yes,5.0,Low,0.5,Low,1.0,High,5.0,High,4.0,High,1.0,High,0.0,Low,0,3.0
+40,somali,urban,no education,muslim,11,2,poorest,1,not using,married,9,male,respondent's home,no,19,no,no,No,11.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+40,somali,rural,no education,muslim,11,3,poorest,1,not using,married,9,female,respondent's home,no,14,no,no,No,5.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+29,somali,rural,no education,muslim,11,5,poorest,2,not using,married,9,female,respondent's home,no,13,no,no,No,12.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+45,somali,rural,no education,muslim,14,3,poorest,2,not using,married,9,female,respondent's home,no,14,no,no,No,12.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,3.0
+37,somali,rural,no education,muslim,11,1,poorest,1,not using,married,9,male,respondent's home,no,21,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+37,snnpr,rural,primary,protestant,11,2,richer,1,not using,married,11,female,respondent's home,no,23,yes,no,Yes,9.0,High,0.0,Low,1.0,High,4.0,High,2.0,Low,0.0,Low,0.0,Low,1,0.0
+18,snnpr,rural,primary,protestant,13,3,poorest,1,not using,married,1,female,respondent's home,no,18,no,no,No,9.0,High,1.0,Low,0.0,Low,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,1.0
+20,gambela,urban,primary,protestant,11,1,richest,1,not using,married,1,male,government hospital,no,13,no,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,3.0,Low,1.0,High,0.0,Low,0,3.0
+29,somali,urban,no education,muslim,12,3,poorest,1,not using,married,10,female,government health center,no,17,no,no,No,11.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,2.0
+45,somali,rural,no education,muslim,14,3,poorest,2,not using,married,10,female,respondent's home,no,14,no,no,No,12.5,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,0.0
+35,somali,rural,no education,muslim,12,1,poorest,1,not using,married,10,female,respondent's home,no,16,no,no,No,6.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,2.0
+22,benishangul,rural,secondary,muslim,12,4,poorer,2,not using,married,2,male,government health center,no,19,no,no,No,7.5,High,0.0,Low,0.0,Low,1.5,Low,3.5,High,1.0,High,0.0,Low,0,3.0
+29,benishangul,rural,primary,orthodox,13,3,middle,1,injections,married,2,male,government health center,no,17,yes,no,Yes,8.0,High,1.0,Low,1.0,High,3.0,Low,3.0,Low,1.0,High,0.0,Low,1,7.0
+33,dire dawa,urban,higher,muslim,12,1,richest,1,not using,married,1,female,private hospital,yes,17,yes,yes,Yes,8.5,High,2.0,High,1.0,High,5.0,High,6.0,High,1.0,High,0.5,High,0,5.0
+34,dire dawa,urban,primary,muslim,13,2,richest,1,implants/norplant,married,6,female,government health center,no,14,yes,yes,Yes,6.0,High,1.0,Low,1.0,High,5.0,High,5.0,High,1.0,High,0.0,Low,0,5.0
+35,oromia,rural,no education,protestant,13,2,middle,1,not using,married,12,female,respondent's home,no,19,no,no,No,6.5,High,0.5,Low,0.0,Low,2.5,Low,4.0,High,0.0,Low,0.0,Low,0,0.0
+34,somali,rural,no education,muslim,13,3,poorest,1,not using,married,11,female,respondent's home,no,17,no,no,No,9.0,High,1.0,Low,0.0,Low,1.5,Low,2.5,Low,1.0,High,0.0,Low,1,0.0
+32,benishangul,rural,no education,muslim,16,3,poorest,1,not using,married,4,female,respondent's home,no,15,no,no,No,11.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,0.0
+22,oromia,rural,primary,muslim,17,4,poorest,1,implants/norplant,married,3,male,respondent's home,no,15,no,no,No,4.0,Low,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,0,6.0
+25,dire dawa,urban,no education,muslim,17,3,richest,1,not using,married,8,female,government health center,yes,12,yes,yes,Yes,7.0,High,0.0,Low,0.0,Low,5.0,High,3.5,High,1.0,High,0.0,Low,0,4.0
+18,somali,rural,no education,muslim,18,3,poorest,1,not using,divorced,1,male,government hospital,no,20,no,no,No,7.0,High,0.0,Low,0.0,Low,1.0,Low,0.0,Low,0.0,Low,0.0,Low,1,3.0
+30,amhara,rural,higher,orthodox,24,0,richer,1,injections,married,1,female,government hospital,no,13,yes,no,Yes,6.0,High,0.0,Low,0.0,Low,3.0,Low,2.0,Low,0.0,Low,0.0,Low,0,10.0

@@ -1,0 +1,661 @@
+group,Resident_clean,Sex_clean,Age_child_inDays203,BirthOrder206,Age_mother207,Grade_Level_clean,Religion_clean,Marital_status212,Walk_NearImmunizationsite216,DoYou_Own_Electricity217,DoYou_Own_Radio,DoYou_Own_TV,DoYou_Own_Mobile,DoYou_Own_Motorcycle,DoYou_Own_Livestock_herds218,DoYou_Own_FarmLand219,Frequencyof_ANCVisits_406,Place_delivery_407,Listen_radio221,Listen_radion_drama302,Diarrhea_701,Fever_702,Cough_703,Difficulty_breathing704,incomplete_penta3
+0,Rural,Male,2,5,34,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,5,3,20,No formal education / Missing,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,27,1,20,Technical/vocational certificate,Islam,Married,20,No,No,No,No,No,Yes,Yes,1.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,8,40,No formal education / Missing,Islam,Married,120,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,12,4,22,No formal education / Missing,Islam,Married,30,No,No,No,No,No,No,Yes,,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,4,7,35,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,2,1,18,University/college diploma,Islam,Married,20,No,No,No,No,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,14,2,25,Grade 5-8,Islam,Married,50,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,24,5,29,Grade 9-10,Islam,Married,30,No,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,Yes,No,No,1
+0,Rural,Male,1,6,39,No formal education / Missing,Islam,Married,3,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,14,5,32,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,4,37,No formal education / Missing,Islam,Married,5,No,No,No,No,No,Yes,Yes,1.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,3,3,28,Grade 5-8,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,8,5,30,No formal education / Missing,Islam,Married,30,No,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,25,2,25,No formal education / Missing,Islam,Married,50,No,No,No,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,No,1
+0,Rural,Female,14,2,22,Technical/vocational certificate,Islam,Married,5,Yes,Yes,Yes,Yes,Yes,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,14,5,29,No formal education / Missing,Islam,Married,40,Yes,No,No,No,No,Yes,Yes,7.0,HC/Hospital,Yes,No,No,Yes,Yes,No,1
+0,Rural,Female,14,3,27,Grade 5-8,Islam,Married,15,Yes,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,30,2,27,Grade 9-10,Orthodox,Married,5,Yes,No,No,Yes,No,Yes,Yes,,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,30,4,21,No formal education / Missing,Orthodox,Married,5,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,0
+0,Rural,Female,11,3,32,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,0
+0,Rural,Male,12,3,25,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,No,1
+0,Rural,Female,30,3,20,Grade 5-8,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,7,4,37,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,Yes,No,0
+0,Rural,Male,34,1,24,Technical/vocational certificate,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,7,2,25,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,34,3,24,University/college diploma,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,0
+0,Rural,Male,21,1,17,Grade 5-8,Islam,Married,25,Yes,No,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,,,,,,,1
+0,Rural,Male,7,1,20,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Female,7,7,35,No formal education / Missing,Islam,Married,10,Yes,No,Yes,Yes,Yes,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,14,1,24,No formal education / Missing,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,11,4,35,No formal education / Missing,Protestant,Married,10,Yes,No,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,7,1,22,Technical/vocational certificate,Orthodox,Married,2,Yes,Yes,Yes,Yes,Yes,Yes,Yes,5.0,HC/Hospital,,,,,,,1
+0,Rural,Female,5,5,30,Grade 1-4,Islam,Married,20,No,No,No,No,No,Yes,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,33,2,20,Grade 9-10,Islam,Married,20,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,7,1,15,Grade 5-8,Islam,Married,30,Yes,No,No,No,No,No,No,6.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,31,2,20,Grade 9-10,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,11,4,33,No formal education / Missing,Islam,Married,15,No,No,No,No,No,Yes,No,3.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+0,Rural,Male,14,2,22,No formal education / Missing,Islam,Married,10,No,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,30,2,20,Grade 1-4,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Male,21,1,18,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+0,Rural,Male,34,4,34,Grade 5-8,Islam,Married,30,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,No,Yes,No,No,No,No,1
+0,Rural,Male,21,4,33,No formal education / Missing,Islam,Married,20,No,No,No,Yes,No,No,No,5.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,33,6,32,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Male,6,5,30,No formal education / Missing,Islam,Married,40,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,13,6,32,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,No,0
+0,Rural,Female,14,3,25,No formal education / Missing,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,13,4,25,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Sometimes,No,Yes,No,No,No,0
+0,Rural,Female,23,5,24,Grade 9-10,Islam,Married,40,No,No,No,No,No,No,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Male,35,2,22,Grade 5-8,Islam,Married,10,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Sometimes,No,Yes,Yes,No,No,1
+0,Rural,Female,30,5,30,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,,Home,Sometimes,No,Yes,No,Yes,Yes,1
+0,Rural,Female,3,4,25,Grade 1-4,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,0
+0,Rural,Male,35,3,25,No formal education / Missing,Islam,Married,90,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,21,6,30,No formal education / Missing,Islam,Married,40,No,No,No,No,No,No,No,2.0,HC/Hospital,Sometimes,No,Yes,No,Yes,Yes,1
+0,Rural,Male,7,7,35,No formal education / Missing,Islam,Married,100,Yes,No,No,No,No,Yes,Yes,,Home,Rarely/No,Yes,No,No,No,No,1
+0,Rural,Female,24,5,30,No formal education / Missing,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,30,5,30,No formal education / Missing,Islam,Married,40,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,14,3,25,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Sometimes,No,Yes,No,Yes,Yes,1
+0,Rural,Female,35,1,20,Grade 5-8,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,1,1,19,Grade 1-4,Islam,Married,15,No,No,No,No,No,Yes,Yes,3.0,Home,,,,,,,1
+0,Rural,Female,14,1,22,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Sometimes,No,Yes,No,No,Yes,1
+0,Rural,Female,1,1,15,Grade 5-8,Islam,Married,30,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Yes,Yes,No,No,No,No,1
+0,Rural,Female,11,1,18,Grade 5-8,Islam,Married,20,No,Yes,No,Yes,No,Yes,Yes,1.0,HC/Hospital,,,,,,,1
+0,Rural,Male,22,6,35,No formal education / Missing,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,,,,,0
+0,Rural,Male,35,6,32,No formal education / Missing,Islam,Married,20,No,No,No,No,No,Yes,Yes,3.0,Home,Yes,No,Yes,No,No,No,0
+0,Rural,Male,14,2,22,Grade 5-8,Islam,Married,60,Yes,Yes,No,Yes,Yes,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,Yes,No,1
+0,Urban,Male,9,1,25,University/college degree or Higher,Protestant,Married,10,Yes,No,Yes,Yes,No,No,No,7.0,HC/Hospital,No,No,No,No,No,No,0
+0,Rural,Male,15,3,25,Grade 5-8,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,5.0,HC/Hospital,No,No,Yes,No,No,No,1
+0,Urban,Male,14,2,20,Grade 5-8,Islam,Married,10,Yes,Yes,No,Yes,No,No,No,5.0,HC/Hospital,No,No,Yes,No,No,No,1
+0,Rural,Male,34,5,42,No formal education / Missing,Islam,Married,30,No,No,No,No,No,No,No,4.0,Home,Rarely/No,No,No,Yes,No,Yes,0
+0,Urban,Female,19,2,25,Grade 5-8,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,6,3,29,No formal education / Missing,Islam,Married,90,Yes,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,No,No,1
+0,Urban,Male,28,2,26,Grade 9-10,Islam,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,6.0,HC/Hospital,No,No,Yes,No,Yes,No,1
+0,Rural,Male,10,6,35,No formal education / Missing,Islam,Married,30,Yes,Yes,No,No,No,Yes,Yes,6.0,HC/Hospital,Yes,No,Yes,No,No,No,0
+0,Urban,Male,30,1,26,University/college degree or Higher,Protestant,Married,10,Yes,Yes,Yes,Yes,No,No,No,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Urban,Male,14,2,25,Grade 9-10,Orthodox,Married,30,Yes,No,No,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,Yes,0
+0,Rural,Male,11,2,26,No formal education / Missing,Orthodox,Married,10,Yes,Yes,No,No,No,No,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Urban,Male,30,1,21,Grade 9-10,Islam,Married,10,Yes,Yes,Yes,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Male,3,2,27,Grade 9-10,Islam,Married,10,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,0
+0,Urban,Female,35,2,28,Grade 9-10,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,0
+0,Rural,Male,7,1,25,Grade 9-10,Islam,Married,30,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Urban,Male,14,3,28,Grade 1-4,Islam,Married,20,Yes,Yes,Yes,Yes,No,Yes,No,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,18,2,26,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Urban,Male,10,2,24,University/college diploma,Orthodox,Married,15,Yes,No,Yes,Yes,No,No,No,5.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,Yes,1
+0,Rural,Female,5,1,25,Grade 9-10,Orthodox,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Urban,Female,12,3,29,Grade 9-10,Protestant,Married,10,Yes,No,Yes,Yes,Yes,No,No,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,No,1
+0,Rural,Male,3,3,30,Grade 1-4,Islam,Married,50,No,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Urban,Female,7,4,29,University/college degree or Higher,Islam,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,0
+0,Rural,Male,4,5,50,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,Yes,1
+0,Urban,Male,33,2,27,University/college diploma,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,No,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,7,1,25,Grade 9-10,Islam,Married,10,Yes,Yes,No,No,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Male,21,7,35,No formal education / Missing,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,15,2,24,Technical/vocational certificate,Orthodox,Married,15,No,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,35,1,20,Grade 9-10,Islam,Married,3,Yes,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,2,1,20,Grade 5-8,Islam,Married,15,No,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,16,6,36,Grade 1-4,Islam,Married,30,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,10,1,25,Grade 9-10,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Female,32,3,32,Grade 1-4,Islam,Married,20,No,No,No,Yes,No,Yes,Yes,1.0,Relative/Neighbor’s home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,17,1,20,No formal education / Missing,Islam,Married,30,No,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+0,Rural,Female,21,1,20,No formal education / Missing,Islam,Married,15,Yes,No,Yes,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,32,1,25,University/college diploma,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,Yes,No,No,1
+0,Rural,Female,4,2,20,Grade 1-4,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Urban,Male,14,1,22,Grade 9-10,Islam,Married,15,Yes,Yes,Yes,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Female,35,6,35,No formal education / Missing,Islam,Married,20,Yes,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+0,Urban,Male,14,1,23,Technical/vocational certificate,Orthodox,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Sometimes,No,No,No,No,No,1
+0,Rural,Male,4,2,26,Grade 9-10,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Urban,Female,30,2,32,University/college degree or Higher,Islam,Married,10,Yes,Yes,Yes,Yes,Yes,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Female,15,5,32,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,No,1
+0,Urban,Female,14,9,38,Grade 5-8,Islam,Married,10,No,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,12,3,25,Grade 9-10,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,No,No,1
+0,Urban,Male,5,1,25,No formal education / Missing,Islam,Married,10,Yes,Yes,No,No,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,Yes,1
+0,Rural,Male,10,4,27,Grade 1-4,Islam,Married,20,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+0,Urban,Male,17,2,27,University/college degree or Higher,Islam,Married,10,Yes,Yes,Yes,Yes,Yes,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Female,35,1,20,Grade 9-10,Islam,Married,60,Yes,Yes,No,Yes,Yes,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,,1
+0,Urban,Male,1,2,28,Grade 5-8,Islam,Married,15,Yes,No,Yes,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,20,6,32,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Urban,Female,24,2,22,Grade 9-10,Islam,Married,15,No,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Urban,Female,17,1,20,University/college diploma,Orthodox,Married,20,No,No,Yes,Yes,No,Yes,No,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,14,3,28,No formal education / Missing,Islam,Married,15,No,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Urban,Female,18,1,25,University/college diploma,Orthodox,Married,15,No,Yes,Yes,Yes,No,Yes,No,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,28,6,30,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+0,Urban,Female,12,2,25,Technical/vocational certificate,Islam,Married,15,Yes,Yes,No,Yes,No,No,No,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,7,5,28,No formal education / Missing,Orthodox,Married,60,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,No,Yes,No,No,No,No,1
+0,Urban,Female,18,1,28,University/college degree or Higher,Catholic,Married,10,No,Yes,No,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,Yes,No,Yes,1
+0,Rural,Female,3,4,28,No formal education / Missing,Islam,Married,90,No,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Urban,Female,5,2,23,Grade 1-4,Islam,Married,15,Yes,No,Yes,No,No,No,No,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,0
+0,Rural,Male,4,2,25,Grade 5-8,Islam,Married,15,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,0
+0,Urban,Female,14,1,25,Technical/vocational certificate,Islam,Married,10,Yes,Yes,Yes,No,No,No,No,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,7,3,28,No formal education / Missing,Orthodox,Married,15,No,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Urban,Male,30,2,27,Grade 5-8,Islam,Married,15,Yes,No,No,No,No,No,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,16,1,24,Grade 9-10,Orthodox,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,Yes,1
+0,Rural,Male,8,8,40,No formal education / Missing,Protestant,Married,20,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Female,3,4,36,No formal education / Missing,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Male,7,3,27,Grade 9-10,Orthodox,Married,120,Yes,Yes,No,Yes,Yes,Yes,Yes,3.0,HC/Hospital,Yes,No,No,No,No,No,0
+0,Rural,Female,27,3,26,No formal education / Missing,Islam,Married,30,No,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,No,No,No,0
+0,Rural,Male,7,4,28,No formal education / Missing,Protestant,Married,50,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Sometimes,No,Yes,No,No,No,0
+0,Rural,Male,28,1,20,Grade 9-10,Orthodox,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,3,25,No formal education / Missing,Protestant,Married,40,Yes,Yes,No,Yes,No,Yes,Yes,4.0,Home,Rarely/No,No,Yes,Yes,No,No,1
+0,Rural,Male,2,6,29,No formal education / Missing,Islam,Married,20,No,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,0
+0,Rural,Female,30,6,35,No formal education / Missing,Protestant,Married,10,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,Yes,1
+0,Rural,Male,14,1,20,No formal education / Missing,Islam,Married,60,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Female,21,3,26,No formal education / Missing,Protestant,Married,80,No,No,No,No,No,No,No,,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,14,2,25,No formal education / Missing,Islam,Married,45,Yes,Yes,No,No,Yes,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,14,3,32,Grade 5-8,Protestant,Married,40,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,3,27,Grade 9-10,Orthodox,Married,120,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,No,1
+0,Rural,Female,21,2,26,Grade 5-8,Orthodox,Married,30,No,Yes,No,Yes,No,No,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,9,3,25,No formal education / Missing,Protestant,Married,60,No,Yes,No,No,No,No,No,2.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,5,3,40,No formal education / Missing,Protestant,Married,60,Yes,Yes,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,26,5,30,No formal education / Missing,Protestant,Married,45,No,No,No,No,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,30,4,25,No formal education / Missing,Protestant,Married,40,Yes,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Male,28,2,26,No formal education / Missing,Islam,Married,45,No,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,30,1,18,Grade 5-8,Protestant,Married,90,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,No,Yes,No,Yes,No,Yes,1
+0,Rural,Female,14,4,36,No formal education / Missing,Protestant,Married,40,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,7,3,30,No formal education / Missing,Protestant,Married,60,Yes,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,Yes,0
+0,Rural,Female,14,3,25,No formal education / Missing,Orthodox,Married,30,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,33,3,30,No formal education / Missing,Orthodox,Married,20,No,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,10,1,20,Grade 1-4,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,34,4,32,No formal education / Missing,Islam,Married,40,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,6,2,22,No formal education / Missing,Protestant,Married,40,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,10,1,19,Technical/vocational certificate,Islam,Married,15,No,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,14,2,28,No formal education / Missing,Orthodox,Married,40,Yes,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Female,14,3,28,No formal education / Missing,Islam,Married,15,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,8,1,22,No formal education / Missing,Protestant,Married,20,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,14,6,36,No formal education / Missing,Islam,Married,40,No,Yes,No,No,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,0
+0,Rural,Male,30,4,25,No formal education / Missing,Orthodox,Married,10,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Female,2,2,25,Grade 1-4,Islam,Married,40,No,Yes,No,No,No,Yes,Yes,,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Female,2,2,25,No formal education / Missing,Protestant,Married,60,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,0
+0,Rural,Female,2,7,35,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Yes,Yes,No,No,No,No,1
+0,Rural,Female,30,3,33,No formal education / Missing,Islam,Married,5,Yes,Yes,No,No,Yes,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,0
+0,Rural,Male,12,2,20,Grade 9-10,Islam,Married,120,Yes,No,Yes,Yes,Yes,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Female,6,2,22,Grade 5-8,Orthodox,Married,90,Yes,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,5,1,20,No formal education / Missing,Islam,Married,30,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,35,2,30,Grade 9-10,Protestant,Married,15,Yes,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Female,4,1,20,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,35,5,32,No formal education / Missing,Islam,Married,10,No,No,No,No,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Rural,Male,2,6,30,No formal education / Missing,Islam,Married,60,No,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,35,1,17,Grade 5-8,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,11,1,20,Grade 5-8,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,14,6,35,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,No,Yes,No,No,1
+0,Rural,Female,14,1,20,Grade 9-10,Islam,Married,90,No,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Male,7,2,20,Grade 5-8,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,3.0,Home,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,21,2,26,No formal education / Missing,Islam,Married,90,No,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,7,5,28,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,7.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,0
+0,Rural,Female,35,1,18,No formal education / Missing,Islam,Married,40,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,5,1,20,Grade 9-10,Islam,Married,15,No,No,No,Yes,No,No,No,3.0,Home,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,4,4,26,No formal education / Missing,Islam,Married,90,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Yes,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,28,3,26,Grade 5-8,Islam,Married,2,No,Yes,No,Yes,Yes,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Female,28,2,24,No formal education / Missing,Islam,Married,90,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Male,30,3,28,Grade 5-8,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,30,2,25,No formal education / Missing,Islam,Married,30,No,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,7,4,28,Grade 9-10,Orthodox,Married,40,No,Yes,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,3,27,Grade 1-4,Islam,Married,60,No,Yes,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,1,5,36,Grade 5-8,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,5,3,20,Grade 5-8,Orthodox,Married,15,No,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,28,1,20,Grade 5-8,Islam,Married,20,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,21,7,37,No formal education / Missing,Orthodox,Married,20,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,17,2,25,No formal education / Missing,Orthodox,Married,30,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Female,35,1,24,No formal education / Missing,Protestant,Married,15,No,Yes,No,No,No,Yes,Yes,1.0,Home,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,11,3,28,No formal education / Missing,Orthodox,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,14,1,20,Grade 5-8,Protestant,Married,30,No,Yes,No,Yes,No,Yes,Yes,3.0,Home,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,5,2,33,No formal education / Missing,Orthodox,Married,30,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,,,,,,,1
+0,Rural,Male,7,1,20,No formal education / Missing,Islam,Married,20,No,Yes,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,,No,No,No,1
+0,Rural,Male,35,3,28,No formal education / Missing,Protestant,Married,40,No,No,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Rural,Male,8,5,34,Grade 5-8,Orthodox,Married,4,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,34,4,30,No formal education / Missing,Orthodox,Married,20,Yes,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,35,3,24,Grade 1-4,Orthodox,Married,60,No,Yes,No,Yes,No,Yes,Yes,4.0,Home,,,,,,,1
+0,Rural,Male,1,7,35,No formal education / Missing,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Sometimes,Yes,No,No,Yes,No,0
+0,Rural,Male,28,1,18,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,14,2,23,Grade 5-8,Islam,Married,20,No,Yes,No,Yes,No,Yes,Yes,4.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,6,1,20,Grade 5-8,Islam,Married,30,No,No,No,No,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,1,20,Grade 5-8,Orthodox,Married,60,Yes,Yes,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,Yes,No,No,No,0
+0,Rural,Male,30,3,21,No formal education / Missing,Islam,Married,3,Yes,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,30,3,38,No formal education / Missing,Orthodox,Married,40,No,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Rural,Male,29,1,18,Grade 5-8,Islam,Married,5,No,Yes,No,Yes,Yes,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,35,3,35,No formal education / Missing,Protestant,Married,40,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,4,6,38,No formal education / Missing,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,14,5,34,No formal education / Missing,Orthodox,Married,40,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,,Yes,No,Yes,1
+0,Rural,Female,17,6,28,Grade 1-4,Islam,Married,15,No,No,No,Yes,No,Yes,Yes,,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,30,3,32,No formal education / Missing,Orthodox,Married,40,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Sometimes,No,Yes,Yes,Yes,No,1
+0,Rural,Female,2,8,39,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,,HC/Hospital,Sometimes,No,Yes,No,Yes,No,1
+0,Rural,Female,21,2,24,Grade 1-4,Orthodox,Married,45,No,Yes,No,No,No,Yes,Yes,1.0,HP,Rarely/No,No,No,Yes,Yes,No,0
+0,Rural,Male,19,6,38,No formal education / Missing,Islam,Married,25,Yes,No,No,No,No,Yes,Yes,1.0,Home,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,5,5,34,No formal education / Missing,Islam,Married,40,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Sometimes,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,15,7,36,No formal education / Missing,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Female,14,7,39,No formal education / Missing,Islam,Married,45,No,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Male,13,5,39,Grade 1-4,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,28,6,34,No formal education / Missing,Protestant,Married,20,No,Yes,No,No,No,Yes,Yes,1.0,Home,Sometimes,No,No,No,No,No,1
+0,Rural,Female,6,1,20,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,1.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,21,1,22,Grade 5-8,Islam,Married,5,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Rural,Female,23,3,23,Grade 1-4,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,,Home,No,No,No,Yes,Yes,Yes,1
+0,Rural,Female,7,2,25,Grade 5-8,Islam,Married,15,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,12,6,42,No formal education / Missing,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,14,1,19,Grade 5-8,Protestant,Living together,50,No,No,No,No,No,Yes,Yes,6.0,HC/Hospital,,,,,,,1
+0,Rural,Male,27,1,35,Grade 1-4,Islam,Married,60,No,Yes,No,No,No,Yes,Yes,,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+0,Rural,Male,7,1,17,Grade 1-4,Protestant,Living together,45,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Rural,Female,2,3,31,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,,,,,,,1
+0,Rural,Female,21,2,24,No formal education / Missing,Protestant,Married,24,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,No,No,No,No,No,No,1
+0,Rural,Female,34,2,24,Grade 1-4,Orthodox,Married,30,Yes,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,No,No,No,No,No,No,1
+0,Rural,Female,7,1,18,Grade 5-8,Orthodox,Married,30,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,33,1,22,Grade 5-8,Islam,Married,20,No,No,No,Yes,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,3,18,No formal education / Missing,Catholic,Married,50,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Male,9,6,30,No formal education / Missing,Islam,Married,20,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,No,No,No,No,No,No,1
+0,Rural,Female,7,4,30,No formal education / Missing,Islam,Married,40,No,No,No,No,No,Yes,Yes,5.0,HC/Hospital,Yes,No,No,No,No,Yes,0
+0,Rural,Male,35,2,20,Grade 5-8,Islam,Married,40,Yes,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Male,14,1,24,Grade 9-10,Orthodox,Married,15,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,35,1,19,Grade 5-8,Islam,Married,10,Yes,Yes,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,No,Yes,Yes,No,1
+0,Rural,Female,7,1,21,Grade 1-4,Orthodox,Married,25,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,3,1,20,No formal education / Missing,Islam,Married,60,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,7,2,26,Grade 5-8,Islam,Married,48,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,15,6,35,No formal education / Missing,Islam,Married,30,Yes,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,21,4,34,No formal education / Missing,Orthodox,Married,50,No,No,No,No,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,7,3,35,No formal education / Missing,Orthodox,Married,30,No,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,21,5,38,No formal education / Missing,Islam,Married,10,Yes,No,Yes,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Female,7,4,26,Grade 5-8,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,0
+0,Rural,Male,28,5,39,No formal education / Missing,Islam,Married,45,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,21,2,25,No formal education / Missing,Orthodox,Married,20,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,2,20,No formal education / Missing,Islam,Married,50,No,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,Yes,Yes,Yes,No,0
+0,Rural,Female,3,3,31,No formal education / Missing,Orthodox,Married,30,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Female,21,8,42,No formal education / Missing,Islam,Married,20,No,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,,No,No,No,1
+0,Rural,Male,34,3,35,No formal education / Missing,Orthodox,Married,40,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Female,14,3,26,Grade 5-8,Protestant,Married,25,No,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,9,4,32,Grade 5-8,Orthodox,Married,20,Yes,No,No,Yes,No,Yes,Yes,4.0,HP,Rarely/No,No,Yes,Yes,Yes,Yes,1
+0,Rural,Male,14,4,33,No formal education / Missing,Protestant,Married,30,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Female,33,1,20,Technical/vocational certificate,Orthodox,Married,10,No,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Rural,Female,7,4,32,No formal education / Missing,Orthodox,Married,40,No,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+0,Rural,Female,9,4,27,No formal education / Missing,Orthodox,Married,20,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,No,Yes,No,No,No,No,1
+0,Rural,Female,21,6,39,No formal education / Missing,Islam,Married,48,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Yes,Yes,No,No,No,No,1
+0,Rural,Female,35,3,30,No formal education / Missing,Orthodox,Married,40,No,No,No,No,No,Yes,Yes,,HC/Hospital,Sometimes,Yes,No,No,No,No,1
+0,Rural,Female,14,5,37,No formal education / Missing,Orthodox,Married,50,No,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,1,1,16,Grade 1-4,Orthodox,Married,60,No,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,2,24,Grade 1-4,Islam,Married,45,No,No,No,No,No,Yes,Yes,4.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,5,1,23,Grade 9-10,Orthodox,Married,120,No,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Male,14,8,43,No formal education / Missing,Islam,Married,45,No,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,33,2,24,Grade 9-10,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Sometimes,No,No,Yes,Yes,Yes,1
+0,Rural,Male,14,4,30,No formal education / Missing,Islam,Married,25,No,No,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,30,1,18,Grade 5-8,Islam,Married,15,Yes,Yes,Yes,No,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,1,23,Grade 5-8,Orthodox,Married,24,No,No,No,No,No,Yes,Yes,2.0,Home,Rarely/No,No,No,Yes,Yes,Yes,1
+0,Urban,Male,4,3,29,No formal education / Missing,Islam,Married,15,Yes,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Male,14,1,24,Grade 1-4,Orthodox,Married,45,No,No,No,No,No,Yes,Yes,1.0,Home,Rarely/No,No,Yes,No,Yes,No,1
+0,Rural,Male,14,3,26,No formal education / Missing,Orthodox,Married,18,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,30,3,27,Grade 5-8,Islam,Married,6,Yes,Yes,No,No,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,7,2,24,Grade 5-8,Islam,Living together,10,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,No,1
+0,Rural,Female,5,3,28,No formal education / Missing,Islam,Married,7,Yes,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,No,1
+0,Rural,Female,14,2,22,Grade 1-4,Orthodox,Married,45,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,No,1
+0,Rural,Female,4,2,25,Grade 5-8,Islam,Married,5,Yes,Yes,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,31,4,30,No formal education / Missing,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+0,Rural,Female,7,1,22,Grade 9-10,Protestant,Married,25,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Male,35,3,28,No formal education / Missing,Islam,Married,30,No,Yes,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,No,0
+0,Rural,Female,7,3,27,Grade 5-8,Orthodox,Married,50,No,No,No,No,No,Yes,Yes,4.0,HP,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,14,1,23,Grade 5-8,Islam,Married,10,No,No,No,No,No,Yes,Yes,3.0,Relative/Neighbor’s home,Sometimes,No,No,No,No,Yes,0
+0,Rural,Female,7,1,19,Grade 9-10,Islam,Married,10,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,No,0
+0,Rural,Male,35,3,25,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,7,1,15,No formal education / Missing,Protestant,Living together,35,No,No,No,No,No,Yes,Yes,5.0,HC/Hospital,Sometimes,No,No,No,No,No,1
+0,Rural,Female,30,5,30,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,7,1,18,Grade 5-8,Orthodox,Married,40,No,No,No,No,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,21,3,23,No formal education / Missing,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,Yes,0
+0,Rural,Female,7,1,16,Grade 5-8,Orthodox,Married,25,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,21,2,25,Grade 9-10,Islam,Married,10,Yes,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,21,2,24,No formal education / Missing,Protestant,Married,35,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,25,6,33,No formal education / Missing,Islam,Married,60,No,No,No,Yes,No,Yes,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,7,1,26,Grade 5-8,Orthodox,Married,28,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,9,2,25,Grade 1-4,Islam,Married,80,Yes,No,No,Yes,No,Yes,Yes,4.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,21,6,38,Grade 5-8,Islam,Married,70,Yes,No,No,Yes,No,Yes,Yes,3.0,Home,Yes,No,No,No,No,No,0
+0,Rural,Female,14,5,23,Grade 5-8,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,4.0,Home,No,Yes,No,No,No,No,1
+0,Rural,Female,1,3,25,No formal education / Missing,Islam,Married,90,Yes,No,No,No,No,No,Yes,4.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+0,Rural,Male,14,2,20,No formal education / Missing,Islam,Married,90,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,21,4,26,No formal education / Missing,Islam,Married,100,Yes,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,30,1,19,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,28,1,20,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,,No,No,No,1
+0,Rural,Male,30,1,18,Grade 5-8,Islam,Married,5,Yes,No,No,No,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,22,4,25,Grade 1-4,Islam,Married,5,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,,No,No,No,1
+0,Rural,Male,20,2,22,Grade 5-8,Islam,Married,3,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,,No,No,Yes,1
+0,Rural,Male,17,2,28,Grade 5-8,Islam,Married,60,No,No,No,No,No,No,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,21,6,30,No formal education / Missing,Islam,Married,5,Yes,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,,No,No,Yes,1
+0,Rural,Female,28,1,20,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,,No,No,No,1
+0,Rural,Female,28,6,25,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,3.0,Home,Rarely/No,Yes,No,No,No,No,1
+0,Rural,Female,21,3,20,Grade 5-8,Islam,Married,10,Yes,Yes,No,Yes,No,No,Yes,,HC/Hospital,Rarely/No,No,,No,No,Yes,0
+0,Rural,Female,14,6,35,No formal education / Missing,Islam,Married,60,Yes,Yes,No,No,No,Yes,Yes,3.0,Home,Rarely/No,No,,No,No,Yes,0
+0,Rural,Male,14,3,25,Grade 5-8,Islam,Married,15,Yes,No,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,,No,No,Yes,1
+0,Rural,Female,21,4,26,Grade 5-8,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Male,35,1,19,Grade 5-8,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Yes,No,No,No,Yes,Yes,1
+0,Rural,Male,6,1,21,Grade 9-10,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Male,27,3,25,Grade 1-4,Islam,Married,30,No,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+0,Rural,Female,6,3,22,Grade 5-8,Islam,Married,5,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,0
+0,Rural,Female,31,1,20,Grade 5-8,Islam,Living together,5,Yes,No,No,Yes,No,No,No,,HC/Hospital,No,Yes,,Yes,No,No,1
+0,Rural,Male,31,2,25,Grade 9-10,Islam,Married,5,Yes,No,Yes,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+0,Rural,Female,9,4,25,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+0,Rural,Male,5,4,28,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+0,Rural,Male,20,3,25,Grade 5-8,Islam,Married,30,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,No,Yes,No,No,No,Yes,1
+0,Rural,Male,5,1,22,Grade 9-10,Islam,Married,60,No,Yes,No,Yes,No,No,No,4.0,HC/Hospital,Sometimes,Yes,No,No,No,No,1
+0,Rural,Male,16,4,22,Grade 5-8,Islam,Married,10,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,No,Yes,No,No,No,No,1
+0,Rural,Female,35,2,22,Grade 5-8,Islam,Married,120,Yes,No,No,Yes,No,Yes,Yes,2.0,Home,No,Yes,No,No,No,No,1
+Group1,Rural,Male,14,3,25,Technical/vocational certificate,Islam,Married,30,Yes,Yes,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Female,11,6,33,No formal education / Missing,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,,,,,,,1
+Group1,Rural,Female,21,1,18,Grade 5-8,Islam,Married,25,Yes,No,No,Yes,No,No,No,4.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Rural,Male,21,1,20,Grade 9-10,Islam,Married,40,Yes,Yes,Yes,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,35,1,24,Grade 5-8,Orthodox,Married,10,Yes,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Male,16,2,25,Grade 1-4,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,0
+Group1,Rural,Male,2,1,24,University/college diploma,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,No,No,No,Yes,Yes,Yes,0
+Group1,Rural,Female,35,2,20,Grade 5-8,Islam,Married,70,Yes,No,No,No,No,No,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+Group1,Rural,Male,5,6,30,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,No,3.0,HC/Hospital,No,No,,No,No,No,0
+Group1,Rural,Male,12,2,26,Grade 5-8,Islam,Married,10,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,No,No,,Yes,No,No,0
+Group1,Rural,Female,30,4,25,No formal education / Missing,Islam,Married,40,No,No,No,Yes,No,Yes,Yes,1.0,Home,No,Yes,No,No,No,No,0
+Group1,Rural,Male,32,5,33,No formal education / Missing,Islam,Married,20,Yes,No,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,8,3,20,Grade 5-8,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,1.0,Home,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,31,1,20,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,9,2,24,Grade 1-4,Islam,Married,20,No,Yes,No,Yes,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,7,3,30,Grade 1-4,Islam,Married,60,Yes,Yes,Yes,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,Yes,No,Yes,No,No,0
+Group1,Rural,Male,14,1,18,Grade 5-8,Islam,Living together,10,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,3,2,20,Grade 1-4,Islam,Married,30,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,4,3,27,Grade 9-10,Islam,Married,15,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,1
+Group1,Rural,Male,14,4,25,Grade 1-4,Islam,Married,60,Yes,No,Yes,Yes,No,No,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,14,1,23,Grade 1-4,Islam,Married,30,Yes,Yes,Yes,No,No,No,Yes,5.0,HC/Hospital,Sometimes,Yes,No,No,No,Yes,0
+Group1,Rural,Male,31,1,22,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,No,No,5.0,HC/Hospital,Sometimes,No,No,Yes,No,No,1
+Group1,Rural,Male,21,5,28,No formal education / Missing,Islam,Married,45,No,No,No,Yes,No,No,Yes,6.0,Home,Sometimes,No,No,Yes,No,No,0
+Group1,Rural,Male,3,5,38,Grade 1-4,Islam,Married,50,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,,No,No,Yes,0
+Group1,Rural,Male,22,1,25,Grade 9-10,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Yes,Yes,No,Yes,Yes,No,0
+Group1,Rural,Female,34,4,34,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+Group1,Rural,Male,5,6,36,No formal education / Missing,Protestant,Married,30,Yes,No,No,No,No,Yes,No,4.0,Home,No,Yes,No,No,No,No,0
+Group1,Rural,Female,2,1,22,Grade 5-8,Islam,Married,12,No,No,No,No,No,No,No,4.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Male,7,2,22,Grade 1-4,Orthodox,Married,13,Yes,Yes,No,Yes,No,No,No,3.0,Home,No,Yes,No,No,No,No,0
+Group1,Rural,Male,33,2,25,Grade 9-10,Orthodox,Married,9,Yes,Yes,No,Yes,No,No,No,3.0,Home,Sometimes,No,No,No,No,Yes,0
+Group1,Rural,Male,27,3,28,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,28,1,18,Grade 9-10,Islam,Not married,7,Yes,No,No,Yes,No,No,No,,Home,Rarely/No,Yes,No,No,Yes,Yes,0
+Group1,Rural,Male,21,5,35,Grade 5-8,Islam,Married,10,Yes,No,Yes,Yes,No,No,No,1.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,22,4,27,Grade 5-8,Islam,Married,10,Yes,No,Yes,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,24,2,30,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,1
+Group1,Rural,Female,1,2,22,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,28,1,22,University/college diploma,Islam,Married,5,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Yes,No,No,Yes,Yes,Yes,0
+Group1,Rural,Male,1,4,28,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,Yes,Yes,Yes,3.0,HC/Hospital,,,,,,,1
+Group1,Rural,Female,14,5,31,No formal education / Missing,Islam,Married,50,Yes,Yes,No,Yes,No,Yes,Yes,3.0,Home,Yes,No,,No,No,Yes,0
+Group1,Rural,Female,28,1,20,Grade 1-4,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,Yes,No,No,1
+Group1,Rural,Male,35,2,20,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,,,,,,,1
+Group1,Rural,Female,28,7,35,No formal education / Missing,Islam,Married,0,Yes,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Male,28,6,35,No formal education / Missing,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,0
+Group1,Rural,Male,34,6,30,No formal education / Missing,Islam,Married,10,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,,,,,,,1
+Group1,Rural,Female,35,4,26,Grade 1-4,Islam,Married,15,Yes,Yes,Yes,Yes,No,No,Yes,3.0,Home,,,,,,,1
+Group1,Rural,Female,35,3,25,Grade 1-4,Islam,Married,40,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,29,2,22,Grade 5-8,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,No,1
+Group1,Rural,Male,1,3,32,Grade 9-10,Islam,Married,10,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,,Yes,No,Yes,0
+Group1,Rural,Female,1,1,18,Grade 1-4,Islam,Married,3,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,35,3,25,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,14,4,30,Grade 1-4,Islam,Married,45,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,21,1,20,Grade 5-8,Islam,Married,30,Yes,No,Yes,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,1,3,35,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,0
+Group1,Rural,Female,7,5,27,No formal education / Missing,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,4.0,Home,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,10,2,20,Grade 5-8,Islam,Married,40,Yes,No,No,No,No,Yes,Yes,5.0,HP,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,9,2,35,Grade 5-8,Islam,Married,60,Yes,Yes,No,No,No,Yes,Yes,1.0,HC/Hospital,,,,,,,1
+Group1,Urban,Female,1,5,28,No formal education / Missing,Protestant,Married,10,Yes,Yes,No,No,No,No,No,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,9,3,35,Grade 5-8,Islam,Married,30,Yes,No,No,No,No,No,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,12,2,30,Grade 1-4,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,5.0,Relative/Neighbor’s home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,1,3,25,Grade 1-4,Islam,Married,35,Yes,Yes,No,No,No,Yes,Yes,6.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,7,2,25,No formal education / Missing,Islam,Married,30,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,No,Yes,No,Yes,Yes,No,0
+Group1,Rural,Male,35,3,20,Grade 1-4,Islam,Married,45,No,Yes,No,No,No,No,Yes,2.0,Home,Rarely/No,No,No,No,No,Yes,0
+Group1,Rural,Male,1,5,35,No formal education / Missing,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,31,3,25,Grade 1-4,Islam,Married,5,Yes,Yes,No,No,No,No,No,5.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+Group1,Rural,Female,1,2,30,Grade 9-10,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,,,,,,,1
+Group1,Rural,Female,30,5,30,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,,No,No,No,0
+Group1,Rural,Male,31,1,23,No formal education / Missing,Islam,Married,10,Yes,Yes,No,Yes,No,No,Yes,2.0,HC/Hospital,Rarely/No,No,,No,No,No,1
+Group1,Rural,Female,1,5,36,No formal education / Missing,Islam,Married,20,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,18,1,18,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,,No,No,No,0
+Group1,Rural,Male,14,2,25,Grade 9-10,Islam,Married,30,Yes,No,Yes,Yes,No,Yes,Yes,7.0,HC/Hospital,Rarely/No,No,,No,No,No,0
+Group1,Rural,Male,7,3,28,No formal education / Missing,Islam,Married,60,No,No,No,No,No,No,Yes,2.0,HC/Hospital,Yes,Yes,,No,No,No,0
+Group1,Rural,Female,14,1,22,Grade 5-8,Islam,Married,45,Yes,No,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,0
+Group1,Rural,Male,14,1,22,University/college diploma,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,12,2,22,Grade 5-8,Islam,Married,20,Yes,No,No,No,No,No,Yes,,Home,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Female,30,1,20,Grade 9-10,Islam,Married,60,Yes,Yes,No,Yes,No,No,Yes,2.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,35,1,26,Grade 5-8,Islam,Married,15,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+Group1,Rural,Male,5,1,18,Grade 5-8,Islam,Married,25,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,No,,No,No,No,0
+Group1,Rural,Male,33,2,22,Grade 1-4,Islam,Married,10,Yes,Yes,No,Yes,No,No,No,2.0,HC/Hospital,No,Yes,,No,Yes,Yes,0
+Group1,Rural,Male,9,1,26,Grade 9-10,Islam,Married,10,Yes,No,Yes,Yes,No,No,No,4.0,HC/Hospital,Sometimes,Yes,,No,No,No,0
+Group1,Rural,Male,12,1,20,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,35,3,30,Grade 1-4,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,4.0,Home,Rarely/No,No,No,Yes,No,No,1
+Group1,Rural,Female,5,4,35,Grade 9-10,Islam,Married,2,Yes,Yes,Yes,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,20,1,20,Grade 1-4,Islam,Married,3,Yes,Yes,No,Yes,No,No,No,3.0,HC/Hospital,Sometimes,Yes,,No,No,Yes,0
+Group1,Rural,Female,7,1,25,Grade 5-8,Islam,Married,8,Yes,Yes,Yes,Yes,No,No,No,4.0,HC/Hospital,No,No,,No,No,No,0
+Group1,Rural,Female,14,1,20,Grade 1-4,Islam,Married,15,No,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,Yes,,No,Yes,No,0
+Group1,Rural,Male,26,3,25,Grade 5-8,Islam,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,No,0
+Group1,Rural,Female,21,6,25,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,Yes,No,,Home,Sometimes,Yes,,No,No,No,0
+Group1,Rural,Female,15,1,16,No formal education / Missing,Orthodox,Not married,1,Yes,Yes,No,Yes,No,No,No,,Home,Rarely/No,No,,No,No,No,0
+Group1,Rural,Female,14,4,27,Grade 5-8,Islam,Married,5,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Sometimes,No,Yes,Yes,Yes,No,0
+Group1,Rural,Female,35,3,25,Grade 5-8,Islam,Married,45,Yes,Yes,No,Yes,Yes,Yes,Yes,2.0,Home,Sometimes,No,No,No,No,No,0
+Group1,Rural,Male,33,2,25,Grade 5-8,Islam,Married,20,Yes,Yes,No,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,24,3,30,No formal education / Missing,Islam,Married,10,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+Group1,Rural,Male,16,5,28,No formal education / Missing,Islam,Married,40,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,17,6,31,No formal education / Missing,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Female,14,3,25,No formal education / Missing,Islam,Married,15,Yes,Yes,No,No,No,Yes,No,4.0,HC/Hospital,Yes,No,No,No,Yes,Yes,0
+Group1,Rural,Female,7,2,22,No formal education / Missing,Islam,Married,30,No,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,35,7,35,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,Yes,Yes,5.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Female,35,3,25,No formal education / Missing,Islam,Married,20,Yes,No,No,No,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,26,5,32,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,Yes,Yes,No,Yes,No,0
+Group1,Rural,Female,35,3,24,Grade 5-8,Islam,Married,20,Yes,No,No,No,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,35,5,25,No formal education / Missing,Islam,Married,25,Yes,No,No,Yes,No,Yes,Yes,6.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Rural,Male,5,3,26,Grade 1-4,Islam,Married,20,No,No,No,No,No,No,No,2.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Female,35,4,33,Grade 1-4,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,No,No,No,1
+Group1,Rural,Female,35,1,25,No formal education / Missing,Islam,Married,2,Yes,No,No,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,7,5,25,No formal education / Missing,Islam,Married,20,No,Yes,No,Yes,No,Yes,Yes,6.0,Home,No,No,No,No,No,No,1
+Group1,Rural,Male,18,2,22,University/college diploma,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,Yes,4.0,HC/Hospital,,,,,,,1
+Group1,Rural,Male,14,4,25,Grade 1-4,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,3.0,Home,Sometimes,No,No,Yes,No,Yes,0
+Group1,Rural,Female,35,2,20,No formal education / Missing,Islam,Married,120,Yes,Yes,No,Yes,No,No,Yes,3.0,Home,Yes,Yes,,No,No,No,0
+Group1,Rural,Female,35,3,30,Grade 9-10,Islam,Married,40,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Rural,Male,3,1,25,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,28,3,25,No formal education / Missing,Islam,Married,60,No,No,No,No,No,No,Yes,3.0,HC/Hospital,Sometimes,Yes,No,Yes,No,No,0
+Group1,Rural,Male,28,5,30,No formal education / Missing,Islam,Married,90,No,No,No,No,No,No,Yes,,Home,No,Yes,No,No,No,No,0
+Group1,Rural,Male,35,1,20,Grade 5-8,Islam,Not married,60,Yes,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,Yes,Yes,Yes,Yes,0
+Group1,Urban,Female,14,3,28,University/college diploma,Islam,Married,20,Yes,Yes,Yes,Yes,No,Yes,No,7.0,HC/Hospital,No,No,No,No,No,Yes,0
+Group1,Urban,Male,1,2,30,University/college diploma,Islam,Married,5,Yes,Yes,Yes,Yes,No,No,No,4.0,HC/Hospital,No,No,No,Yes,Yes,No,1
+Group1,Urban,Female,28,3,25,Grade 9-10,Orthodox,Married,5,Yes,No,Yes,Yes,No,Yes,No,7.0,HC/Hospital,Sometimes,No,No,Yes,No,Yes,0
+Group1,Rural,Male,35,3,30,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Urban,Male,28,3,25,No formal education / Missing,Islam,Married,10,Yes,Yes,No,Yes,No,No,Yes,5.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Urban,Female,35,4,25,No formal education / Missing,Islam,Married,30,Yes,No,Yes,Yes,No,No,Yes,4.0,HC/Hospital,Yes,No,No,No,No,No,1
+Group1,Urban,Female,14,3,25,Grade 5-8,Islam,Married,5,Yes,No,Yes,Yes,No,No,No,5.0,HC/Hospital,No,No,,No,No,No,0
+Group1,Urban,Male,25,3,30,Grade 5-8,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,No,No,Yes,Yes,Yes,0
+Group1,Rural,Male,30,2,22,Grade 9-10,Islam,Married,60,No,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,28,1,17,Grade 5-8,Islam,Married,60,Yes,Yes,No,No,No,Yes,No,3.0,Home,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,21,4,25,Grade 5-8,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,No,4.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Female,21,2,25,No formal education / Missing,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,Yes,,No,Yes,Yes,1
+Group1,Urban,Female,31,4,32,No formal education / Missing,Islam,Married,10,Yes,Yes,Yes,Yes,No,No,Yes,2.0,HC/Hospital,Yes,No,No,No,No,No,1
+Group1,Urban,Male,7,2,25,Grade 9-10,Islam,Married,10,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Urban,Male,21,1,19,Grade 9-10,Islam,Married,5,Yes,No,No,Yes,No,No,Yes,3.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Urban,Female,25,2,23,Grade 9-10,Orthodox,Married,5,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,Yes,Yes,No,1
+Group1,Urban,Male,16,3,30,University/college diploma,Islam,Married,5,Yes,Yes,Yes,Yes,No,No,No,7.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Urban,Male,32,2,23,Grade 9-10,Islam,Married,30,Yes,Yes,Yes,Yes,No,Yes,No,2.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Urban,Male,28,1,21,University/college diploma,Protestant,Not married,30,Yes,Yes,Yes,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,No,0
+Group1,Urban,Male,7,1,21,Grade 9-10,Islam,Married,40,Yes,No,Yes,Yes,No,No,Yes,3.0,HC/Hospital,No,No,No,Yes,No,No,0
+Group1,Urban,Male,10,3,27,Grade 9-10,Islam,Married,40,Yes,No,Yes,Yes,No,No,No,3.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Urban,Female,16,2,32,University/college degree or Higher,Orthodox,Married,5,Yes,Yes,Yes,Yes,No,No,No,6.0,HC/Hospital,No,No,No,Yes,Yes,Yes,1
+Group1,Urban,Female,35,2,27,University/college degree or Higher,Protestant,Married,10,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,No,,Yes,No,Yes,1
+Group1,Rural,Male,7,2,20,Grade 5-8,Islam,Married,40,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,1,2,24,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,1,5,35,No formal education / Missing,Islam,Married,40,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,No,No,1
+Group1,Rural,Female,1,1,25,Grade 5-8,Orthodox,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,,No,No,No,0
+Group1,Urban,Male,1,2,21,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,No,Yes,,No,Yes,No,1
+Group1,Rural,Male,1,5,30,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Urban,Female,35,4,27,Grade 9-10,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,5.0,HC/Hospital,Yes,No,No,No,No,No,1
+Group1,Rural,Male,1,2,20,Grade 5-8,Islam,Married,10,No,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Male,1,4,30,Grade 5-8,Islam,Married,45,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Male,32,1,20,Grade 5-8,Islam,Married,30,Yes,No,No,Yes,No,Yes,No,3.0,HC/Hospital,Sometimes,Yes,No,No,No,No,1
+Group1,Rural,Male,32,4,28,Grade 9-10,Islam,Married,20,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,No,Yes,No,Yes,No,No,0
+Group1,Rural,Male,31,2,22,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,,,,,,,1
+Group1,Rural,Female,21,6,35,No formal education / Missing,Islam,Married,60,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,32,1,23,Grade 1-4,Islam,Married,45,Yes,Yes,No,Yes,No,No,Yes,6.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Female,14,4,35,No formal education / Missing,Islam,Married,10,Yes,No,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,35,1,20,Grade 9-10,Islam,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,6.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Rural,Male,14,2,19,Grade 5-8,Islam,Married,3,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,19,3,30,No formal education / Missing,Islam,Married,25,Yes,No,No,No,No,No,Yes,5.0,HC/Hospital,Rarely/No,No,No,No,Yes,No,1
+Group1,Rural,Female,6,4,35,Grade 1-4,Islam,Married,5,Yes,No,Yes,Yes,No,Yes,Yes,4.0,Relative/Neighbor’s home,No,No,No,No,No,No,0
+Group1,Rural,Male,30,1,20,Grade 5-8,Islam,Married,2,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+Group1,Rural,Male,14,3,25,Technical/vocational certificate,Islam,Married,30,Yes,Yes,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Female,11,6,33,No formal education / Missing,Islam,Married,60,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,No,No,No,No,No,Yes,0
+Group1,Rural,Female,21,1,18,Grade 5-8,Islam,Married,25,Yes,No,No,Yes,No,No,No,4.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Male,21,1,20,Grade 9-10,Islam,Married,40,Yes,Yes,Yes,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,35,1,24,Grade 5-8,Orthodox,Married,10,Yes,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,16,2,25,Grade 1-4,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,2,1,24,University/college diploma,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,35,2,20,Grade 5-8,Islam,Married,70,Yes,No,No,No,No,No,Yes,2.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,5,6,30,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,12,2,26,Grade 5-8,Islam,Married,10,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,30,4,25,No formal education / Missing,Islam,Married,40,No,No,No,Yes,No,Yes,Yes,1.0,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,32,5,33,No formal education / Missing,Islam,Married,20,Yes,No,No,No,No,Yes,Yes,,Home,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,8,3,20,Grade 5-8,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,1.0,Home,,,,,,,1
+Group1,Rural,Female,31,1,20,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,No,Yes,3.0,Home,Rarely/No,No,No,No,Yes,Yes,0
+Group1,Rural,Male,9,2,24,Grade 1-4,Islam,Married,20,No,Yes,No,Yes,No,No,Yes,3.0,Home,Sometimes,No,No,No,No,No,0
+Group1,Rural,Male,7,3,30,Grade 1-4,Islam,Married,60,Yes,Yes,Yes,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,14,1,18,Grade 5-8,Islam,Living together,10,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,3,2,20,Grade 1-4,Islam,Married,30,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,4,3,27,Grade 9-10,Islam,Married,15,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,14,4,25,Grade 1-4,Islam,Married,60,Yes,No,Yes,Yes,No,No,Yes,5.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Rural,Male,14,1,23,Grade 1-4,Islam,Married,30,Yes,Yes,Yes,No,No,No,Yes,5.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Male,31,1,22,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,No,No,5.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,21,5,28,No formal education / Missing,Islam,Married,45,No,No,No,Yes,No,No,Yes,6.0,Home,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,3,5,38,Grade 1-4,Islam,Married,50,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Male,22,1,25,Grade 9-10,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Female,34,4,34,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Sometimes,No,No,No,No,Yes,0
+Group1,Rural,Male,5,6,36,No formal education / Missing,Protestant,Married,30,Yes,No,No,No,No,Yes,No,4.0,Home,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,2,1,22,Grade 5-8,Islam,Married,12,No,No,No,No,No,No,No,4.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Male,7,2,22,Grade 1-4,Orthodox,Married,13,Yes,Yes,No,Yes,No,No,No,3.0,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,33,2,25,Grade 9-10,Orthodox,Married,9,Yes,Yes,No,Yes,No,No,No,3.0,Home,Rarely/No,Yes,No,Yes,No,No,0
+Group1,Rural,Male,27,3,28,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,28,1,18,Grade 9-10,Islam,Not married,7,Yes,No,No,Yes,No,No,No,,Home,Rarely/No,No,No,No,Yes,No,0
+Group1,Rural,Male,21,5,35,Grade 5-8,Islam,Married,10,Yes,No,Yes,Yes,No,No,No,1.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Rural,Female,22,4,27,Grade 5-8,Islam,Married,10,Yes,No,Yes,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,24,2,30,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,1,2,22,No formal education / Missing,Islam,Married,60,Yes,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,Yes,Yes,Yes,0
+Group1,Rural,Male,28,1,22,University/college diploma,Islam,Married,5,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,1,4,28,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,Yes,Yes,Yes,3.0,HC/Hospital,Yes,Yes,No,Yes,Yes,Yes,0
+Group1,Rural,Female,14,5,31,No formal education / Missing,Islam,Married,50,Yes,Yes,No,Yes,No,Yes,Yes,3.0,Home,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,28,1,20,Grade 1-4,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,35,2,20,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,28,7,35,No formal education / Missing,Islam,Married,0,Yes,Yes,No,No,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,0
+Group1,Rural,Male,28,6,35,No formal education / Missing,Islam,Married,15,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,0
+Group1,Rural,Male,34,6,30,No formal education / Missing,Islam,Married,10,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,35,4,26,Grade 1-4,Islam,Married,15,Yes,Yes,Yes,Yes,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,35,3,25,Grade 1-4,Islam,Married,40,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Rural,Female,29,2,22,Grade 5-8,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,Yes,4.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Male,1,3,32,Grade 9-10,Islam,Married,10,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,No,No,No,Yes,No,Yes,0
+Group1,Rural,Female,1,1,18,Grade 1-4,Islam,Married,3,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,35,3,25,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,14,4,30,Grade 1-4,Islam,Married,45,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,21,1,20,Grade 5-8,Islam,Married,30,Yes,No,Yes,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,0
+Group1,Rural,Male,1,3,35,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,No,No,4.0,HC/Hospital,Yes,Yes,,Yes,Yes,No,0
+Group1,Rural,Female,7,5,27,No formal education / Missing,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,4.0,Home,,,,,,,1
+Group1,Rural,Female,10,2,20,Grade 5-8,Islam,Married,40,Yes,No,No,No,No,Yes,Yes,5.0,HP,No,Yes,No,No,No,Yes,0
+Group1,Rural,Male,9,2,35,Grade 5-8,Islam,Married,60,Yes,Yes,No,No,No,Yes,Yes,1.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Urban,Female,1,5,28,No formal education / Missing,Protestant,Married,10,Yes,Yes,No,No,No,No,No,2.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,Yes,1
+Group1,Rural,Male,9,3,35,Grade 5-8,Islam,Married,30,Yes,No,No,No,No,No,No,3.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Male,12,2,30,Grade 1-4,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,5.0,Relative/Neighbor’s home,No,Yes,No,No,No,No,0
+Group1,Rural,Female,1,3,25,Grade 1-4,Islam,Married,35,Yes,Yes,No,No,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,7,2,25,No formal education / Missing,Islam,Married,30,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,35,3,20,Grade 1-4,Islam,Married,45,No,Yes,No,No,No,No,Yes,2.0,Home,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,1,5,35,No formal education / Missing,Islam,Married,30,Yes,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,31,3,25,Grade 1-4,Islam,Married,5,Yes,Yes,No,No,No,No,No,5.0,HC/Hospital,Rarely/No,No,No,Yes,No,Yes,0
+Group1,Rural,Female,1,2,30,Grade 9-10,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,30,5,30,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,31,1,23,No formal education / Missing,Islam,Married,10,Yes,Yes,No,Yes,No,No,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,1,5,36,No formal education / Missing,Islam,Married,20,No,No,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,18,1,18,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Yes,Yes,No,Yes,Yes,Yes,0
+Group1,Rural,Male,14,2,25,Grade 9-10,Islam,Married,30,Yes,No,Yes,Yes,No,Yes,Yes,7.0,HC/Hospital,Rarely/No,No,No,Yes,No,No,0
+Group1,Rural,Male,7,3,28,No formal education / Missing,Islam,Married,60,No,No,No,No,No,No,Yes,2.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,14,1,22,Grade 5-8,Islam,Married,45,Yes,No,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,Sometimes,Yes,No,Yes,Yes,Yes,0
+Group1,Rural,Male,14,1,22,University/college diploma,Islam,Married,20,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,Yes,No,Yes,No,Yes,0
+Group1,Rural,Female,12,2,22,Grade 5-8,Islam,Married,20,Yes,No,No,No,No,No,Yes,,Home,Sometimes,No,,No,No,No,0
+Group1,Rural,Female,30,1,20,Grade 9-10,Islam,Married,60,Yes,Yes,No,Yes,No,No,Yes,2.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,35,1,26,Grade 5-8,Islam,Married,15,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Male,5,1,18,Grade 5-8,Islam,Married,25,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Male,33,2,22,Grade 1-4,Islam,Married,10,Yes,Yes,No,Yes,No,No,No,2.0,HC/Hospital,Rarely/No,No,No,No,No,Yes,1
+Group1,Rural,Male,9,1,26,Grade 9-10,Islam,Married,10,Yes,No,Yes,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,12,1,20,Grade 5-8,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+Group1,Rural,Female,35,3,30,Grade 1-4,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,4.0,Home,Sometimes,Yes,No,Yes,Yes,Yes,0
+Group1,Rural,Female,5,4,35,Grade 9-10,Islam,Married,2,Yes,Yes,Yes,Yes,No,No,Yes,3.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Rural,Male,20,1,20,Grade 1-4,Islam,Married,3,Yes,Yes,No,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,7,1,25,Grade 5-8,Islam,Married,8,Yes,Yes,Yes,Yes,No,No,No,4.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+Group1,Rural,Female,14,1,20,Grade 1-4,Islam,Married,15,No,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,No,0
+Group1,Rural,Male,26,3,25,Grade 5-8,Islam,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,3.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Female,21,6,25,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,Yes,No,,Home,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,15,1,16,No formal education / Missing,Orthodox,Not married,1,Yes,Yes,No,Yes,No,No,No,,Home,Rarely/No,No,Yes,No,No,No,1
+Group1,Rural,Female,14,4,27,Grade 5-8,Islam,Married,5,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Female,35,3,25,Grade 5-8,Islam,Married,45,Yes,Yes,No,Yes,Yes,Yes,Yes,2.0,Home,,,,,,,1
+Group1,Rural,Male,33,2,25,Grade 5-8,Islam,Married,20,Yes,Yes,No,Yes,No,No,No,3.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+Group1,Rural,Male,24,3,30,No formal education / Missing,Islam,Married,10,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,16,5,28,No formal education / Missing,Islam,Married,40,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,No,No,No,No,Yes,Yes,0
+Group1,Rural,Female,17,6,31,No formal education / Missing,Islam,Married,15,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+Group1,Rural,Female,14,3,25,No formal education / Missing,Islam,Married,15,Yes,Yes,No,No,No,Yes,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,7,2,22,No formal education / Missing,Islam,Married,30,No,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,No,No,No,No,Yes,Yes,0
+Group1,Rural,Female,35,7,35,No formal education / Missing,Islam,Married,10,Yes,No,No,No,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,No,No,Yes,No,No,0
+Group1,Rural,Female,35,3,25,No formal education / Missing,Islam,Married,20,Yes,No,No,No,No,No,Yes,3.0,Home,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Male,26,5,32,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,2.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,35,3,24,Grade 5-8,Islam,Married,20,Yes,No,No,No,No,No,Yes,3.0,Home,No,No,No,No,No,No,1
+Group1,Rural,Male,35,5,25,No formal education / Missing,Islam,Married,25,Yes,No,No,Yes,No,Yes,Yes,6.0,HC/Hospital,No,No,No,No,Yes,No,0
+Group1,Rural,Male,5,3,26,Grade 1-4,Islam,Married,20,No,No,No,No,No,No,No,2.0,HC/Hospital,Yes,No,No,Yes,Yes,Yes,1
+Group1,Rural,Female,35,4,33,Grade 1-4,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,35,1,25,No formal education / Missing,Islam,Married,2,Yes,No,No,Yes,No,No,Yes,3.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Rural,Female,7,5,25,No formal education / Missing,Islam,Married,20,No,Yes,No,Yes,No,Yes,Yes,6.0,Home,Rarely/No,Yes,No,Yes,No,No,0
+Group1,Rural,Male,18,2,22,University/college diploma,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,Yes,4.0,HC/Hospital,Sometimes,No,,No,No,,0
+Group1,Rural,Male,14,4,25,Grade 1-4,Islam,Married,60,Yes,Yes,No,Yes,No,Yes,Yes,3.0,Home,Yes,Yes,No,Yes,Yes,Yes,0
+Group1,Rural,Female,35,2,20,No formal education / Missing,Islam,Married,120,Yes,Yes,No,Yes,No,No,Yes,3.0,Home,Yes,No,No,No,No,No,0
+Group1,Rural,Female,35,3,30,Grade 9-10,Islam,Married,40,Yes,No,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,3,1,25,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,No,4.0,HC/Hospital,Sometimes,Yes,No,No,No,Yes,0
+Group1,Rural,Female,28,3,25,No formal education / Missing,Islam,Married,60,No,No,No,No,No,No,Yes,3.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Male,28,5,30,No formal education / Missing,Islam,Married,90,No,No,No,No,No,No,Yes,,Home,Rarely/No,No,No,No,No,Yes,1
+Group1,Rural,Male,35,1,20,Grade 5-8,Islam,Not married,60,Yes,Yes,No,No,No,Yes,Yes,,Home,Rarely/No,No,No,No,No,No,0
+Group1,Urban,Female,14,3,28,University/college diploma,Islam,Married,20,Yes,Yes,Yes,Yes,No,Yes,No,7.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Urban,Male,1,2,30,University/college diploma,Islam,Married,5,Yes,Yes,Yes,Yes,No,No,No,4.0,HC/Hospital,Sometimes,No,No,Yes,Yes,Yes,0
+Group1,Urban,Female,28,3,25,Grade 9-10,Orthodox,Married,5,Yes,No,Yes,Yes,No,Yes,No,7.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Rural,Male,35,3,30,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Urban,Male,28,3,25,No formal education / Missing,Islam,Married,10,Yes,Yes,No,Yes,No,No,Yes,5.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Urban,Female,35,4,25,No formal education / Missing,Islam,Married,30,Yes,No,Yes,Yes,No,No,Yes,4.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Urban,Female,14,3,25,Grade 5-8,Islam,Married,5,Yes,No,Yes,Yes,No,No,No,5.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Urban,Male,25,3,30,Grade 5-8,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,,,,,,,1
+Group1,Rural,Male,30,2,22,Grade 9-10,Islam,Married,60,No,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Rural,Female,28,1,17,Grade 5-8,Islam,Married,60,Yes,Yes,No,No,No,Yes,No,3.0,Home,Sometimes,Yes,No,No,No,No,0
+Group1,Rural,Female,21,4,25,Grade 5-8,Islam,Married,10,Yes,Yes,No,Yes,No,Yes,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,21,2,25,No formal education / Missing,Islam,Married,20,Yes,Yes,No,Yes,No,Yes,Yes,6.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Urban,Female,31,4,32,No formal education / Missing,Islam,Married,10,Yes,Yes,Yes,Yes,No,No,Yes,2.0,HC/Hospital,No,No,No,No,No,No,1
+Group1,Urban,Male,7,2,25,Grade 9-10,Islam,Married,10,Yes,Yes,Yes,Yes,No,Yes,Yes,4.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+Group1,Urban,Male,21,1,19,Grade 9-10,Islam,Married,5,Yes,No,No,Yes,No,No,Yes,3.0,HC/Hospital,Yes,No,No,No,No,No,1
+Group1,Urban,Female,25,2,23,Grade 9-10,Orthodox,Married,5,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Urban,Male,16,3,30,University/college diploma,Islam,Married,5,Yes,Yes,Yes,Yes,No,No,No,7.0,HC/Hospital,Yes,No,No,No,No,No,0
+Group1,Urban,Male,32,2,23,Grade 9-10,Islam,Married,30,Yes,Yes,Yes,Yes,No,Yes,No,2.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Urban,Male,28,1,21,University/college diploma,Protestant,Not married,30,Yes,Yes,Yes,Yes,No,Yes,No,3.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Urban,Male,7,1,21,Grade 9-10,Islam,Married,40,Yes,No,Yes,Yes,No,No,Yes,3.0,HC/Hospital,No,No,No,No,No,No,0
+Group1,Urban,Male,10,3,27,Grade 9-10,Islam,Married,40,Yes,No,Yes,Yes,No,No,No,3.0,HC/Hospital,Sometimes,No,No,No,No,No,0
+Group1,Urban,Female,16,2,32,University/college degree or Higher,Orthodox,Married,5,Yes,Yes,Yes,Yes,No,No,No,6.0,HC/Hospital,No,Yes,No,Yes,No,No,1
+Group1,Urban,Female,35,2,27,University/college degree or Higher,Protestant,Married,10,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Rural,Male,7,2,20,Grade 5-8,Islam,Married,40,Yes,No,No,Yes,No,No,No,3.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Rural,Female,1,2,24,No formal education / Missing,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,No,3.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Rural,Male,1,5,35,No formal education / Missing,Islam,Married,40,Yes,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Yes,Yes,No,No,No,No,1
+Group1,Rural,Female,1,1,25,Grade 5-8,Orthodox,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Urban,Male,1,2,21,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Rural,Male,1,5,30,No formal education / Missing,Islam,Married,30,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Urban,Female,35,4,27,Grade 9-10,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,5.0,HC/Hospital,No,No,No,Yes,Yes,No,1
+Group1,Rural,Male,1,2,20,Grade 5-8,Islam,Married,10,No,Yes,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,1
+Group1,Rural,Male,1,4,30,Grade 5-8,Islam,Married,45,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,32,1,20,Grade 5-8,Islam,Married,30,Yes,No,No,Yes,No,Yes,No,3.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,Yes,0
+Group1,Rural,Male,32,4,28,Grade 9-10,Islam,Married,20,Yes,Yes,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,Yes,No,1
+Group1,Rural,Male,31,2,22,Grade 9-10,Islam,Married,30,Yes,Yes,No,Yes,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,No,No,1
+Group1,Rural,Female,21,6,35,No formal education / Missing,Islam,Married,60,Yes,Yes,No,No,No,Yes,Yes,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Male,32,1,23,Grade 1-4,Islam,Married,45,Yes,Yes,No,Yes,No,No,Yes,6.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,14,4,35,No formal education / Missing,Islam,Married,10,Yes,No,No,Yes,No,Yes,Yes,5.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,0
+Group1,Rural,Female,35,1,20,Grade 9-10,Islam,Married,15,Yes,Yes,Yes,Yes,No,Yes,Yes,6.0,HC/Hospital,Sometimes,No,No,No,No,No,1
+Group1,Rural,Male,14,2,19,Grade 5-8,Islam,Married,3,Yes,No,No,Yes,No,No,Yes,4.0,HC/Hospital,Rarely/No,No,Yes,No,No,No,0
+Group1,Rural,Male,19,3,30,No formal education / Missing,Islam,Married,25,Yes,No,No,No,No,No,Yes,5.0,HC/Hospital,No,Yes,No,No,No,No,1
+Group1,Rural,Female,6,4,35,Grade 1-4,Islam,Married,5,Yes,No,Yes,Yes,No,Yes,Yes,4.0,Relative/Neighbor’s home,Rarely/No,No,No,No,Yes,Yes,0
+Group1,Rural,Male,30,1,20,Grade 5-8,Islam,Married,2,Yes,No,No,Yes,No,Yes,Yes,3.0,HC/Hospital,Yes,Yes,Yes,Yes,Yes,Yes,0
+Group1,Urban,Female,35,2,27,University/college degree or Higher,Protestant,Married,10,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Yes,Yes,No,No,No,No,0
+Group1,Urban,Female,35,2,27,University/college degree or Higher,Protestant,Married,10,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Yes,Yes,Yes,Yes,Yes,Yes,0
+Group1,Rural,Female,34,4,34,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Rarely/No,No,No,Yes,Yes,No,1
+Group1,Rural,Female,34,4,34,No formal education / Missing,Islam,Married,30,No,No,No,No,No,Yes,Yes,4.0,HC/Hospital,Sometimes,Yes,No,No,No,No,1
+Group1,Rural,Male,5,6,36,No formal education / Missing,Protestant,Married,30,Yes,No,No,No,No,Yes,No,4.0,Home,No,Yes,Yes,No,No,No,1
+Group1,Rural,Male,5,6,36,No formal education / Missing,Protestant,Married,30,Yes,No,No,No,No,Yes,No,4.0,Home,Yes,Yes,No,No,No,No,0
+Group1,Urban,Male,1,2,21,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Urban,Male,1,2,21,Grade 5-8,Islam,Married,5,Yes,Yes,No,Yes,No,No,Yes,3.0,HC/Hospital,Yes,Yes,No,No,No,No,1
+Group1,Urban,Female,35,4,27,Grade 9-10,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,5.0,HC/Hospital,No,Yes,No,No,No,No,0
+Group1,Urban,Female,35,4,27,Grade 9-10,Islam,Married,30,Yes,Yes,Yes,Yes,No,No,No,5.0,HC/Hospital,Rarely/No,No,No,No,Yes,Yes,0
+Group1,Rural,Male,22,1,25,Grade 9-10,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,,,,,,,1
+Group1,Rural,Male,22,1,25,Grade 9-10,Islam,Married,20,Yes,Yes,Yes,Yes,No,No,No,3.0,HC/Hospital,Rarely/No,No,No,No,No,No,0
+Group1,Rural,Female,2,1,22,Grade 5-8,Islam,Married,12,No,No,No,No,No,No,No,4.0,HC/Hospital,Rarely/No,No,No,No,No,No,1
+Group1,Rural,Female,2,1,22,Grade 5-8,Islam,Married,12,No,No,No,No,No,No,No,4.0,HC/Hospital,Rarely/No,No,Yes,Yes,Yes,No,1
+Group1,Urban,Female,16,2,32,University/college degree or Higher,Orthodox,Married,5,Yes,Yes,Yes,Yes,No,No,No,6.0,HC/Hospital,Rarely/No,Yes,No,No,No,No,1
+Group1,Urban,Female,16,2,32,University/college degree or Higher,Orthodox,Married,5,Yes,Yes,Yes,Yes,No,No,No,6.0,HC/Hospital,Rarely/No,Yes,No,No,Yes,No,0
