@@ -31,6 +31,8 @@ VaxTrack-ML/
     ├── model_2_logistic_regression.py # Logistic Regression model
     ├── model_3_decision_tree.py       # Decision Tree model
     ├── model_4_random_forest.py       # Random Forest model
+    ├── model_5_gradient_boosting.py   # Gradient Boosting model
+    ├── model_6_svm.py                 # Support Vector Machine (RBF) model
     └── train_and_evaluate.py          # Runs full comparison & generates all figures
 ```
 
@@ -56,7 +58,7 @@ All experiments use two open-access Ethiopian childhood immunization datasets fr
 git clone https://github.com/ekram-web/VaxTrack-ML.git
 cd VaxTrack-ML
 python -m venv .venv
-.venv/Scripts/pip install pandas numpy scikit-learn matplotlib seaborn nbformat
+.venv/Scripts/pip install -r requirements.txt
 ```
 
 ### 2. Clean the Raw Data
@@ -72,6 +74,8 @@ Each model script uses the same stratified **70% Train / 15% Validation / 15% Te
 .venv/Scripts/python src/model_2_logistic_regression.py
 .venv/Scripts/python src/model_3_decision_tree.py
 .venv/Scripts/python src/model_4_random_forest.py
+.venv/Scripts/python src/model_5_gradient_boosting.py
+.venv/Scripts/python src/model_6_svm.py
 ```
 
 ### 4. Generate Full Comparison Tables & Figures

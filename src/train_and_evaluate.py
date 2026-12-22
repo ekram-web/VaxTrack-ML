@@ -81,7 +81,7 @@ def build_preprocessor(X: pd.DataFrame) -> ColumnTransformer:
 
 
 def get_models() -> dict:
-    """Return dictionary of ML classifiers (Models 2-4; Models 5-6 to be added by teammate)."""
+    """Return dictionary of ML classifiers (Models 2-6)."""
     return {
         "Logistic Regression": LogisticRegression(
             max_iter=1000, class_weight="balanced", random_state=RANDOM_STATE
@@ -92,6 +92,12 @@ def get_models() -> dict:
         "Random Forest": RandomForestClassifier(
             n_estimators=200, max_depth=8, min_samples_leaf=5,
             class_weight="balanced", random_state=RANDOM_STATE, n_jobs=-1
+        ),
+        "Gradient Boosting": GradientBoostingClassifier(
+            n_estimators=100, learning_rate=0.1, max_depth=3, random_state=RANDOM_STATE
+        ),
+        "SVM (RBF)": SVC(
+            kernel="rbf", C=1.0, probability=True, class_weight="balanced", random_state=RANDOM_STATE
         ),
     }
 

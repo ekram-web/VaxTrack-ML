@@ -104,7 +104,7 @@ We tested **6 models** in total—starting from VaxTrack's simple rule-based che
 
 ## 6. Evaluation Results & Graphs (`src/train_and_evaluate.py`)
 
-**Verified Comparison Run (`src/train_and_evaluate.py` — Models 1–4):**
+**Verified Comparison Run (`src/train_and_evaluate.py` — Models 1–4 screenshot; tables below updated for Models 1–6):**
 
 ![Comparison Run Output](images/train_and_evaluate_output.png)
 
@@ -119,9 +119,9 @@ We tested **6 models** in total—starting from VaxTrack's simple rule-based che
 
 | Model | Test Accuracy | Test Precision | Test Recall | Test F1 | Test ROC-AUC |
 |---|---:|---:|---:|---:|---:|
-| **Gradient Boosting** | **0.7733** | **0.6429** | 0.4286 | 0.5143 | **0.7972** |
+| **Gradient Boosting** | 0.7533 | 0.5862 | 0.4048 | 0.4789 | **0.8007** |
 | **Logistic Regression** | 0.7267 | 0.5122 | 0.5000 | 0.5060 | 0.7868 |
-| **SVM (RBF)** | **0.7733** | 0.5870 | **0.6429** | **0.6136** | 0.7826 |
+| **SVM (RBF)** | **0.7733** | **0.5870** | **0.6429** | **0.6136** | 0.7826 |
 | **Random Forest** | 0.7467 | 0.5435 | 0.5952 | 0.5682 | 0.7760 |
 | **Decision Tree** | 0.7000 | 0.4727 | 0.6190 | 0.5361 | 0.7409 |
 | **Rule-Based Baseline (FR-38)** | 0.7000 | 0.4717 | 0.5952 | 0.5263 | 0.7079 |
@@ -136,7 +136,7 @@ We tested **6 models** in total—starting from VaxTrack's simple rule-based che
 | **Logistic Regression** | **0.7172** | **0.7170** | 0.7451 | **0.7308** | 0.7337 |
 | **Decision Tree** | 0.6768 | 0.6462 | **0.8235** | 0.7241 | 0.7143 |
 | **SVM (RBF)** | 0.6970 | 0.6842 | 0.7647 | 0.7222 | 0.6895 |
-| **Gradient Boosting** | 0.6364 | 0.6364 | 0.6863 | 0.6604 | 0.6581 |
+| **Gradient Boosting** | 0.6364 | 0.6415 | 0.6667 | 0.6538 | 0.6495 |
 | **Rule-Based Baseline (FR-38)** | 0.5455 | 0.5938 | 0.3725 | 0.4578 | 0.6050 |
 
 - **Graphs:** [`jimma_model_comparison.png`](../results/figures/jimma_model_comparison.png) | [`jimma_roc_curves.png`](../results/figures/jimma_roc_curves.png) | [`jimma_confusion_matrices.png`](../results/figures/jimma_confusion_matrices.png) | [`jimma_feature_importance.png`](../results/figures/jimma_feature_importance.png)
@@ -146,7 +146,7 @@ We tested **6 models** in total—starting from VaxTrack's simple rule-based che
 ## 7. Conclusion & Best Model for VaxTrack
 
 1. **ML clearly beats the Rule-Based Baseline (`FR-39`):**
-   - On **EDHS 2019**, **Gradient Boosting** had the best ROC-AUC (**0.7972** vs. **0.7079**), and **SVM (RBF)** had the best balance (**77.3% accuracy**, **64.3% recall**, **0.6136 F1**).
+   - On **EDHS 2019**, **Gradient Boosting** had the best ROC-AUC (**0.8007** vs. **0.7079**), and **SVM (RBF)** had the best overall balance (**77.3% accuracy**, **58.7% precision**, **64.3% recall**, **0.6136 F1**).
    - On **Jimma 2022**, **Logistic Regression** (**71.7% accuracy**, **74.5% recall**) and **Random Forest** (**0.7402 ROC-AUC**) beat the rule-based baseline (**54.5% accuracy**, **37.3% recall**) by **+17.2% accuracy** and **+37.2% recall**.
 2. **How VaxTrack Uses It:**
    - The best model outputs a risk probability (`0.00–1.00`) into VaxTrack's `RiskAssessment` table (`LOW` < 0.35, `MEDIUM` 0.35–0.65, `HIGH` > 0.65) so HEWs can prioritize home visits (`FR-34`).
