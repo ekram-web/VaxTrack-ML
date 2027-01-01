@@ -1,0 +1,80 @@
+feature,level,n,positive_rate
+region_mother,addis adaba,62,0.0161
+region_mother,afar,111,0.5856
+region_mother,amhara,99,0.1818
+region_mother,benishangul,82,0.122
+region_mother,dire dawa,78,0.0641
+region_mother,gambela,76,0.3421
+region_mother,harari,73,0.3151
+region_mother,oromia,125,0.304
+region_mother,snnpr,116,0.319
+region_mother,somali,84,0.5833
+region_mother,tigray,92,0.0543
+residence,rural,733,0.3383
+residence,urban,265,0.1094
+Maternal_education,higher,74,0.0541
+Maternal_education,no education,488,0.3852
+Maternal_education,primary,338,0.216
+Maternal_education,secondary,98,0.1224
+mother_religion,catholic,8,0.375
+mother_religion,muslim,474,0.3671
+mother_religion,orthodox,321,0.1246
+mother_religion,other,5,0.4
+mother_religion,protestant,177,0.2881
+mother_religion,traditional,13,0.5385
+WI_combined,middle,135,0.2963
+WI_combined,poorer,162,0.2346
+WI_combined,poorest,301,0.4884
+WI_combined,richer,134,0.2239
+WI_combined,richest,266,0.0827
+contraceptive_use,emergency contraception,1,0.0
+contraceptive_use,implants/norplant,99,0.0505
+contraceptive_use,injections,233,0.1717
+contraceptive_use,iud,14,0.0714
+contraceptive_use,lactational amenorrhea (lam),17,0.2353
+contraceptive_use,male condom,1,0.0
+contraceptive_use,not using,598,0.3712
+contraceptive_use,periodic abstinence,5,0.2
+contraceptive_use,pill,26,0.0769
+contraceptive_use,standard days method (sdm),1,1.0
+contraceptive_use,withdrawal,3,0.3333
+mother_marital_status,divorced,30,0.3
+mother_marital_status,living with partner,8,0.125
+mother_marital_status,married,933,0.2744
+mother_marital_status,never in union,4,0.25
+mother_marital_status,no longer living together/separated,14,0.2857
+mother_marital_status,widowed,9,0.6667
+sex_child,female,496,0.2742
+sex_child,male,502,0.2809
+place_delivery,government health center,304,0.1283
+place_delivery,government health post,38,0.1842
+place_delivery,government hospital,167,0.0958
+place_delivery,ngo: health facility,20,0.3
+place_delivery,other,14,0.3571
+place_delivery,other home,13,0.4615
+place_delivery,private clinic,8,0.25
+place_delivery,private hospital,24,0.0417
+place_delivery,respondent's home,410,0.4756
+PN_Service,don't know,2,0.0
+PN_Service,no,861,0.3008
+PN_Service,yes,135,0.1333
+has_radio,no,716,0.3115
+has_radio,yes,282,0.1915
+has_TV,no,774,0.3346
+has_TV,yes,224,0.0804
+media_exposure,No,597,0.3551
+media_exposure,Yes,401,0.1621
+community_HH_size_prop,High,530,0.3472
+community_HH_size_prop,Low,468,0.1987
+community_womeduc_prop,High,144,0.0556
+community_womeduc_prop,Low,854,0.315
+community_medexpo_prop,High,395,0.1392
+community_medexpo_prop,Low,603,0.3682
+community_WI_prop,High,380,0.1237
+community_WI_prop,Low,618,0.3722
+community_ANC_prop,High,392,0.0612
+community_ANC_prop,Low,606,0.4175
+community_Inst_Delivery_prop,High,587,0.1465
+community_Inst_Delivery_prop,Low,411,0.4647
+community_PN_Service_prop,High,84,0.0833
+community_PN_Service_prop,Low,914,0.2954

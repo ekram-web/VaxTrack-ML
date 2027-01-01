@@ -1,3 +1,3 @@
 Dataset,Model,Test_Accuracy,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC
 EDHS 2019,Rule-Based Baseline (FR-38),0.7,0.4717,0.5952,0.5263,0.7079
-Jimma 2022,Rule-Based Baseline (FR-38),0.5455,0.5938,0.3725,0.4578,0.605
+Jimma 2022,Rule-Based Baseline (FR-38),0.7917,0.55,0.5,0.5238,0.7479

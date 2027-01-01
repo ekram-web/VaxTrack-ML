@@ -1,3 +1,3 @@
 Dataset,Model,CV_ROC_AUC,Test_Accuracy,Test_Precision,Test_Recall,Test_F1,Test_ROC_AUC
 EDHS 2019,Gradient Boosting,0.8264,0.7533,0.5862,0.4048,0.4789,0.8007
-Jimma 2022,Gradient Boosting,0.6677,0.6364,0.6415,0.6667,0.6538,0.6495
+Jimma 2022,Gradient Boosting,0.6698,0.7292,0.3,0.1364,0.1875,0.6517

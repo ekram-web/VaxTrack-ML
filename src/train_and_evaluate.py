@@ -253,7 +253,7 @@ def run_experiment(df: pd.DataFrame, target_col: str, rule_fn, prefix: str, titl
     fi_df["Feature"] = fi_df["Feature"].str.replace("num__", "").str.replace("cat__", "")
     plt.figure(figsize=(9, 6))
     sns.barplot(data=fi_df, x="Importance", y="Feature", color="#2b6cb0")
-    plt.title(f"{title} — Top 15 Predictive Features (Random Forest)")
+    plt.title("Top 15 predictive features (Random Forest)\n" + title, fontsize=11)
     plt.tight_layout()
     plt.savefig(FIGURES_DIR / f"{prefix}_feature_importance.png", dpi=150)
     plt.close()

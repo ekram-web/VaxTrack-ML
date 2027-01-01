@@ -71,13 +71,19 @@ def clean_jimma_2022(raw_path: Path, out_path: Path) -> pd.DataFrame:
     # 1. Remove duplicates
     df = df.drop_duplicates().reset_index(drop=True)
 
-    # 2. Construct target: incomplete_penta3 (1 = did NOT complete Penta-3, 0 = completed Penta-3)
-    has_p3_card = df["Penta3_604"].notna() & (df["Penta3_604"].astype(str) != "44")
+    # 2. Drop children lost to follow-up (outcome unknown; 22 rows) as in the source trial
+    df = df[df["Lose_toFollowup"].isna()].reset_index(drop=True)
+
+    # 3. Construct target: incomplete_penta3 (1 = did NOT receive Penta-3, 0 = received Penta-3)
+    #    Penta3_604 holds a card date, or the code "44" (card marked, date missing); both mean
+    #    the dose was received. Blank = not received. Recall (608f == 3) also counts as received.
+    #    This reproduces the published trial counts (control 211/324, intervention 282/314).
+    has_p3_card = df["Penta3_604"].notna()
     has_p3_recall = df["how_many_penta_number608f"] == 3.0
     completed_p3 = has_p3_card | has_p3_recall
     df["incomplete_penta3"] = (~completed_p3).astype(int)
 
-    # 3. Fix Excel-corrupted Grade_Level210 values (e.g., '4-Jan' -> 'Grade 1-4')
+    # 4. Fix Excel-corrupted Grade_Level210 values (e.g., '4-Jan' -> 'Grade 1-4')
     grade_fix = {
         "4-Jan": "Grade 1-4",
         "8-May": "Grade 5-8",
@@ -91,20 +97,20 @@ def clean_jimma_2022(raw_path: Path, out_path: Path) -> pd.DataFrame:
         .fillna("No formal education / Missing")
     )
 
-    # 4. Standardize inconsistent categorical labels
+    # 5. Standardize inconsistent categorical labels
     df["Resident_clean"] = df["Resident103"].str.strip().str.title()
     df["Sex_clean"] = df["Sexof_child202"].replace({"boy": "Male", "girl": "Female"})
     df["Religion_clean"] = df["Religion211"].replace(
         {"protestant": "Protestant", "Chatolic": "Catholic"}
     )
 
-    # 5. Clean sentinel values (99 = Unknown/Missing, '22' typo in kerosene lamp)
+    # 6. Clean sentinel values (99 = Unknown/Missing, '22' typo in kerosene lamp)
     for col in ["Diarrhea_701", "Difficulty_breathing704"]:
         df[col] = df[col].replace({"99": np.nan})
     df["DoYou_Own_Kerosine_Lamp"] = df["DoYou_Own_Kerosine_Lamp"].replace({"22": np.nan})
     df["Listen_radio221"] = df["Listen_radio221"].replace({"3": "Sometimes", "4": "Rarely/No"})
 
-    # 6. Select pre-visit / demographic / access / socioeconomic features (no post-hoc vaccine leakage)
+    # 7. Select pre-visit / demographic / access / socioeconomic features (no post-hoc vaccine leakage)
     feature_cols = [
         "group", "Resident_clean", "Sex_clean", "Age_child_inDays203",
         "BirthOrder206", "Age_mother207", "Grade_Level_clean", "Religion_clean",

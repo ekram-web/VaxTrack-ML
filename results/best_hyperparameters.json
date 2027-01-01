@@ -1,0 +1,50 @@
+{
+  "EDHS 2019 | Logistic Regression": {
+    "C": 0.01,
+    "l1_ratio": 0.0,
+    "solver": "liblinear"
+  },
+  "EDHS 2019 | Decision Tree": {
+    "max_depth": 7,
+    "min_samples_leaf": 20
+  },
+  "EDHS 2019 | Random Forest": {
+    "max_depth": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3
+  },
+  "EDHS 2019 | Gradient Boosting": {
+    "learning_rate": 0.03,
+    "max_depth": 2,
+    "n_estimators": 200,
+    "subsample": 1.0
+  },
+  "EDHS 2019 | SVM (RBF)": {
+    "C": 1,
+    "gamma": 0.01
+  },
+  "Jimma 2022 | Logistic Regression": {
+    "C": 0.1,
+    "l1_ratio": 1.0,
+    "solver": "liblinear"
+  },
+  "Jimma 2022 | Decision Tree": {
+    "max_depth": 3,
+    "min_samples_leaf": 20
+  },
+  "Jimma 2022 | Random Forest": {
+    "max_depth": 4,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  "Jimma 2022 | Gradient Boosting": {
+    "learning_rate": 0.03,
+    "max_depth": 2,
+    "n_estimators": 100,
+    "subsample": 1.0
+  },
+  "Jimma 2022 | SVM (RBF)": {
+    "C": 1,
+    "gamma": 0.01
+  }
+}

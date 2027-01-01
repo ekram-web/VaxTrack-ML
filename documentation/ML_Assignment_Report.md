@@ -36,8 +36,8 @@ Because we cannot use private hospital records during development (`NFR-8`), we 
 2. **2022 Jimma Zone Childhood Vaccination Dataset (Regional Ethiopia)**
    - **Where:** Figshare ([10.6084/m9.figshare.20309730](https://doi.org/10.6084/m9.figshare.20309730))
    - **File:** `data/raw/Radio_vaccine_Data_13Jul2022.csv`
-   - **Size:** **660 children**, **61 columns** (includes mobile phone ownership, walking minutes to clinic, ANC visits, and Penta 1–3 history)
-   - **Target:** `incomplete_penta3` → **337 incomplete (51.1%)**, 323 completed (48.9%)
+   - **Size:** **660 raw records** (22 lost to follow-up removed → **638 children analyzed**), **61 raw columns** (includes mobile phone ownership, walking minutes to clinic, ANC visits, and Penta 1–3 history)
+   - **Target:** `incomplete_penta3` → **145 incomplete (22.7%)**, 493 received Penta-3 (77.3%) *(reproducing published trial counts: control 211/324, intervention 282/314 vaccinated)*
 
 **How they were downloaded:** Using the Figshare API (`api.figshare.com/v2`) into `data/raw/`.
 
@@ -55,11 +55,13 @@ Real survey data is messy. Here is exactly what we cleaned before training:
 - **Result:** **998 rows × 35 clean columns**.
 
 ### Dataset 2 Cleanup (`Radio_vaccine_Data_13Jul2022.csv` → `data/processed/jimma_2022_cleaned.csv`)
+- **Dropped lost to follow-up:** Removed 22 children where `Lose_toFollowup` is non-null (outcome unknown), leaving **638 rows**.
+- **Corrected Penta-3 target:** `Penta3_604` holds a card date or code `"44"` (card marked, date missing); both count as received (`0`), alongside recall (`how_many_penta_number608f == 3.0`). Blank = not received (`1`).
 - **Fixed Excel-corrupted grades:** Restored `Grade_Level210` where Excel turned grade ranges into dates (`"4-Jan"` → `"Grade 1-4"`, `"8-May"` → `"Grade 5-8"`, `"10-Sep"` → `"Grade 9-10"`).
 - **Standardized spelling/casing:** Fixed `"urban"`/`"Rural"`, `"protestant"`, `"Chatolic"`, `"boy"`/`"girl"`.
-- **Handled missing/unknown codes:** Replaced `99` (unknown) and `"22"` (typo) with `NaN`; dropped `Lose_toFollowup` (96.7% empty).
+- **Handled missing/unknown codes:** Replaced `99` (unknown) and `"22"` (typo) with `NaN`.
 - **Removed data leakage:** Dropped all post-vaccination columns (`Polio*`, `Penta*`, `PCV*`, `Rota*`) after creating `incomplete_penta3`.
-- **Result:** **660 rows × 26 clean columns**.
+- **Result:** **638 rows × 26 clean columns**.
 
 **Verified Preprocessing Run (`src/preprocess.py`):**
 
@@ -79,7 +81,7 @@ We split each dataset into **3 parts** using a **Stratified Split** (keeps the s
 | Dataset | Total Rows | Train (70%) — *Model Learns* | Validation (15%) — *Practice Check* | Test (15%) — *Final Exam* |
 |---|---:|---:|---:|---:|
 | **EDHS 2019** | 998 | 698 | 150 | 150 |
-| **Jimma 2022** | 660 | 462 | 99 | 99 |
+| **Jimma 2022** | 638 | 446 | 96 | 96 |
 
 We also ran **5-Fold Cross-Validation** on the Train set to double-check stability.
 
@@ -128,25 +130,51 @@ We tested **6 models** in total—starting from VaxTrack's simple rule-based che
 
 - **Graphs:** [`edhs_model_comparison.png`](../results/figures/edhs_model_comparison.png) | [`edhs_roc_curves.png`](../results/figures/edhs_roc_curves.png) | [`edhs_confusion_matrices.png`](../results/figures/edhs_confusion_matrices.png) | [`edhs_feature_importance.png`](../results/figures/edhs_feature_importance.png)
 
-### 6.2 Jimma Zone 2022 Results — Test Set ($n = 99$)
+### 6.2 Jimma Zone 2022 Results — Test Set ($n = 96$)
 
 | Model | Test Accuracy | Test Precision | Test Recall | Test F1 | Test ROC-AUC |
 |---|---:|---:|---:|---:|---:|
-| **Random Forest** | 0.6970 | 0.6909 | 0.7451 | 0.7170 | **0.7402** |
-| **Logistic Regression** | **0.7172** | **0.7170** | 0.7451 | **0.7308** | 0.7337 |
-| **Decision Tree** | 0.6768 | 0.6462 | **0.8235** | 0.7241 | 0.7143 |
-| **SVM (RBF)** | 0.6970 | 0.6842 | 0.7647 | 0.7222 | 0.6895 |
-| **Gradient Boosting** | 0.6364 | 0.6415 | 0.6667 | 0.6538 | 0.6495 |
-| **Rule-Based Baseline (FR-38)** | 0.5455 | 0.5938 | 0.3725 | 0.4578 | 0.6050 |
+| **Rule-Based Baseline (FR-38)** | **0.7917** | **0.5500** | 0.5000 | **0.5238** | **0.7479** |
+| **SVM (RBF)** | 0.7188 | 0.4242 | **0.6364** | 0.5091 | 0.7432 |
+| **Random Forest** | 0.7292 | 0.4167 | 0.4545 | 0.4348 | 0.7248 |
+| **Logistic Regression** | 0.6562 | 0.3429 | 0.5455 | 0.4211 | 0.6800 |
+| **Gradient Boosting** | 0.7292 | 0.3000 | 0.1364 | 0.1875 | 0.6517 |
+| **Decision Tree** | 0.6667 | 0.3077 | 0.3636 | 0.3333 | 0.6219 |
+
+> On this single small test split ($n = 96$, 22 positives), the Rule-Based Baseline is **not** beaten on ROC-AUC, Accuracy, Precision, or F1 (though SVM and Logistic Regression beat it on Recall). Because a single small split has high variance, we also ran **Repeated Stratified 5×5 CV (25 folds)** in `src/tune_and_evaluate.py` (see Section 6.3).
 
 - **Graphs:** [`jimma_model_comparison.png`](../results/figures/jimma_model_comparison.png) | [`jimma_roc_curves.png`](../results/figures/jimma_roc_curves.png) | [`jimma_confusion_matrices.png`](../results/figures/jimma_confusion_matrices.png) | [`jimma_feature_importance.png`](../results/figures/jimma_feature_importance.png)
+
+### 6.3 Repeated Stratified 5×5 CV Robustness Check (`results/robustness_repeated_cv.csv`)
+
+| Model | EDHS 2019 Mean ROC-AUC (± Std) | Jimma 2022 Mean ROC-AUC (± Std) |
+|---|---:|---:|
+| **Random Forest** | **0.8342 (± 0.0307)** | **0.7366 (± 0.0401)** |
+| **Gradient Boosting** | 0.8310 (± 0.0294) | 0.6964 (± 0.0316) |
+| **SVM (RBF)** | 0.8309 (± 0.0304) | 0.7142 (± 0.0387) |
+| **Logistic Regression** | 0.8194 (± 0.0356) | 0.7094 (± 0.0392) |
+| **Decision Tree** | 0.7947 (± 0.0325) | 0.7055 (± 0.0488) |
+| **Rule-Based Baseline (FR-38)** | 0.7800 (± 0.0423) | 0.5531 (± 0.0464) |
+
+### 6.4 Final Tuned Models (`results/final_model_results.csv`) & Error Analysis
+
+Selected strictly by **5-fold train CV ROC-AUC** (`src/tune_and_evaluate.py`), with validation-set threshold tuning targeting `recall ≥ 0.60`:
+
+| Dataset | Final Model | Threshold | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---|---|---:|---:|---:|---:|---:|
+| **EDHS 2019** | **Gradient Boosting** | `default 0.50` | 0.7800 | 0.6800 | 0.4048 | 0.5075 | 0.7939 |
+| **EDHS 2019** | **Gradient Boosting** | `val-tuned 0.49` | 0.7733 | 0.6538 | 0.4048 | 0.5000 | 0.7939 |
+| **Jimma 2022** | **Logistic Regression** | `default 0.50` | 0.6979 | 0.4222 | 0.8636 | 0.5672 | 0.7227 |
+| **Jimma 2022** | **Logistic Regression** | `val-tuned 0.42` | 0.6354 | 0.3774 | 0.9091 | 0.5333 | 0.7227 |
+
+- **Additional outputs:** EDA summaries & charts in [`results/eda/`](../results/eda/) (`src/eda.py`), GridSearchCV results in [`results/tuned_models_results.csv`](../results/tuned_models_results.csv), hyperparameters in [`results/best_hyperparameters.json`](../results/best_hyperparameters.json), and subgroup failure cases in [`results/error_analysis.csv`](../results/error_analysis.csv) (`src/error_analysis.py`).
 
 ---
 
 ## 7. Conclusion & Best Model for VaxTrack
 
-1. **ML clearly beats the Rule-Based Baseline (`FR-39`):**
-   - On **EDHS 2019**, **Gradient Boosting** had the best ROC-AUC (**0.8007** vs. **0.7079**), and **SVM (RBF)** had the best overall balance (**77.3% accuracy**, **58.7% precision**, **64.3% recall**, **0.6136 F1**).
-   - On **Jimma 2022**, **Logistic Regression** (**71.7% accuracy**, **74.5% recall**) and **Random Forest** (**0.7402 ROC-AUC**) beat the rule-based baseline (**54.5% accuracy**, **37.3% recall**) by **+17.2% accuracy** and **+37.2% recall**.
+1. **ML beats the Rule-Based Baseline under robust repeated CV (`FR-39`):**
+   - On **EDHS 2019**, **Gradient Boosting** achieved the best single-split ROC-AUC (**0.8007** vs. **0.7079**) and **SVM (RBF)** had the best single-split balance (**77.3% accuracy**, **58.7% precision**, **64.3% recall**, **0.6136 F1**). Across **25-fold repeated CV**, **Random Forest** led with **0.8342 (± 0.0307)** vs. baseline **0.7800 (± 0.0423)**.
+   - On **Jimma 2022**, the Rule-Based Baseline was **not** beaten on the single small test split ($n = 96$: **0.7479** vs. SVM **0.7432**), but across **25-fold repeated CV** **every ML model beat it strongly** — **Random Forest** led with **0.7366 (± 0.0401)** vs. baseline **0.5531 (± 0.0464)** (+0.1835).
 2. **How VaxTrack Uses It:**
    - The best model outputs a risk probability (`0.00–1.00`) into VaxTrack's `RiskAssessment` table (`LOW` < 0.35, `MEDIUM` 0.35–0.65, `HIGH` > 0.65) so HEWs can prioritize home visits (`FR-34`).

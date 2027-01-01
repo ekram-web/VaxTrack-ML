@@ -1,0 +1,35 @@
+Dataset,Feature,Level,Positives,Caught(TP),Missed(FN),FalseAlarm(FP),Recall
+EDHS 2019,place_delivery,government health center,12,0,12,0,0.0
+EDHS 2019,place_delivery,government health post,2,0,2,0,0.0
+EDHS 2019,place_delivery,government hospital,5,0,5,0,0.0
+EDHS 2019,place_delivery,ngo: health facility,1,1,0,0,1.0
+EDHS 2019,place_delivery,other,0,0,0,1,
+EDHS 2019,place_delivery,other home,1,1,0,0,1.0
+EDHS 2019,place_delivery,private clinic,0,0,0,0,
+EDHS 2019,place_delivery,respondent's home,21,15,6,7,0.714
+EDHS 2019,WI_combined,middle,6,1,5,0,0.167
+EDHS 2019,WI_combined,poorer,5,2,3,0,0.4
+EDHS 2019,WI_combined,poorest,20,13,7,7,0.65
+EDHS 2019,WI_combined,richer,9,1,8,0,0.111
+EDHS 2019,WI_combined,richest,2,0,2,1,0.0
+EDHS 2019,Maternal_education,higher,1,0,1,0,0.0
+EDHS 2019,Maternal_education,no education,25,12,13,5,0.48
+EDHS 2019,Maternal_education,primary,12,4,8,2,0.333
+EDHS 2019,Maternal_education,secondary,4,1,3,1,0.25
+EDHS 2019,community_ANC_prop,High,6,0,6,0,0.0
+EDHS 2019,community_ANC_prop,Low,36,17,19,8,0.472
+EDHS 2019,residence,rural,38,16,22,7,0.421
+EDHS 2019,residence,urban,4,1,3,1,0.25
+Jimma 2022,group,0,19,19,0,25,1.0
+Jimma 2022,group,Group1,3,0,3,1,0.0
+Jimma 2022,Listen_radion_drama302,No,20,19,1,26,0.95
+Jimma 2022,Listen_radion_drama302,Yes,2,0,2,0,0.0
+Jimma 2022,Diarrhea_701,No,15,13,2,18,0.867
+Jimma 2022,Diarrhea_701,Yes,6,6,0,8,1.0
+Jimma 2022,Diarrhea_701,missing,1,0,1,0,0.0
+Jimma 2022,Place_delivery_407,HC/Hospital,12,9,3,20,0.75
+Jimma 2022,Place_delivery_407,HP,0,0,0,0,
+Jimma 2022,Place_delivery_407,Home,10,10,0,5,1.0
+Jimma 2022,Place_delivery_407,Relative/Neighbor’s home,0,0,0,1,
+Jimma 2022,DoYou_Own_Mobile,No,13,13,0,14,1.0
+Jimma 2022,DoYou_Own_Mobile,Yes,9,6,3,12,0.667

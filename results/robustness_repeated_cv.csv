@@ -1,0 +1,13 @@
+Dataset,Model,Mean_ROC_AUC,Std,Folds
+EDHS 2019,Rule-Based Baseline,0.78,0.0423,25
+EDHS 2019,Logistic Regression,0.8194,0.0356,25
+EDHS 2019,Decision Tree,0.7947,0.0325,25
+EDHS 2019,Random Forest,0.8342,0.0307,25
+EDHS 2019,Gradient Boosting,0.831,0.0294,25
+EDHS 2019,SVM (RBF),0.8309,0.0304,25
+Jimma 2022,Rule-Based Baseline,0.5531,0.0464,25
+Jimma 2022,Logistic Regression,0.7094,0.0392,25
+Jimma 2022,Decision Tree,0.7055,0.0488,25
+Jimma 2022,Random Forest,0.7366,0.0401,25
+Jimma 2022,Gradient Boosting,0.6964,0.0316,25
+Jimma 2022,SVM (RBF),0.7142,0.0387,25

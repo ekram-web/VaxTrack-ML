@@ -1,0 +1,57 @@
+feature,level,n,positive_rate
+group,0,324,0.3488
+group,Group1,314,0.1019
+Resident_clean,Rural,560,0.2375
+Resident_clean,Urban,78,0.1538
+Sex_clean,Female,304,0.227
+Sex_clean,Male,334,0.2275
+Grade_Level_clean,Grade 1-4,79,0.2152
+Grade_Level_clean,Grade 5-8,157,0.2229
+Grade_Level_clean,Grade 9-10,97,0.2577
+Grade_Level_clean,No formal education / Missing,258,0.2326
+Grade_Level_clean,Technical/vocational certificate,11,0.2727
+Grade_Level_clean,University/college degree or Higher,14,0.1429
+Grade_Level_clean,University/college diploma,22,0.1364
+Religion_clean,Catholic,2,0.0
+Religion_clean,Islam,514,0.216
+Religion_clean,Orthodox,77,0.2857
+Religion_clean,Protestant,45,0.2667
+Marital_status212,Living together,6,0.3333
+Marital_status212,Married,624,0.2292
+Marital_status212,Not married,8,0.0
+DoYou_Own_Electricity217,No,188,0.2926
+DoYou_Own_Electricity217,Yes,450,0.2
+DoYou_Own_Radio,No,324,0.2284
+DoYou_Own_Radio,Yes,314,0.2261
+DoYou_Own_TV,No,525,0.2514
+DoYou_Own_TV,Yes,113,0.115
+DoYou_Own_Mobile,No,263,0.2852
+DoYou_Own_Mobile,Yes,375,0.1867
+DoYou_Own_Motorcycle,No,623,0.2263
+DoYou_Own_Motorcycle,Yes,15,0.2667
+DoYou_Own_Livestock_herds218,No,193,0.1451
+DoYou_Own_Livestock_herds218,Yes,445,0.2629
+DoYou_Own_FarmLand219,No,145,0.1172
+DoYou_Own_FarmLand219,Yes,493,0.2596
+Place_delivery_407,HC/Hospital,490,0.2204
+Place_delivery_407,HP,5,0.0
+Place_delivery_407,Home,137,0.2701
+Place_delivery_407,Relative/Neighbor’s home,6,0.0
+Listen_radio221,No,87,0.1034
+Listen_radio221,Rarely/No,433,0.2841
+Listen_radio221,Sometimes,59,0.1695
+Listen_radio221,Yes,59,0.0508
+Listen_radion_drama302,No,508,0.2776
+Listen_radion_drama302,Yes,130,0.0308
+Diarrhea_701,No,468,0.1709
+Diarrhea_701,Yes,130,0.4308
+Diarrhea_701,,40,0.225
+Fever_702,No,496,0.2097
+Fever_702,Yes,141,0.2908
+Fever_702,,1,0.0
+Cough_703,No,473,0.1818
+Cough_703,Yes,164,0.3598
+Cough_703,,1,0.0
+Difficulty_breathing704,No,486,0.2037
+Difficulty_breathing704,Yes,149,0.302
+Difficulty_breathing704,,3,0.3333
